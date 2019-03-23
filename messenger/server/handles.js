@@ -19,7 +19,7 @@ var handles = {
 
 		chat : {
 			users : function(connect){
-				var chat = connect.rtc.chats[connect.parameters.chats];
+				var chat = connect.rtc.chats[connect.parameters.id];
 
 				if (chat){
 

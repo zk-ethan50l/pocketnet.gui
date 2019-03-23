@@ -126,11 +126,7 @@ var chat = (function(){
 
 				if (value){
 
-					self.app.platform.rtc.send(chat.chat.id, value);
-
-					chat.chat.time = self.app.platform.currentTime();
-
-					self.app.platform.sdk.chats.save();
+					chat.rtc.send(value)
 
 				}
 				
@@ -255,7 +251,7 @@ var chat = (function(){
 				{
 					var to = el.messages.find('.chatmessage:nth-last-child(1)');
 
-					var offset = 0;
+					var offset = -20;
 					var prop = 'position'
 
 					if (essenseData.view == 'buildin'){
@@ -265,26 +261,31 @@ var chat = (function(){
 
 					var inv = inView(to, {
 						inel : _el,
-						offset : offset
-						//mode : 'partall'
+						offset : offset,
+						mode : 'partall'
 					})
 
-					if(inv.length)
+					if(to && to[prop]())
 					{
 						var h = innerContent.height();
 						var scroll = _el.scrollTop();
-						px = to[prop]().top + to.height() + 70;
+						px = h - to.height() - 150;
 						
 
+						console.log('scroll + _el.height() > px', scroll, _el.height() , px, scroll + _el.height() > px)
+
 						if(scroll + _el.height() > px)
-							px = h - scroll;
+							px = 'toLast';
 						else
 						{
-							px = 'toLast';
+							px = null;
+							
 						}
 						
 
 					}
+
+					console.log("PX", px, inv.length)
 
 
 					
@@ -668,7 +669,9 @@ var chat = (function(){
 					_.each(messages, function(m){
 
 						if( (Number(m.tm) < Number(mt.t) || (index == times.length - 1)) 
+
 							&& (!index ||  Number(times[index - 1].t) > Number(m.tm))){
+
 
 							pack.newmessages.push(m)
 
@@ -678,7 +681,7 @@ var chat = (function(){
 
 					if(pack.newmessages.length)
 					{
-						pack.newmessages.push(pack.oldmessage)
+						pack.newmessages.push(pack.oldmessage.m)
 
 						pack.newmessages = _.sortBy(pack.newmessages, function(m){
 							return Number(mt.t);
@@ -696,6 +699,7 @@ var chat = (function(){
 							var pack = p.item
 
 							var el = helpers.findEl(pack.oldmessage)
+
 
 							renders.messages(p.success, pack.newmessages, null, el)
 						},
@@ -716,7 +720,7 @@ var chat = (function(){
 
 				messages = _.filter(messages, function(m, i){
 
-					
+						
 					var t = m.tm
 
 					if(m.tm.length == 17) m.tm = t + '0'
@@ -1003,113 +1007,53 @@ var chat = (function(){
 
 		var make = function(){
 
-			actions.preloader(true)
+			chat.rtc.clbks.receive.message.messenger = function(message){
+				if(!self.app.platform.focus && self.app.platform.titleManager){
 
-            chatInterval = setInterval(function() {
-                if (!chat) {
-                    return;
-                }
+					self.app.platform.titleManager.add("You have new messages")
 
-                if (!self.app.platform.rtc.connections[chat.chat.id]) {
-                    connect();
-                    return;
-                }
+				}	
 
-                let connected = 0;
-                let all = 0;
-                let peers_info = '';
-                self.app.platform.rtc.connections[chat.chat.id].peers.forEach((p, i) => {
+				lastmessage = message
 
-                    let status = deep(p, 'peer.connectionState') || deep(p, 'peer.iceConnectionState') || 'fail';
-                    connected += (['connected','connected','completed'].includes(status) ? 1 : 0);
-                    all += 1;
+				self.app.platform.sdk.messenger.load.messages(message, function(){
+					renders.messages(null, [message])
+				})
+			}
 
-                    peers_info += JSON.stringify({
-                        user: p.userid,
-                        status: status,
-                        channel: p.peer ? p.peer.channel.readyState : 'null'
-                    }) + '\r\n';
+			chat.rtc.clbks.receive.messages.messenger = function(messages){
 
-                    if (status == 'fail'){
-                        console.log('deletePeer with fail');
-                        console.log(deep(p, 'peer.connectionState') || deep(p, 'peer.iceConnectionState'));
-                        self.app.platform.rtc.connections[chat.chat.id].addToBanlist(p.userid);
-
-                    	self.app.platform.rtc.connections[chat.chat.id].deletePeer(p.userid);
-                        delete self.app.platform.rtc.connections[chat.chat.id].peers[p.userid]
-                    }
-                });
-
-                console.log(`Connected users: ${connected} / ${all}`);
-
-                if (connected <= 0) {
-
-                	//var r = self.app.platform.rtc.reconnect(chat.chat.id)
+			
 
 
-                	// if(!r){
-                	// 	self.app.platform.rtc.destroy(chat.chat.id, connect);
-                	// }
 
-                    //self.app.platform.rtc.destroy(chat.chat.id, connect);
-                    //console.log('Reconnecting to room. Reason: not connected users. ', all);
-                } else {
-                    
-                }
+				self.app.platform.sdk.messenger.load.messages(messages, function(){
+					renders.messages(null, messages, true)
+					//renders.safemessages(messages)
+					
+				})
+			}
 
-                console.log(all);
+			chat.rtc.clbks.send.message.messenger = function(message){
+				self.app.platform.sdk.messenger.load.messages(message, function(){
 
-            }, 15000);
+					lastmessage = message
 
-            function connect() {
-                self.app.platform.rtc.connect(chat.chat.id, {
-
-				sendMessage : function(msg){
-
-
-					self.app.platform.rtc.load.users(msg, function(){
-						renders.messages(null, [msg], true)
-					})
-				},
-
-				receiveMessage : function(msg){
-
-
-					self.app.platform.rtc.load.users(msg, function(){
-
-						newmessageslength++;
-
-						renders.messages(null, [msg])
-					})
-
-				},
-
-				receiveMessages : function(msgs){
-
-					self.app.platform.rtc.load.users(msgs, function(){
-
-						//renders.safemessages(msgs)
-
-						renders.messages(null, msgs, true)
-
-						actions.read()
-					})
-
-				}
-			}, function(){
-				actions.preloader(false)
-			})
-            };
-
-            connect();
+					renders.messages(null, [message], true)
+				})
+			}
 
 			if(chat){
 
-				var m = _.toArray(self.app.platform.rtc.storages[chat.chat.id]._db || {});
+				var m = _.toArray(chat.rtc.storage._db || {});
 
-
-				self.app.platform.rtc.load.users(m, function(){
+				self.app.platform.sdk.messenger.load.messages(m, function(){
 					renders.messages(null, m, true)
+				})
+
+
+				chat.rtc.connect(function(){
+					console.log(chat)
 				})
 
 			}
@@ -1165,10 +1109,11 @@ var chat = (function(){
 
 			$(window).off('focus', actions.read)
 
-			/*delete ws.messages.ENCRYPTEDMESSAGE.CREATED.clbks['chat' + essenseData.view + chat.ThreadID];
-			delete ws.messages.ENCRYPTEDMESSAGE.READ.clbks['chat' + essenseData.view + chat.ThreadID];
+			delete chat.rtc.clbks.receive.message.messenger
 
-			delete ws.messages.ENCRYPTEDMESSAGE.CREATED.refs[chat.ThreadID];*/
+			delete chat.rtc.clbks.receive.messages.messenger
+
+			delete chat.rtc.clbks.send.message.messenger
 		}
 
 
@@ -1193,13 +1138,13 @@ var chat = (function(){
 
 				if (_chat) 
 				{
+					chat = _chat.chat
+					self.app.platform.sdk.chats.info([_chat.chat], function(d){
 
-					self.app.platform.sdk.discussions.info([_chat], function(d){
-
-						chat = _.toArray(d)[0]
+						data.chat = _chat;
 
 
-						data.chat = chat;
+						self.app.platform.sdk.tempmessenger.getChat(_chat.chat)
 
 						data.canEnc = true;
 						
@@ -1243,7 +1188,10 @@ var chat = (function(){
 				bottomcaption = null;
 				topcaption = null;
 
-				self.app.platform.rtc.destroy(chat.chat.id)
+				
+
+
+
 
                 chat = null;
                 clearInterval(chatInterval);
