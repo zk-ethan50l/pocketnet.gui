@@ -111,7 +111,10 @@ var filluser = (function(){
 					var save = el.find('.addCaptcha')
 					var text = '';
 
+					setTimeout(function(){
 						input.focus()
+					}, 150)
+						
 
 					var validate = function(v){
 
@@ -531,7 +534,6 @@ var filluser = (function(){
 
 
 			},
-
 			moneyfail : {
 
 				id : 'moneyfail',
@@ -604,7 +606,6 @@ var filluser = (function(){
 		})
 
 		var getindex = function(current){
-
 			return _.findIndex(arrange, function(s){
 				return s == current
 			})
@@ -904,10 +905,6 @@ var filluser = (function(){
 					var m = '-' + (getindex(current) * w) + 'px'
 
 					line.css('margin-left', m)
-					/*line.animate({
-						'margin-left' : m
-					})*/
-					
 
 					s.closest('.step').addClass('active')
 
@@ -1038,8 +1035,6 @@ var filluser = (function(){
 				})
 			},
 
-			
-
 			settings : function(_el, clbk, pel){
 
 				self.nav.api.load({
@@ -1109,8 +1104,7 @@ var filluser = (function(){
 
 				if(!self.app.user.validate()){
 
-
-					if(self.app.errors.connection()){
+					if (self.app.errors.connection()){
 						self.app.nav.api.load({
 							open : true,
 							href : 'userpage?id=test',
