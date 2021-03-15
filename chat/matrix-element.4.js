@@ -61,6 +61,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("2688");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -104,6 +105,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // load the styles
 var content = __webpack_require__("84b7e");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -145,6 +147,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // load the styles
 var content = __webpack_require__("bb4c");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -186,6 +189,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // load the styles
 var content = __webpack_require__("e387");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -243,14 +247,14 @@ module.exports = exports;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/views/chats.vue?vue&type=template&id=d788efa0&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/views/chats.vue?vue&type=template&id=d788efa0&scoped=true&
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"page chats"},[_c('topheader',{staticClass:"topheader"}),_c('div',{staticClass:"headerSpacer",class:_vm.pocketnet ? ' pocketnet' : ''},[_c('list')],1)],1)}
 var staticRenderFns = []
 
 
 // CONCATENATED MODULE: ./src/views/chats.vue?vue&type=template&id=d788efa0&scoped=true&
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/list/index.vue?vue&type=template&id=e6278434&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/list/index.vue?vue&type=template&id=e6278434&scoped=true&
 var listvue_type_template_id_e6278434_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"chats-list"},[_c('swipe-list',{ref:"list",staticClass:"card",attrs:{"disabled":!_vm.enabled,"items":_vm.chats,"item-key":"id","revealed":_vm.revealed,"item-disabled":function (ref) {
 	var disabled = ref.disabled;
 
@@ -276,10 +280,16 @@ var listvue_type_template_id_e6278434_scoped_true_staticRenderFns = []
 
 // CONCATENATED MODULE: ./src/components/chats/list/index.vue?vue&type=template&id=e6278434&scoped=true&
 
+// EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/objectSpread2.js
+var objectSpread2 = __webpack_require__("5530");
+
+// EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.filter.js
+var es_array_filter = __webpack_require__("4de4");
+
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.esm.js
 var vuex_esm = __webpack_require__("2f62");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/preview/index.vue?vue&type=template&id=395dcdc4&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/preview/index.vue?vue&type=template&id=395dcdc4&scoped=true&
 var previewvue_type_template_id_395dcdc4_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"chatsPreview"},[_c('div',{staticClass:"work"},[_c('div',{staticClass:"previewWrapper"},[_c('div',{staticClass:"iconWrapper"},[_c('chatIcon',{attrs:{"chat":_vm.m_chat}})],1),_c('div',{staticClass:"infoWrapper"},[_c('div',{staticClass:"summaryLine"},[_c('div',{staticClass:"caption"},[_c('chatName',{attrs:{"preview":true,"chat":_vm.m_chat}})],1),_c('div',{staticClass:"time"},[_c('chatTime',{attrs:{"chat":_vm.m_chat}})],1)]),_c('div',{staticClass:"eventsLine"},[(_vm.event)?_c('event',{attrs:{"event":_vm.event,"preview":true}}):_c('div',{staticClass:"emptyEvent"},[_c('span',[_vm._v("Chat created")])])],1)])])])])}
 var previewvue_type_template_id_395dcdc4_scoped_true_staticRenderFns = []
 
@@ -289,7 +299,7 @@ var previewvue_type_template_id_395dcdc4_scoped_true_staticRenderFns = []
 // EXTERNAL MODULE: ./src/components/chats/assets/name.vue + 4 modules
 var assets_name = __webpack_require__("aa20");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/assets/time.vue?vue&type=template&id=397257d7&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/assets/time.vue?vue&type=template&id=397257d7&scoped=true&
 var timevue_type_template_id_397257d7_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"chatTime"},[(_vm.time)?_c('date',{attrs:{"date":_vm.time}}):_c('span',{staticClass:"new"},[_vm._v("New")])],1)}
 var timevue_type_template_id_397257d7_scoped_true_staticRenderFns = []
 
@@ -318,7 +328,7 @@ var timevue_type_template_id_397257d7_scoped_true_staticRenderFns = []
     chat: Object
   },
   computed: {
-    time: function () {
+    time: function time() {
       var _this$chat;
 
       var d = ((_this$chat = this.chat) === null || _this$chat === void 0 ? void 0 : _this$chat.getLastActiveTimestamp()) || -1;
@@ -380,14 +390,16 @@ var events_event = __webpack_require__("6167");
     chatIcon: icon["a" /* default */],
     event: events_event["a" /* default */]
   },
-  data: function () {
+  data: function data() {
     return {
       loading: false
     };
   },
   computed: Object(vuex_esm["c" /* mapState */])({
-    auth: state => state.auth,
-    m_chat: function () {
+    auth: function auth(state) {
+      return state.auth;
+    },
+    m_chat: function m_chat() {
       if (this.chat.roomId) {
         var m_chat = this.core.mtrx.client.getRoom(this.chat.roomId);
 
@@ -398,7 +410,7 @@ var events_event = __webpack_require__("6167");
         return m_chat || {};
       }
     },
-    event: function () {
+    event: function event() {
       if (this.chat.roomId) {
         var events = (this.$store.state.events[this.chat.roomId] || {}).timeline || [];
 
@@ -1292,9 +1304,11 @@ var userspic = __webpack_require__("9767");
 
 
 
+
+
 /* harmony default export */ var list_vue_type_script_lang_js_ = ({
   name: "chatsList",
-  data: function () {
+  data: function data() {
     return {
       loading: false,
       textValue: '',
@@ -1313,101 +1327,86 @@ var userspic = __webpack_require__("9767");
   props: {
     user_data: {
       type: String,
-      default: () => {}
+      default: function _default() {}
     }
   },
-  created: () => {},
+  created: function created() {},
   watch: {//$route: 'getdata'
   },
-
-  beforeRouteEnter(to, from, next) {
+  beforeRouteEnter: function beforeRouteEnter(to, from, next) {
     next();
   },
-
-  beforeRouteUpdate(to, from, next) {
+  beforeRouteUpdate: function beforeRouteUpdate(to, from, next) {
     next();
   },
-
-  beforeDestroy() {
+  beforeDestroy: function beforeDestroy() {
     window.removeEventListener('keydown', this.onKeyDown);
     window.removeEventListener('keyup', this.onKeyUp);
   },
-
-  computed: Object(vuex_esm["c" /* mapState */])({
-    auth: state => state.auth,
-    ...Object(vuex_esm["c" /* mapState */])(['chats'])
-  }),
+  computed: Object(vuex_esm["c" /* mapState */])(Object(objectSpread2["a" /* default */])({
+    auth: function auth(state) {
+      return state.auth;
+    }
+  }, Object(vuex_esm["c" /* mapState */])(['chats']))),
   methods: {
-    dd(v) {
+    dd: function dd(v) {
       console.log(v.target);
     },
-
-    revealFirstRight() {
+    revealFirstRight: function revealFirstRight() {
       this.$refs.list.revealRight(0);
     },
-
-    revealFirstLeft() {
+    revealFirstLeft: function revealFirstLeft() {
       this.$refs.list.revealLeft(0);
     },
-
     // closeFirst() {
     //   this.$refs.list.closeActions(0);
     // },
     // closeAll() {
     //   this.$refs.list.closeActions();
     // },
-    remove(item) {
-      this.$set(this.mockSwipeList, this.page, this.mockSwipeList[this.page].filter(i => i !== item));
+    remove: function remove(item) {
+      this.$set(this.mockSwipeList, this.page, this.mockSwipeList[this.page].filter(function (i) {
+        return i !== item;
+      }));
     },
-
-    setLastEvent(name, {
-      item,
-      index
-    }) {
+    setLastEvent: function setLastEvent(name, _ref) {
+      var item = _ref.item,
+          index = _ref.index;
       this.lastEventDescription = {
-        name,
-        index,
+        name: name,
+        index: index,
         id: item.id
       };
     },
-
-    itemClick(e) {
+    itemClick: function itemClick(e) {
       console.log(e, 'item click');
     },
-
-    fbClick(e) {
+    fbClick: function fbClick(e) {
       console.log(e, 'First Button Click');
     },
-
-    sbClick(e) {
+    sbClick: function sbClick(e) {
       console.log(e, 'Second Button Click');
     },
-
     // keyboard
-    onKeyDown(e) {
+    onKeyDown: function onKeyDown(e) {
       if (e.keyCode !== 16) return;
       this.enabled = false;
     },
-
-    onKeyUp(e) {
+    onKeyUp: function onKeyUp(e) {
       if (e.keyCode !== 16) return;
       this.enabled = true;
     },
-
-    removeRoom(roomId) {
+    removeRoom: function removeRoom(roomId) {
       this.core.mtrx.client.leave(this.chat.roomId); // this.core.mtrx.client.kick(roomId, "@5054637a384444505751513465526f4166656674455632367744316f7a5233387944:matrix.pocketnet.app", 'leave' )
       // this.core.mtrx.client.store.removeRoom(roomId)
       // this.core.mtrx.client.setPowerLevel(roomId, "@504b737a766a48774d577562517065454b6e5168526f6e4742564657634a44624e4a:matrix.pocketnet.app", 100)
     }
-
   },
-
-  mounted() {
+  mounted: function mounted() {
     // ideally should be in some global handler/store
     window.addEventListener('keydown', this.onKeyDown);
     window.addEventListener('keyup', this.onKeyUp);
   }
-
 });
 // CONCATENATED MODULE: ./src/components/chats/list?vue&type=script&lang=js&
  /* harmony default export */ var chats_list_vue_type_script_lang_js_ = (list_vue_type_script_lang_js_); 
@@ -1436,7 +1435,7 @@ var list_component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var list = (list_component.exports);
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/topheader/index.vue?vue&type=template&id=72e91b18&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/topheader/index.vue?vue&type=template&id=72e91b18&scoped=true&
 var topheadervue_type_template_id_72e91b18_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"chatsTopheader"}},[_c('topheader',{scopedSlots:_vm._u([{key:"info",fn:function(){return [_c('span',[_vm._v("Chats")])]},proxy:true},{key:"right",fn:function(){return [_c('div',{staticClass:"iconbutton",on:{"click":_vm.newchatmenu}},[_c('i',{staticClass:"fas fa-plus"})])]},proxy:true}])}),(_vm.newchatopened)?_c('modal',{on:{"close":_vm.newchatmenu},scopedSlots:_vm._u([{key:"header",fn:function(){return [_c('p',[_vm._v("New Chat")])]},proxy:true},{key:"body",fn:function(){return [(_vm.startMode === 'GroupsCreate')?_c('contacts',{attrs:{"mode":_vm.startMode}}):_vm._e()]},proxy:true},{key:"footer",fn:function(){return undefined},proxy:true}],null,false,1049779621)}):_vm._e()],1)}
 var topheadervue_type_template_id_72e91b18_scoped_true_staticRenderFns = []
 
@@ -1455,7 +1454,7 @@ var contacts = __webpack_require__("71da");
   components: {
     contacts: contacts["a" /* default */]
   },
-  data: function () {
+  data: function data() {
     return {
       loading: false,
       newchatopened: false,
@@ -1464,38 +1463,36 @@ var contacts = __webpack_require__("71da");
       startMode: 'GroupsCreate'
     };
   },
-
-  created() {
+  created: function created() {
     this.$store.commit('SET_CURRENT_ROOM', 'all');
   },
-
-  destroyed() {
+  destroyed: function destroyed() {
     this.$store.commit('SET_CURRENT_ROOM', false);
   },
-
   watch: {//$route: 'getdata'
   },
-
-  beforeRouteEnter(to, from, next) {
+  beforeRouteEnter: function beforeRouteEnter(to, from, next) {
     next();
   },
-
-  beforeRouteUpdate(to, from, next) {
+  beforeRouteUpdate: function beforeRouteUpdate(to, from, next) {
     next();
   },
-
   computed: Object(vuex_esm["c" /* mapState */])({
-    auth: state => state.auth
+    auth: function auth(state) {
+      return state.auth;
+    }
   }),
   methods: {
-    newchatmenu: function () {
+    newchatmenu: function newchatmenu() {
       this.newchatopened = !this.newchatopened;
     },
-    newchat: function (contact) {
+    newchat: function newchat(contact) {
+      var _this = this;
+
       this.newchatopened = false;
       var id = this.core.mtrx.kit.tetatetid(contact, this.core.user.userinfo);
-      setTimeout(() => {
-        this.$router.push('chat?id=' + id + '&u=' + contact.id);
+      setTimeout(function () {
+        _this.$router.push('chat?id=' + id + '&u=' + contact.id);
       }, 400);
     }
   }
@@ -1568,12 +1565,12 @@ var topheader_component = Object(componentNormalizer["a" /* default */])(
     topheader: topheader
   },
   computed: Object(vuex_esm["c" /* mapState */])({
-    pocketnet: state => state.pocketnet
+    pocketnet: function pocketnet(state) {
+      return state.pocketnet;
+    }
   }),
   methods: {},
-
-  mounted() {}
-
+  mounted: function mounted() {}
 });
 // CONCATENATED MODULE: ./src/views/chats.vue?vue&type=script&lang=js&
  /* harmony default export */ var views_chatsvue_type_script_lang_js_ = (chatsvue_type_script_lang_js_); 
@@ -1612,6 +1609,7 @@ var chats_component = Object(componentNormalizer["a" /* default */])(
 
 // load the styles
 var content = __webpack_require__("8be4");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -1629,6 +1627,7 @@ module.exports.__inject__ = function (shadowRoot) {
 
 // load the styles
 var content = __webpack_require__("ec50");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -1684,6 +1683,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // load the styles
 var content = __webpack_require__("3114");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -1753,6 +1753,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // load the styles
 var content = __webpack_require__("1c83");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -1784,6 +1785,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("cbcd");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -1829,6 +1831,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("ad92");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -1846,6 +1849,7 @@ module.exports.__inject__ = function (shadowRoot) {
 
 // load the styles
 var content = __webpack_require__("e896");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -1863,6 +1867,7 @@ module.exports.__inject__ = function (shadowRoot) {
 
 // load the styles
 var content = __webpack_require__("0724");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root

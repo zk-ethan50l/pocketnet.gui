@@ -1,6 +1,6 @@
 (window["matrixElement_jsonp"] = window["matrixElement_jsonp"] || []).push([[5],{
 
-/***/ "197b":
+/***/ "197b0":
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -21,6 +21,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("d148");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -52,6 +53,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("4a99");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -69,6 +71,7 @@ module.exports.__inject__ = function (shadowRoot) {
 
 // load the styles
 var content = __webpack_require__("8e4b");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -100,6 +103,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("f1d3");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -145,6 +149,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("5b74");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -185,7 +190,8 @@ __webpack_require__.r(__webpack_exports__);
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__("197b");
+var content = __webpack_require__("197b0");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -215,14 +221,14 @@ __webpack_require__.r(__webpack_exports__);
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/views/settings.vue?vue&type=template&id=b6e443b4&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/views/settings.vue?vue&type=template&id=b6e443b4&scoped=true&
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"page settings"},[_c('topheader',{staticClass:"topheader"}),_c('div',{staticClass:"headerSpacer",class:_vm.pocketnet ? ' pocketnet' : ''},[_c('settings')],1)],1)}
 var staticRenderFns = []
 
 
 // CONCATENATED MODULE: ./src/views/settings.vue?vue&type=template&id=b6e443b4&scoped=true&
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/settings/index.vue?vue&type=template&id=49de8484&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/settings/index.vue?vue&type=template&id=49de8484&scoped=true&
 var settingsvue_type_template_id_49de8484_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"settings"}},[_c('div',{staticClass:"infoPart"},[_c('div',{staticClass:"inputWrapper"},[_vm._m(0),_c('div',{staticClass:"forInput"},[_c('select',{attrs:{"id":"theme"},on:{"change":_vm.setTheme}},_vm._l((_vm.themes),function(name,i){return _c('option',{key:i,domProps:{"selected":i == _vm.theme,"value":i}},[_vm._v(" "+_vm._s(name)+" ")])}),0)])])])])}
 var settingsvue_type_template_id_49de8484_scoped_true_staticRenderFns = [function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"label"},[_c('label',{attrs:{"for":"theme"}},[_vm._v("Theme:")])])}]
 
@@ -237,21 +243,27 @@ var vuex_esm = __webpack_require__("2f62");
 /* harmony default export */ var settings_vue_type_script_lang_js_ = ({
   name: 'settings',
   props: {},
-  data: function () {
+  data: function data() {
     return {
       loading: false
     };
   },
-  created: () => {},
+  created: function created() {},
   watch: {//$route: 'getdata'
   },
   computed: Object(vuex_esm["c" /* mapState */])({
-    auth: state => state.auth,
-    themes: state => state.themes,
-    theme: state => state.theme
+    auth: function auth(state) {
+      return state.auth;
+    },
+    themes: function themes(state) {
+      return state.themes;
+    },
+    theme: function theme(state) {
+      return state.theme;
+    }
   }),
   methods: {
-    setTheme: function (evt) {
+    setTheme: function setTheme(evt) {
       var theme = evt.target.value;
       console.log('root', this.$el, this.$root);
       this.$store.commit('theme', {
@@ -297,7 +309,7 @@ var component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var settings = (component.exports);
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/settings/topheader/index.vue?vue&type=template&id=82c1c3c8&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"90101cb0-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/settings/topheader/index.vue?vue&type=template&id=82c1c3c8&scoped=true&
 var topheadervue_type_template_id_82c1c3c8_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"settingsTopheader"}},[_c('topheader',{scopedSlots:_vm._u([{key:"left",fn:function(){return [_c('backButton',{attrs:{"action":"back"}})]},proxy:true},{key:"info",fn:function(){return [_c('span',[_vm._v("Settings")])]},proxy:true},{key:"right",fn:function(){return undefined},proxy:true}])})],1)}
 var topheadervue_type_template_id_82c1c3c8_scoped_true_staticRenderFns = []
 
@@ -309,25 +321,24 @@ var topheadervue_type_template_id_82c1c3c8_scoped_true_staticRenderFns = []
 /* harmony default export */ var topheader_vue_type_script_lang_js_ = ({
   name: 'settingsTopheader',
   props: {},
-  data: function () {
+  data: function data() {
     return {
       loading: false
     };
   },
-  created: () => {},
+  created: function created() {},
   watch: {//$route: 'getdata'
   },
-
-  beforeRouteEnter(to, from, next) {
+  beforeRouteEnter: function beforeRouteEnter(to, from, next) {
     next();
   },
-
-  beforeRouteUpdate(to, from, next) {
+  beforeRouteUpdate: function beforeRouteUpdate(to, from, next) {
     next();
   },
-
   computed: Object(vuex_esm["c" /* mapState */])({
-    auth: state => state.auth
+    auth: function auth(state) {
+      return state.auth;
+    }
   }),
   methods: {}
 });
@@ -399,12 +410,12 @@ var topheader_component = Object(componentNormalizer["a" /* default */])(
     topheader: topheader
   },
   computed: Object(vuex_esm["c" /* mapState */])({
-    pocketnet: state => state.pocketnet
+    pocketnet: function pocketnet(state) {
+      return state.pocketnet;
+    }
   }),
   methods: {},
-
-  mounted() {}
-
+  mounted: function mounted() {}
 });
 // CONCATENATED MODULE: ./src/views/settings.vue?vue&type=script&lang=js&
  /* harmony default export */ var views_settingsvue_type_script_lang_js_ = (settingsvue_type_script_lang_js_); 
@@ -481,6 +492,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // load the styles
 var content = __webpack_require__("5939");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -510,6 +522,7 @@ __webpack_require__.r(__webpack_exports__);
 
 // load the styles
 var content = __webpack_require__("253f");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
@@ -541,6 +554,7 @@ module.exports = exports;
 
 // load the styles
 var content = __webpack_require__("facc");
+if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to Shadow Root
