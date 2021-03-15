@@ -20214,13 +20214,17 @@ vue__WEBPACK_IMPORTED_MODULE_16__["default"].use(g);
       harisCalvin: {
         address: _application_functions_js__WEBPACK_IMPORTED_MODULE_15__[/* default */ "a"].hexEncode('PXEWRce8siwbQWArQWyjnooogAEieHwhVd'),
         privateKey: '218bcb76df20438c1431c0394a42947f78f279bea987d7b238bfbd1cb1533b62'
+      },
+      oneSomeoneNigga: {
+        address: _application_functions_js__WEBPACK_IMPORTED_MODULE_15__[/* default */ "a"].hexEncode('PGyjEoqmmK2tm6xmg69hGoSNM6hUrc4VfE'),
+        privateKey: '254f5b9394f0490e78b41c6bf615bfd8e290fde3fb6d862f166b181b35764b06'
       }
     };
     var actualUser = {
       address: this.address ? _application_functions_js__WEBPACK_IMPORTED_MODULE_15__[/* default */ "a"].hexEncode(this.address) : '',
       privateKey: this.privatekey
     };
-    var user = this.address && this.privatekey ? actualUser : testUsers['fakeFuture'];
+    var user = this.address && this.privatekey ? actualUser : testUsers['Faketravis'];
     console.log('>>>>>>>>>>user', user, testUsers, this.address, this.privatekey);
     core = new _application_index_js__WEBPACK_IMPORTED_MODULE_17__[/* default */ "a"](this, {
       mtrx: {
@@ -46620,6 +46624,7 @@ class MTRX {
         let accessAwait = yield _this.getAccess().then(r => {
           return r;
         });
+        let asd = _this;
 
         _this.core.store.commit('setUser', accessAwait);
 
@@ -46630,11 +46635,36 @@ class MTRX {
         let enableCrypto = yield _this.client.isCryptoEnabled();
         console.log(accessAwait, "accessAwait");
         let start = yield _this.client.startClient({
-          initialSyncLimit: 1
+          initialSyncLimit: 30
         });
+
+        _this.client.on("sync", function (state, prevState, data) {
+          switch (state) {
+            case "ERROR":
+              // update UI to say "Connection Lost"
+              break;
+
+            case "SYNCING":
+              // update UI to remove any "Connection Lost" message
+              console.log("SYNCING/////////", asd);
+              break;
+
+            case "PREPARED":
+              // the client instance is ready to be queried.
+              console.log("PREPARED/////", asd.core.store.dispatch('FETCH_CHATS'));
+              break;
+          }
+        });
+
+        let deviceId = _this.core.mtrx.client.deviceId;
+
+        let mId = _this.core.mtrx.client.getUserId();
+
+        console.log(_this.core.mtrx.client.getStoredDevice(mId, deviceId), "matrixClient");
+        console.log(_this.core.mtrx.client.getDevices, "matrixClient");
         let prepare = yield _this.core.mtrx.client.prepareKeyBackupVersion(_this.core.mtrx.credentials.password);
-        let createBackups = yield _this.core.mtrx.client.createKeyBackupVersion(prepare);
-        console.log(init, enableCrypto, start, createBackups);
+        let createBackups = yield _this.core.mtrx.client.createKeyBackupVersion(prepare); // console.log(init, enableCrypto, start, createBackups)
+
         return _this.ready = true;
       } catch (e) {
         console.log(e, "startError");
@@ -46745,10 +46775,11 @@ class MTRX {
       this.core.store.dispatch('TYPING_EVENT', member);
     });
     this.client.on('sync', (state, prevState, res) => {
+      console.log(state, "stateSync");
       this.client.setGlobalErrorOnUnknownDevices(false);
 
       if (state === 'PREPARED') {
-        //console.log("prepared");
+        console.log("prepared");
         this.ready = true;
       }
 
@@ -74092,12 +74123,12 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=51adb3d3&shadow
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"e0074ba8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=7b73275c&shadow
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"app",attrs:{"id":"matrix-root"}},[(_vm.expanded)?_c('div',{staticClass:"collapse",on:{"click":_vm.collapse}},[_vm._m(0)]):_vm._e(),(_vm.expanded)?_c('div',[_c('MainWrapper'),_c('transition',{attrs:{"name":"fade"}},[(_vm.iconshow)?_c('fixedmessageicon'):_vm._e()],1),(_vm.loading)?_c('preloader'):_vm._e(),_c('transition',{attrs:{"name":"fade"}},[(_vm.unauthorized)?_c('div',{staticClass:"fixedallwrapper offline"},[_c('div',{staticClass:"table"},[_c('div',{staticClass:"cell"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-wifi"})]),_c('div',{staticClass:"label"},[_vm._v(" Unauthorized ")])])])]):_vm._e()])],1):_c('div',{staticClass:"collapsed",on:{"click":_vm.expand}},[_c('div',{staticClass:"angle"}),_c('div',{staticClass:"title"},[_vm._v(" Chat ")]),_vm._m(1)])])}
 var staticRenderFns = [function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"iconbutton"},[_c('i',{staticClass:"fas fa-times"})])},function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"angle"},[_c('div',{staticClass:"expand"},[_c('i',{staticClass:"fas fa-arrow-up"})])])}]
 
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=51adb3d3&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=7b73275c&shadow
 
 // EXTERNAL MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--12-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=script&lang=js&shadow
 var Appvue_type_script_lang_js_shadow = __webpack_require__("2425");
