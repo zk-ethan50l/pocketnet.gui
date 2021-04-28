@@ -185369,9 +185369,9 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     this.sdk = sdk;
     this.sync = '';
     this.nd = false;
-    this.version = 2;
-    this.dversion = '1';
-    this.devicekey = 'm5_device';
+    this.version = 3;
+    this.dversion = '2';
+    this.devicekey = 'm7_device';
   }
 
   Object(createClass["a" /* default */])(MTRX, [{
@@ -185404,18 +185404,31 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       return setCredentials;
     }()
   }, {
-    key: "getDevice",
-    value: function getDevice() {
-      var device = localStorage[this.devicekey] || '';
+    key: "getDevices",
+    value: function getDevices() {
+      var devices = localStorage[this.devicekey] || '';
 
-      if (device) {
+      if (devices) {
         try {
-          var d = JSON.parse(device);
+          var d = JSON.parse(devices);
           return d;
         } catch (e) {}
       }
 
-      return null;
+      return {};
+    }
+  }, {
+    key: "setDevice",
+    value: function setDevice(device, userkey) {
+      var devices = this.getDevices();
+      devices[userkey] = device;
+      localStorage[this.devicekey] = JSON.stringify(devices);
+    }
+  }, {
+    key: "getDevice",
+    value: function getDevice(userkey) {
+      var devices = this.getDevices();
+      return devices[userkey] || null;
     }
   }, {
     key: "getFingerprint",
@@ -185479,14 +185492,14 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 };
                 _context3.prev = 6;
                 device = '';
-                dall = this.getDevice();
+                dall = this.getDevice(user);
 
                 if (dall) {
                   device = dall.deviceId;
                 }
 
                 if (device) {
-                  _context3.next = 15;
+                  _context3.next = 16;
                   break;
                 }
 
@@ -185495,48 +185508,49 @@ var mtrx_MTRX = /*#__PURE__*/function () {
 
               case 13:
                 device = _context3.sent;
+                device = device + user;
                 this.nd = true;
 
-              case 15:
-                _context3.next = 17;
+              case 16:
+                _context3.next = 18;
                 return client.login("m.login.password", {
                   user: user,
                   password: password,
                   device_id: device
                 });
 
-              case 17:
+              case 18:
                 return _context3.abrupt("return", _context3.sent);
 
-              case 20:
-                _context3.prev = 20;
+              case 21:
+                _context3.prev = 21;
                 _context3.t0 = _context3["catch"](6);
-                _context3.next = 24;
+                _context3.next = 25;
                 return client.isUsernameAvailable(user);
 
-              case 24:
+              case 25:
                 checkUser = _context3.sent;
 
                 if (!checkUser) {
-                  _context3.next = 29;
+                  _context3.next = 30;
                   break;
                 }
 
-                _context3.next = 28;
+                _context3.next = 29;
                 return client.register(user, password, this.credentials.sessionId, auth);
 
-              case 28:
+              case 29:
                 return _context3.abrupt("return", _context3.sent);
 
-              case 29:
+              case 30:
                 throw new Error('cantregister');
 
-              case 30:
+              case 31:
               case "end":
                 return _context3.stop();
             }
           }
-        }, _callee3, this, [[6, 20]]);
+        }, _callee3, this, [[6, 21]]);
       }));
 
       function loginOrRegister() {
@@ -185554,8 +185568,12 @@ var mtrx_MTRX = /*#__PURE__*/function () {
           while (1) {
             switch (_context4.prev = _context4.next) {
               case 0:
-                _context4.next = 2;
-                return this.setCredentials();
+                if (this.credentials) {
+                  _context4.next = 2;
+                  break;
+                }
+
+                throw new Error('cantloginorregister');
 
               case 2:
                 _context4.next = 4;
@@ -185573,7 +185591,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                   cryptoStore: new LocalStorageCryptoStore(localStorage),
                   timelineSupport: true,
                   logger: false,
-                  deviceToImport: this.getDevice(),
+                  deviceToImport: this.getDevice(this.credentials.user.toLowerCase()),
                   prefix: sdk.PREFIX_R0
                 };
                 return _context4.abrupt("return", this.access);
@@ -185612,10 +185630,11 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       if (version < this.version) {
         this.clearstorage('crypto.');
         this.clearstorage('session.');
-        delete localStorage['m_device'];
-        delete localStorage['m2_device'];
-        delete localStorage['m3_device'];
-        delete localStorage['m4_device'];
+        var keys = ['', '2', '3', '4', '5', '6'];
+
+        mtrx_.each(keys, function (key) {
+          delete localStorage['m' + key + '_device'];
+        });
       }
 
       localStorage.matrixversion = this.version;
@@ -185632,57 +185651,63 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 _context5.prev = 0;
                 this.clearstore();
                 _context5.next = 4;
-                return this.getAccess();
+                return this.setCredentials();
 
               case 4:
+                _context5.next = 6;
+                return this.getAccess();
+
+              case 6:
                 accessAwait = _context5.sent;
                 this.core.store.commit('setUser', accessAwait);
-                _context5.next = 8;
+                _context5.next = 10;
                 return sdk.createClient(this.access);
 
-              case 8:
+              case 10:
                 this.client = _context5.sent;
                 this.store = this.client.store;
                 this.ready = true;
-                _context5.next = 13;
+                _context5.next = 15;
                 return this.client.initCrypto();
 
-              case 13:
-                _context5.next = 15;
+              case 15:
+                _context5.next = 17;
                 return this.client.startClient({
                   initialSyncLimit: 10
                 });
 
-              case 15:
-                _context5.next = 17;
+              case 17:
+                this.client.setGlobalErrorOnUnknownDevices(false);
+                _context5.next = 20;
                 return this.client.exportDevice();
 
-              case 17:
+              case 20:
                 device = _context5.sent;
-                localStorage[this.devicekey] = JSON.stringify(device);
+                this.setDevice(device, this.credentials.user.toLowerCase());
 
                 if (this.nd) {
                   this.bkp();
                 } //this.bkp()
 
 
-                _context5.next = 25;
+                _context5.next = 29;
                 break;
 
-              case 22:
-                _context5.prev = 22;
+              case 25:
+                _context5.prev = 25;
                 _context5.t0 = _context5["catch"](0);
+                console.log("E", _context5.t0);
                 return _context5.abrupt("return", _context5.t0);
 
-              case 25:
+              case 29:
                 return _context5.abrupt("return", true);
 
-              case 26:
+              case 30:
               case "end":
                 return _context5.stop();
             }
           }
-        }, _callee5, this, [[0, 22]]);
+        }, _callee5, this, [[0, 25]]);
       }));
 
       function createClient() {
@@ -185813,8 +185838,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       this.client.on('sync', function (state, prevState, res) {
         if (state === 'SYNCING') {
           _this8.chatsready = true;
-
-          _this8.client.setGlobalErrorOnUnknownDevices(false);
 
           _this8.core.store.commit('SET_CHATS_READY', true);
         }
