@@ -19899,7 +19899,7 @@ vue__WEBPACK_IMPORTED_MODULE_29__["default"].use(g);
       address: this.address ? _application_functions_js__WEBPACK_IMPORTED_MODULE_28__[/* default */ "a"].hexEncode(this.address) : '',
       privateKey: this.privatekey
     };
-    var user = this.address && this.privatekey ? actualUser : testUsers['oneSomeoneNigga'];
+    var user = this.address && this.privatekey ? actualUser : testUsers['edSheeran'];
     core = new _application_index_js__WEBPACK_IMPORTED_MODULE_30__[/* default */ "a"](this, {
       mtrx: {
         baseUrl: 'https://matrix.pocketnet.app',
@@ -86218,12 +86218,12 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"2d888c15-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=45b0e8b2&shadow
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"2d888c15-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=1e03be7e&shadow
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"app",class:{'bin' : _vm.pocketnet, 'fix' : _vm.pocketnet, 'bout' : !_vm.pocketnet, minimized: _vm.minimized, active: _vm.active},attrs:{"id":"matrix-root"}},[_c('div',{staticClass:"chatwrapper",on:{"click":_vm.iteraction}},[_c('div',[_c('MainWrapper'),_c('transition',{attrs:{"name":"fade"}},[(_vm.iconshow)?_c('fixedmessageicon'):_vm._e()],1),(_vm.globalpreloader)?_c('preloader'):_vm._e(),_c('transition',{attrs:{"name":"fade"}},[(_vm.unauthorized)?_c('div',{staticClass:"fixedallwrapper offline"},[_c('div',{staticClass:"table"},[_c('div',{staticClass:"cell"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-wifi"})]),_c('div',{staticClass:"label"},[_vm._v(" Unauthorized ")])])])]):_vm._e()])],1)])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=45b0e8b2&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=1e03be7e&shadow
 
 // EXTERNAL MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--12-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=script&lang=js&shadow
 var Appvue_type_script_lang_js_shadow = __webpack_require__("2425");
@@ -96039,7 +96039,7 @@ var store = new vuex__WEBPACK_IMPORTED_MODULE_10__[/* default */ "a"].Store({
       state.pocketnet = '';
       state.current_user = {};
       state.minimized = true;
-      state.active = true;
+      state.active = false;
       state.activeBlock = {};
       state.globalpreloader = false;
       state.allnotifications = 0;
@@ -182623,6 +182623,9 @@ var classCallCheck = __webpack_require__("d4ec");
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/defineProperty.js
 var defineProperty = __webpack_require__("ade3");
 
+// EXTERNAL MODULE: ./node_modules/core-js/modules/es.function.name.js
+var es_function_name = __webpack_require__("b0c0");
+
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.object.to-string.js
 var es_object_to_string = __webpack_require__("d3b7");
 
@@ -182656,9 +182659,6 @@ var es_array_concat = __webpack_require__("99af");
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.map.js
 var es_array_map = __webpack_require__("d81d");
-
-// EXTERNAL MODULE: ./node_modules/core-js/modules/es.function.name.js
-var es_function_name = __webpack_require__("b0c0");
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/web.dom-collections.for-each.js
 var web_dom_collections_for_each = __webpack_require__("159b");
@@ -185469,7 +185469,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 throw new Error('cantloginorregister');
 
               case 2:
-                console.log('sdk', sdk);
                 client = sdk.createClient({
                   baseUrl: this.baseUrl
                 });
@@ -185478,7 +185477,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 auth = {
                   type: "m.login.dummy"
                 };
-                _context3.prev = 7;
+                _context3.prev = 6;
                 device = '';
                 dall = this.getDevice();
 
@@ -185487,58 +185486,57 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 }
 
                 if (device) {
-                  _context3.next = 16;
+                  _context3.next = 15;
                   break;
                 }
 
-                _context3.next = 14;
+                _context3.next = 13;
                 return this.getFingerprint();
 
-              case 14:
+              case 13:
                 device = _context3.sent;
                 this.nd = true;
 
-              case 16:
-                _context3.next = 18;
+              case 15:
+                _context3.next = 17;
                 return client.login("m.login.password", {
                   user: user,
                   password: password,
                   device_id: device
                 });
 
-              case 18:
+              case 17:
                 return _context3.abrupt("return", _context3.sent);
 
-              case 21:
-                _context3.prev = 21;
-                _context3.t0 = _context3["catch"](7);
-                console.log("E", _context3.t0);
-                _context3.next = 26;
+              case 20:
+                _context3.prev = 20;
+                _context3.t0 = _context3["catch"](6);
+                _context3.next = 24;
                 return client.isUsernameAvailable(user);
 
-              case 26:
+              case 24:
                 checkUser = _context3.sent;
 
                 if (!checkUser) {
-                  _context3.next = 31;
+                  _context3.next = 29;
                   break;
                 }
 
-                _context3.next = 30;
+                _context3.next = 28;
                 return client.register(user, password, this.credentials.sessionId, auth);
 
-              case 30:
+              case 28:
                 return _context3.abrupt("return", _context3.sent);
 
-              case 31:
+              case 29:
                 throw new Error('cantregister');
 
-              case 32:
+              case 30:
               case "end":
                 return _context3.stop();
             }
           }
-        }, _callee3, this, [[7, 21]]);
+        }, _callee3, this, [[6, 20]]);
       }));
 
       function loginOrRegister() {
@@ -185668,19 +185666,18 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 } //this.bkp()
 
 
-                _context5.next = 26;
+                _context5.next = 25;
                 break;
 
               case 22:
                 _context5.prev = 22;
                 _context5.t0 = _context5["catch"](0);
-                console.log("E", _context5.t0);
                 return _context5.abrupt("return", _context5.t0);
 
-              case 26:
+              case 25:
                 return _context5.abrupt("return", true);
 
-              case 27:
+              case 26:
               case "end":
                 return _context5.stop();
             }
@@ -185782,6 +185779,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         return Promise.resolve(mtrx_.find(reciepts, function (reciept) {
           var m = _this7.me(reciept.userId);
 
+          console.log("MMM", m, reciept.type);
           return reciept.type == 'm.read' && (me && m || !m && !me);
         }));
       });
@@ -185795,8 +185793,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       var userId = this.core.mtrx.client.credentials.userId;
       this.client.on("RoomMember.membership", function (event, member) {
         _this8.waitchats().then(function (r) {
-          console.log('event.getSender()', event.getSender(), userId);
-
           if ((member.membership === "invite" || member.membership === "join") && event.getSender() !== userId) {
             _this8.core.notifier.event(event);
           }
@@ -185806,7 +185802,9 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         _this8.waitchats().then(function (r) {
           _this8.core.store.dispatch('FETCH_EVENTS');
 
-          _this8.core.notifier.event(message);
+          if (message.getSender() !== userId) {
+            _this8.core.notifier.event(message);
+          }
         });
       });
       this.client.on("RoomMember.typing", function (event, member) {
@@ -185837,6 +185835,17 @@ var mtrx_MTRX = /*#__PURE__*/function () {
 
         return Promise.resolve();
       });
+    }
+  }, {
+    key: "destroy",
+    value: function destroy() {
+      if (this.client) {
+        this.client.stopClient();
+      }
+
+      this.chatsready = false;
+      this.ready = false;
+      this.error = false;
     }
   }, {
     key: "uploadContent",
@@ -185959,7 +185968,7 @@ var notifier_Notifier = /*#__PURE__*/function () {
       this.core.mtrx.isReaded(_event, true).then(function (readed) {
         if (!_this2.core.mtrx.me(_event.getSender()) && _event.getSender() && !readed && _event.getSender() !== _this2.core.mtrx.client.credentials.userId) {
           _this2.core.user.usersInfo([functions["a" /* default */].getmatrixid(_event.getSender())]).then(function (info) {
-            if (info && info[0] && pushAction.notify && timeFromNow === 'in a few seconds' || timeFromNow === 'a few seconds ago') {
+            if (info && info[0] && pushAction.notify && (timeFromNow === 'in a few seconds' || timeFromNow === 'a few seconds ago')) {
               _this2.message(_event, info[0]);
             }
           });
@@ -186233,7 +186242,7 @@ var api_Api = function Api(core, servers) {
       if (!data) data = {};
       var cp = data.parameters;
       data.method = method;
-      data.node = '64.235.41.74';
+      data.node = '185.148.147.15';
       data.parameters = functions["a" /* default */].hexEncode(JSON.stringify(data.parameters || ""));
 
       if (window.POCKETNETINSTANCE) {
@@ -186439,6 +186448,7 @@ var listeners_OnlineListener = function OnlineListener(platform) {
 
 
 
+
 var application_require = __webpack_require__("1ed6"),
     MatrixCall = application_require.MatrixCall;
 
@@ -186455,7 +186465,8 @@ var application_Core = function Core(vm, p) {
   Object(defineProperty["a" /* default */])(this, "destroy", function () {
     this.store.commit('clearall');
     this.removeEvents();
-    this.vm.$router.push('/chats');
+    if (!this.vm.$route.name != 'chats') this.vm.$router.push('/chats');
+    this.mtrx.destroy();
   });
 
   Object(defineProperty["a" /* default */])(this, "init", function () {
