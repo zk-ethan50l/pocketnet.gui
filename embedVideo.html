@@ -23,14 +23,14 @@
 
         const isVideEmbed = urlParams.get('embed');
 
-        const [host, id, txid] = [urlParams.get('host'), urlParams.get('id'), urlParams.get('txid')];
+        const [host, id, s] = [urlParams.get('host'), urlParams.get('id'), urlParams.get('s')];
 
-        if (!isVideEmbed || !host || !id || !txid) return;
+        if (!isVideEmbed || !host || !id || !s) return;
 
         PeerTubeEmbeding.main(elem, id, {
           host,
           videoEmbedded: true,
-          txid,
+          txid: s,
         });
       };
 
