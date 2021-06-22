@@ -99598,16 +99598,18 @@ var application_Core = function Core(vm, p) {
   });
 
   if (!p) p = {};
+  var listofproxies = functions["a" /* default */].deep(window, 'window.POCKETNETINSTANCE.options.listofproxies') || [{
+    host: 'pocketnet.app',
+    port: 8899,
+    wss: 8099
+  }, {
+    host: '1.pocketnet.app',
+    port: 8899,
+    wss: 8099
+  }];
+  console.log("listofproxies", listofproxies);
   this.options = {
-    listofproxies: [{
-      host: 'pocketnet.app',
-      port: 8899,
-      wss: 8099
-    }, {
-      host: '1.pocketnet.app',
-      port: 8899,
-      wss: 8099
-    }]
+    listofproxies: listofproxies
   };
   this.apiHandlers = {
     error: function error() {},
