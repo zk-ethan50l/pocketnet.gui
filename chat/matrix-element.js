@@ -89589,12 +89589,12 @@ var component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var footerChat = (component.exports);
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"1107de26-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/gallery/index.vue?vue&type=template&id=43cda078&
-var galleryvue_type_template_id_43cda078_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return (_vm.images && _vm.images.length)?_c('v-photoswipe',{attrs:{"isOpen":_vm.isOpen,"items":_vm.images,"options":_vm.options},on:{"close":_vm.close}}):_vm._e()}
-var galleryvue_type_template_id_43cda078_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"1107de26-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/gallery/index.vue?vue&type=template&id=fc58e256&
+var galleryvue_type_template_id_fc58e256_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return (_vm.images && _vm.images.length)?_c('v-photoswipe',{attrs:{"isOpen":_vm.isOpen,"items":_vm.images,"options":_vm.options},on:{"close":_vm.close}}):_vm._e()}
+var galleryvue_type_template_id_fc58e256_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/gallery/index.vue?vue&type=template&id=43cda078&
+// CONCATENATED MODULE: ./src/components/gallery/index.vue?vue&type=template&id=fc58e256&
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.number.constructor.js
 var es_number_constructor = __webpack_require__("a9e3");
@@ -89618,7 +89618,8 @@ var es_number_constructor = __webpack_require__("a9e3");
         index: 0,
         arrowEl: true,
         fullscreenEl: false,
-        shareEl: false
+        shareEl: false,
+        history: false
       }
     };
   },
@@ -89650,8 +89651,8 @@ var es_number_constructor = __webpack_require__("a9e3");
 
 var gallery_component = Object(componentNormalizer["a" /* default */])(
   components_galleryvue_type_script_lang_js_,
-  galleryvue_type_template_id_43cda078_render,
-  galleryvue_type_template_id_43cda078_staticRenderFns,
+  galleryvue_type_template_id_fc58e256_render,
+  galleryvue_type_template_id_fc58e256_staticRenderFns,
   false,
   null,
   null,
