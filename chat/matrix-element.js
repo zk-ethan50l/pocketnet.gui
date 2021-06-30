@@ -142376,7 +142376,9 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
   };
 
   self.canBeEncrypt = function (time) {
-    if (pcrypto.user && pcrypto.user.private && users[pcrypto.user.userinfo.id] && self.preparedUsers(time).length / _.toArray(usersinfo).length > 0.6) {
+    console.log('usersinfo', usersinfo);
+
+    if (pcrypto.user && pcrypto.user.private && users[pcrypto.user.userinfo.id] && _.toArray(usersinfo).length > 1 && self.preparedUsers(time).length / _.toArray(usersinfo).length > 0.6) {
       return true;
     }
 
@@ -142405,6 +142407,8 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
   };
 
   var getuserseventshistory = function getuserseventshistory() {
+    console.log('chat.currentState.getStateEvents("m.room.member")', chat.currentState.getStateEvents("m.room.member"));
+
     var history = _.filter(_.map(chat.currentState.getStateEvents("m.room.member"), function (ue) {
       var event = ue.event;
       var membership = event.content.membership;
@@ -142443,6 +142447,7 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
 
   var getusershistory = function getusershistory() {
     var history = getuserseventshistory();
+    console.log('history', history);
 
     _.each(history, function (ui) {
       if (!users[ui.id]) {
@@ -142526,7 +142531,7 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
       var sum = {};
 
       _.each(users, function (user) {
-        if (user.id == pcrypto.user.userinfo.id) {
+        if (user.id == pcrypto.user.userinfo.id && users.length > 1) {
           return;
         }
 
@@ -142750,33 +142755,34 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
 
             case 3:
               if (!(i < users.length)) {
-                _context4.next = 12;
+                _context4.next = 13;
                 break;
               }
 
               user = users[i];
+              console.log('users', users);
 
               if (!(user.id != pcrypto.user.userinfo.id || users.length <= 1)) {
-                _context4.next = 9;
+                _context4.next = 10;
                 break;
               }
 
-              _context4.next = 8;
+              _context4.next = 9;
               return self.encrypt(user.id, text);
 
-            case 8:
+            case 9:
               encryptedEvent.body[user.id] = _context4.sent;
 
-            case 9:
+            case 10:
               i++;
               _context4.next = 3;
               break;
 
-            case 12:
+            case 13:
               encryptedEvent.body = _application_functions__WEBPACK_IMPORTED_MODULE_35__[/* default */ "a"].Base64.encode(JSON.stringify(encryptedEvent.body));
               return _context4.abrupt("return", encryptedEvent);
 
-            case 14:
+            case 15:
             case "end":
               return _context4.stop();
           }
