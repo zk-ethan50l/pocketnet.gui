@@ -142232,12 +142232,12 @@ exports.f = DESCRIPTORS ? $defineProperty : function defineProperty(O, P, Attrib
 /* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_4__);
 /* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("ddb0");
 /* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("7db0");
-/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__("d81d");
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__("e6cf");
-/* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("d81d");
+/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__("e6cf");
+/* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__("7db0");
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8__);
 /* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__("25f0");
 /* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__("a15b");
@@ -142364,17 +142364,18 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
     users = {};
   };
 
+  var cache = {};
+
   self.preparedUsers = function (time) {
     return _.filter(getusersinfobytime(time), function (ui) {
-      return ui.keys && ui.keys.length == m && !_.find(ui.keys, function (k) {
-        return !bitcoin.ecc.isPoint(Buffer.from(k, 'hex'));
-      });
+      return ui.keys && ui.keys.length == m;
+      /* && !_.find(ui.keys, function(k){
+      return !bitcoin.ecc.isPoint(Buffer.from(k, 'hex'))
+      })*/
     });
   };
 
   self.canBeEncrypt = function (time) {
-    return false;
-
     if (pcrypto.user && pcrypto.user.private && users[pcrypto.user.userinfo.id] && self.preparedUsers(time).length / _.toArray(usersinfo).length > 0.6) {
       return true;
     }
@@ -142403,7 +142404,7 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
     });
   };
 
-  var getusershistory = function getusershistory() {
+  var getuserseventshistory = function getuserseventshistory() {
     var history = _.filter(_.map(chat.currentState.getStateEvents("m.room.member"), function (ue) {
       var event = ue.event;
       var membership = event.content.membership;
@@ -142424,6 +142425,24 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
     history = _.sortBy(history, function (ui) {
       return ui.time;
     });
+    return history;
+  };
+
+  var period = function period(time) {
+    var period = 0;
+    var h = getuserseventshistory();
+
+    for (var i = h.length - 1; i >= 0; i--) {
+      if (h[i].time > time && !period) {
+        period = i;
+      }
+    }
+
+    return period;
+  };
+
+  var getusershistory = function getusershistory() {
+    var history = getuserseventshistory();
 
     _.each(history, function (ui) {
       if (!users[ui.id]) {
@@ -142481,6 +142500,21 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
     });
   };
 
+  var eaac = {
+    aeskeys: function aeskeys(time, block) {
+      if (!time) time = 1;
+      if (!block) block = 1;
+      var timep = period(time);
+      var k = timep + '-' + block;
+
+      if (cache[k]) {
+        return cache[k];
+      }
+
+      cache[k] = eaa.aeskeys(time, block);
+      return cache[k];
+    }
+  };
   var eaa = {
     cuhash: function cuhash(users, num, block) {
       return pbkdf2.pbkdf2Sync(SHA2.sha224(_.map(users, function (u) {
@@ -142492,6 +142526,10 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
       var sum = {};
 
       _.each(users, function (user) {
+        if (user.id == pcrypto.user.userinfo.id) {
+          return;
+        }
+
         var publics = _.map(user.keys, function (key) {
           return Buffer.from(key, 'hex');
         });
@@ -142532,12 +142570,12 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
 
       for (var i = 0; i < m; i++) {
         var ch = this.cuhash(users, i, block);
-        var mul = bitcoin.ecc.pointMultiply(_points[i], ch);
+        var mul = bitcoin.ecc.pointMultiply(_points[i], ch, undefined, true);
 
         if (!i) {
           sum = mul;
         } else {
-          sum = bitcoin.ecc.pointAdd(sum, mul);
+          sum = bitcoin.ecc.pointAdd(sum, mul, undefined, true);
         }
       }
 
@@ -142549,8 +142587,12 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
       var su = {};
 
       _.each(us, function (s, id) {
-        su[id] = bitcoin.ecc.pointMultiply(s, c);
-        su[id] = pbkdf2.pbkdf2Sync(su[id].toString('hex'), salt, 64, 32, 'sha512');
+        console.log("ID", id, pcrypto.user.userinfo.id);
+
+        if (id != pcrypto.user.userinfo.id) {
+          su[id] = bitcoin.ecc.pointMultiply(s, c, undefined, true);
+          su[id] = pbkdf2.pbkdf2Sync(su[id].toString('hex'), salt, 64, 32, 'sha512');
+        }
       });
 
       return su;
@@ -142565,27 +142607,26 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
           switch (_context.prev = _context.next) {
             case 0:
               encrypted = _ref2.encrypted, nonce = _ref2.nonce;
-              keys = eaa.aeskeys(time, block);
-              console.log('keys', keys);
+              keys = eaac.aeskeys(time, block);
 
               if (!keys[userid]) {
-                _context.next = 7;
+                _context.next = 6;
                 break;
               }
 
-              _context.next = 6;
+              _context.next = 5;
               return decrypt(keys[userid], {
                 encrypted: encrypted,
                 nonce: nonce
               });
 
-            case 6:
+            case 5:
               return _context.abrupt("return", _context.sent);
 
-            case 7:
+            case 6:
               throw new Error('emptykey');
 
-            case 8:
+            case 7:
             case "end":
               return _context.stop();
           }
@@ -142605,7 +142646,7 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
         while (1) {
           switch (_context2.prev = _context2.next) {
             case 0:
-              keys = eaa.aeskeys();
+              keys = eaac.aeskeys();
 
               if (!keys[userid]) {
                 _context2.next = 5;
