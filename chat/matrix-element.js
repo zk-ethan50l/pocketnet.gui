@@ -101597,13 +101597,12 @@ var application_Core = function Core(vm, p) {
       }
 
       return Promise.resolve();
+    }).then(function () {
+      return _this.user.initKeysProcess();
+    }).catch(function (e) {
+      console.log('REJECT');
+      return Promise.resolve();
     });
-    /*.then(() => {
-        return this.user.initKeysProcess()
-    }).catch(e => {
-        console.log('REJECT')
-          return Promise.resolve()
-    })*/
   });
 
   Object(defineProperty["a" /* default */])(this, "waitonline", function () {
