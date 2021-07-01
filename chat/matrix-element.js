@@ -90947,7 +90947,7 @@ var store = new vuex_esm["a" /* default */].Store({
         state.iteraction = false;
         state.minimized = false;
         return;
-      }
+      } else state.minimized = true;
 
       if (activetimeout) {
         clearTimeout(activetimeout);
