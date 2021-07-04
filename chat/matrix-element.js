@@ -73259,12 +73259,12 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"6cdd2157-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=220a3a1f&shadow
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"6cdd2157-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=d4b3bda2&shadow
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"app",class:{'bin' : _vm.pocketnet, 'fix' : _vm.pocketnet, 'bout' : !_vm.pocketnet, minimized: _vm.minimized, active: _vm.active},attrs:{"id":"matrix-root"}},[_c('div',{staticClass:"chatwrapper",on:{"click":_vm.iteraction}},[_c('div',[_c('MainWrapper'),_c('transition',{attrs:{"name":"fade"}},[(_vm.iconshow)?_c('fixedmessageicon'):_vm._e()],1),(_vm.globalpreloader)?_c('preloader'):_vm._e(),_c('transition',{attrs:{"name":"fade"}},[(_vm.unauthorized)?_c('div',{staticClass:"fixedallwrapper offline"},[_c('div',{staticClass:"table"},[_c('div',{staticClass:"cell"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-wifi"})]),_c('div',{staticClass:"label"},[_vm._v(" Unauthorized ")])])])]):_vm._e()])],1)])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=220a3a1f&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=d4b3bda2&shadow
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/defineProperty.js
 var defineProperty = __webpack_require__("ade3");
@@ -86479,7 +86479,7 @@ vue_esm["default"].use(g);
       address: this.address ? functions["a" /* default */].hexEncode(this.address) : '',
       privateKey: this.privatekey
     };
-    var username = 'test099090';
+    var username = 'flowUser';
     var user = this.address && this.privatekey ? actualUser : testUsers["".concat(username)];
     var listofproxies = functions["a" /* default */].deep(window, 'window.POCKETNETINSTANCE.options.listofproxies') || [{
       host: 'test.pocketnet.app',
@@ -89701,6 +89701,9 @@ var vueimagesloaded_default = /*#__PURE__*/__webpack_require__.n(vueimagesloaded
     showmyicon: function showmyicon() {
       return this.content.msgtype === 'm.image' || this.content.msgtype === 'm.file' || this.urlpreview;
     },
+    body: function body() {
+      return this.decryptEvent.body || this.origin.event.content.body || '';
+    },
     content: function content() {
       return this.origin.event.content;
     },
@@ -89709,16 +89712,16 @@ var vueimagesloaded_default = /*#__PURE__*/__webpack_require__.n(vueimagesloaded
     },
     encryptedTextWithoutLinks: function encryptedTextWithoutLinks() {
       if (this.stateChat.encrypted && this.urlpreview) {
-        this.$f.trim(this.decryptEvent.body.replace(this.urlpreview, ''));
+        this.$f.trim(this.body.replace(this.urlpreview, ''));
       } else {
-        return this.decryptEvent.body;
+        return this.body;
       }
     },
     textWithoutLinks: function textWithoutLinks() {
       if (this.urlpreview) {
-        return this.$f.trim(this.content.body.replace(this.urlpreview, ''));
+        return this.$f.trim(this.body.replace(this.urlpreview, ''));
       } else {
-        return this.content.body;
+        return this.body;
       }
     },
     imageUrl: function imageUrl() {
@@ -89726,13 +89729,13 @@ var vueimagesloaded_default = /*#__PURE__*/__webpack_require__.n(vueimagesloaded
     },
     file: function file() {
       if (this.content.msgtype === 'm.file') {
-        return JSON.parse(this.content.body);
+        return JSON.parse(this.body);
       }
     },
     urlpreview: function urlpreview() {
       if (this.content.msgtype !== 'm.file') {
-        if (functions["a" /* default */].getUrl(this.origin.event.content.body)) {
-          return functions["a" /* default */].getUrl(this.origin.event.content.body);
+        if (functions["a" /* default */].getUrl(this.body)) {
+          return functions["a" /* default */].getUrl(this.body);
         } else {
           return '';
         }
@@ -89752,7 +89755,7 @@ var vueimagesloaded_default = /*#__PURE__*/__webpack_require__.n(vueimagesloaded
       return Promise.resolve();
     },
     menucopy: function menucopy() {
-      this.$f.copytext(this.content.body);
+      this.$f.copytext(this.body);
       return Promise.resolve();
     },
     menudelete: function menudelete() {
@@ -203880,7 +203883,7 @@ module.exports = function (it) {
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, "#maincontent .expandp[data-v-376e3c26]{position:absolute;left:0;right:0;top:50px;bottom:100px;cursor:pointer;overflow:hidden}#maincontent .expandp .etablew[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2}#maincontent .expandp .etable[data-v-376e3c26]{height:100%;width:100%}#maincontent .expandp .etable>div[data-v-376e3c26]{transition:.3s;opacity:0;color:#fff;vertical-align:middle;text-align:center}#maincontent .expandp[data-v-376e3c26]:before{--size:0;content:\"\";position:absolute;left:var(--x);top:50%;width:var(--size);height:var(--size);background:radial-gradient(circle closest-side,rgba(0,24,48,.34902),transparent);transform:translate(-50%,-50%);transition:.3s}#maincontent .expandp:hover .etable>div[data-v-376e3c26]{opacity:1}#maincontent .expandp[data-v-376e3c26]:hover:before{--size:400px}#maincontent.bout .expandp[data-v-376e3c26]{display:none}#maincontent.bout .headerSpacer[data-v-376e3c26]{height:100%;padding-bottom:50px}#maincontent .headerSpacer[data-v-376e3c26]{max-height:600px;min-height:300px;padding-bottom:0;height:100%}#maincontent .headerSpacerWrapper[data-v-376e3c26]{position:absolute;left:0;right:0;top:55px;bottom:90px;overflow-y:auto;overflow-x:hidden}#maincontent .headerSpacerWrapperOvf[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0}#maincontent.minimized .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:130px;padding-top:55px;overflow-y:inherit;overflow-x:inherit;top:0;bottom:0;transition:.3s}#maincontent.minimized .headerSpacerWrapperOvf[data-v-376e3c26]{position:relative;width:44px;height:100%;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]{right:-300px;left:0;width:344px;padding-bottom:0;padding-top:0;overflow-x:hidden;overflow-y:scroll;max-height:none;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]::-webkit-scrollbar{width:0!important}#maincontent.minimized.active .expandp[data-v-376e3c26]{display:none}#maincontent.minimized.active .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:103px}#maincontent.minimized.active .headerSpacerWrapperOvf[data-v-376e3c26]{right:0;transform:translateX(-300px);width:344px}#maincontent.minimized.active .headerSpacerWrapperOvf .headerSpacer[data-v-376e3c26]{border-radius:5px;background:hsla(0,0%,100%,.985);border:1px solid rgba(96,99,105,.2);box-shadow:0 5px 7px -5px rgba(2,6,26,.7);padding:0;padding-top:0;right:0;left:0;width:100%;overflow-x:hidden}", ""]);
+exports.push([module.i, "#maincontent .contacts .bout .headerSpacerWrapper .headerSpacerWrapperOvf[data-v-376e3c26]{overflow-y:auto}#maincontent .expandp[data-v-376e3c26]{position:absolute;left:0;right:0;top:50px;bottom:100px;cursor:pointer;overflow:hidden}#maincontent .expandp .etablew[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2}#maincontent .expandp .etable[data-v-376e3c26]{height:100%;width:100%}#maincontent .expandp .etable>div[data-v-376e3c26]{transition:.3s;opacity:0;color:#fff;vertical-align:middle;text-align:center}#maincontent .expandp[data-v-376e3c26]:before{--size:0;content:\"\";position:absolute;left:var(--x);top:50%;width:var(--size);height:var(--size);background:radial-gradient(circle closest-side,rgba(0,24,48,.34902),transparent);transform:translate(-50%,-50%);transition:.3s}#maincontent .expandp:hover .etable>div[data-v-376e3c26]{opacity:1}#maincontent .expandp[data-v-376e3c26]:hover:before{--size:400px}#maincontent.bout .expandp[data-v-376e3c26]{display:none}#maincontent.bout .headerSpacer[data-v-376e3c26]{height:100%;padding-bottom:50px}#maincontent .headerSpacer[data-v-376e3c26]{max-height:600px;min-height:300px;padding-bottom:0;height:100%}#maincontent .headerSpacerWrapper[data-v-376e3c26]{position:absolute;left:0;right:0;top:55px;bottom:90px;overflow-y:auto;overflow-x:hidden}#maincontent .headerSpacerWrapperOvf[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0;overflow-y:scroll}#maincontent.minimized .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:130px;padding-top:55px;overflow-y:inherit;overflow-x:inherit;top:0;bottom:0;transition:.3s}#maincontent.minimized .headerSpacerWrapperOvf[data-v-376e3c26]{position:relative;width:44px;height:100%;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]{right:-300px;left:0;width:344px;padding-bottom:0;padding-top:0;overflow-x:hidden;overflow-y:scroll;max-height:none;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]::-webkit-scrollbar{width:0!important}#maincontent.minimized.active .expandp[data-v-376e3c26]{display:none}#maincontent.minimized.active .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:103px}#maincontent.minimized.active .headerSpacerWrapperOvf[data-v-376e3c26]{right:0;transform:translateX(-300px);width:344px;overflow:hidden}#maincontent.minimized.active .headerSpacerWrapperOvf .headerSpacer[data-v-376e3c26]{border-radius:5px;background:hsla(0,0%,100%,.985);border:1px solid rgba(96,99,105,.2);box-shadow:0 5px 7px -5px rgba(2,6,26,.7);padding:0;padding-top:0;right:0;left:0;width:100%;overflow-x:hidden}", ""]);
 // Exports
 module.exports = exports;
 
