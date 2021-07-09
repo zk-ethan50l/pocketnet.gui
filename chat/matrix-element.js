@@ -195826,7 +195826,9 @@ var PNUser = /*#__PURE__*/function (_User) {
     value: function userInfo() {
       var _this5 = this;
 
+      console.log('this.credentials.address', this.credentials.address);
       return this.usersInfo(this.credentials.address).then(function (info) {
+        console.log('info', info);
         _this5.userinfo = info[0];
         return Promise.resolve(info[0]);
       });
@@ -195840,7 +195842,9 @@ var PNUser = /*#__PURE__*/function (_User) {
       if (!dontdecode) addresses = _.map(addresses, function (a) {
         return _functions_js__WEBPACK_IMPORTED_MODULE_21__[/* default */ "a"].hexDecode(a);
       });
+      console.log("addresses", addresses);
       return this.core.api.pocketnet.userInfo(addresses).then(function (infos) {
+        console.log("infos", infos);
         infos = _.map(infos, function (info) {
           return _this6.convertUser(info);
         });
