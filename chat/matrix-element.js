@@ -83573,23 +83573,31 @@ var mtrx_MTRX = /*#__PURE__*/function () {
           while (1) {
             switch (_context5.prev = _context5.next) {
               case 0:
-                _context5.next = 2;
-                return this.getClient().then(function (r) {
-                  return r;
-                });
+                _context5.prev = 0;
+                _context5.next = 3;
+                return this.getClient();
 
-              case 2:
+              case 3:
                 this.client = _context5.sent;
                 this.store = this.client.store;
                 this.ready = true;
+                _context5.next = 11;
+                break;
+
+              case 8:
+                _context5.prev = 8;
+                _context5.t0 = _context5["catch"](0);
+                this.error = _context5.t0;
+
+              case 11:
                 return _context5.abrupt("return", true);
 
-              case 6:
+              case 12:
               case "end":
                 return _context5.stop();
             }
           }
-        }, _callee5, this);
+        }, _callee5, this, [[0, 8]]);
       }));
 
       function createClient() {
@@ -83722,7 +83730,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       var _this7 = this;
 
       this.createClient();
-      this.wait().then(function (r) {
+      return this.wait().then(function (r) {
         _this7.initEvents();
 
         return Promise.resolve();
