@@ -73030,7 +73030,7 @@ __webpack_require__.r(__webpack_exports__);
 
 if (typeof window !== 'undefined') {
   var currentScript = window.document.currentScript
-  if (Object({"NODE_ENV":"production","BASE_URL":""}).NEED_CURRENTSCRIPT_POLYFILL) {
+  if (Object({"NODE_ENV":"production","BASE_URL":"/"}).NEED_CURRENTSCRIPT_POLYFILL) {
     var getCurrentScript = __webpack_require__("8875")
     currentScript = getCurrentScript()
 
@@ -78465,7 +78465,7 @@ var numberComponent = {
 function bind (el, binding, vnode) {
   if (!vue_i18n_esm_assert(el, vnode)) { return }
 
-  t(el, binding, vnode);
+  vue_i18n_esm_t(el, binding, vnode);
 }
 
 function update (el, binding, vnode, oldVNode) {
@@ -78476,7 +78476,7 @@ function update (el, binding, vnode, oldVNode) {
     (looseEqual(binding.value, binding.oldValue) &&
      looseEqual(el._localeMessage, i18n.getLocaleMessage(i18n.locale)))) { return }
 
-  t(el, binding, vnode);
+  vue_i18n_esm_t(el, binding, vnode);
 }
 
 function unbind (el, binding, vnode, oldVNode) {
@@ -78518,7 +78518,7 @@ function localeEqual (el, vnode) {
   return el._locale === vm.$i18n.locale
 }
 
-function t (el, binding, vnode) {
+function vue_i18n_esm_t (el, binding, vnode) {
   var ref$1, ref$2;
 
   var value = binding.value;
@@ -80511,7 +80511,7 @@ types.forEach(function (type) {
     }));
   };
 });
-/* harmony default export */ var message = (Message);
+/* harmony default export */ var src_message = (Message);
 // EXTERNAL MODULE: ./src/editedplugins/vue-m-message/src/asd.css
 var asd = __webpack_require__("a45a");
 
@@ -80521,16 +80521,16 @@ var asd = __webpack_require__("a45a");
 
 
 
-message.install = function (Vue, options) {
+src_message.install = function (Vue, options) {
   if (options && options.name) {
-    Vue.prototype["$".concat(options.name)] = message;
+    Vue.prototype["$".concat(options.name)] = src_message;
   } else {
-    Vue.prototype.$message = message;
+    Vue.prototype.$message = src_message;
   }
 };
 
 var MMessage = mmessage;
-/* harmony default export */ var vue_m_message_src = (message);
+/* harmony default export */ var vue_m_message_src = (src_message);
 // EXTERNAL MODULE: ./src/editedplugins/vue-m-message/dist/index.css
 var dist = __webpack_require__("2e4b");
 
@@ -83855,15 +83855,31 @@ var notifier_Notifier = /*#__PURE__*/function () {
       if (this.showed[event.event.event_id]) return;
       this.addshowed(event.event.event_id);
       if (this.ion) this.ion.sound.play("glass");
-      this.show({
+      var external = functions["a" /* default */].deep(this, 'core.external.clbks.NOTIFICATION') || {};
+      var ctype = '';
+      var t = functions["a" /* default */].deep(event, 'event.type');
+      if (['m.room.member'].indexOf(t) > -1) ctype = 'invite';
+      if (['m.room.message'].indexOf(t) > -1) ctype = 'message';
+      if (['m.room.name'].indexOf(t) > -1) ctype = '';
+      if (['m.room.power_levels'].indexOf(t) > -1) ctype = '';
+      if (['m.room.redaction'].indexOf(t) > -1) ctype = 'redaction';
+      if (functions["a" /* default */].deep(event, 'event.content.msgtype') == 'm.encrypted') ctype = 'encrypted';
+      var msg = {
         title: user.name,
         event: event,
-        message: event.event.content.body,
+        message: event.event.content.type == 'm.encrypted' ? "***" : event.event.content.body,
         // event.content.body,
         roomId: event.event.room_id,
         icon: user.image,
-        chat: chat
-      }, '/chat?id=' + event.event.room_id);
+        chat: chat,
+        ctype: ctype
+      };
+
+      notifier_.each(external, function (e) {
+        e(msg);
+      });
+
+      this.show(msg, '/chat?id=' + event.event.room_id);
     }
   }, {
     key: "event",
@@ -84492,6 +84508,7 @@ var application_Core = function Core(vm, p) {
 
   Object(defineProperty["a" /* default */])(this, "externalLink", function (pobj) {
     this.external = pobj;
+    console.log('this.external', this.external);
   });
 
   Object(defineProperty["a" /* default */])(this, "destroyExternalLink", function () {
@@ -125635,7 +125652,6 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
 
       _.each(us, function (s, id) {
         if (id != pcrypto.user.userinfo.id) {
-          console.log("C", c);
           su[id] = bitcoin.ecc.pointMultiply(s, c, undefined, true);
           su[id] = pbkdf2.pbkdf2Sync(su[id].toString('hex'), salt, 64, 32, 'sha512');
         }
@@ -203859,7 +203875,7 @@ module.exports = function (it) {
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, "#maincontent .expandp[data-v-376e3c26]{position:absolute;left:0;right:0;top:50px;bottom:100px;cursor:pointer;overflow-y:hidden}#maincontent .expandp .etablew[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2}#maincontent .expandp .etable[data-v-376e3c26]{height:100%;width:100%}#maincontent .expandp .etable>div[data-v-376e3c26]{transition:.3s;opacity:0;color:#fff;vertical-align:middle;text-align:center}#maincontent .expandp[data-v-376e3c26]:before{--size:0;content:\"\";position:absolute;left:var(--x);top:50%;width:var(--size);height:var(--size);background:radial-gradient(circle closest-side,rgba(0,24,48,.34902),transparent);transform:translate(-50%,-50%);transition:.3s}#maincontent .expandp:hover .etable>div[data-v-376e3c26]{opacity:1}#maincontent .expandp[data-v-376e3c26]:hover:before{--size:400px}#maincontent.bout .expandp[data-v-376e3c26]{display:none}#maincontent.bout .headerSpacer[data-v-376e3c26]{height:100%;padding-bottom:50px}#maincontent[data-v-376e3c26] .resize-observer{height:1px;overflow:hidden}#maincontent .headerSpacer[data-v-376e3c26]{position:static;left:0;right:0;top:0;bottom:0;padding-bottom:0;height:100%}#maincontent .headerSpacerWrapper[data-v-376e3c26]{position:absolute;left:0;right:0;top:55px;bottom:90px;overflow-y:auto;overflow-x:hidden}#maincontent .headerSpacerWrapperOvf[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0;overflow-y:scroll;overflow-x:hidden}#maincontent.minimized .headerSpacer[data-v-376e3c26]{position:absolute}#maincontent.minimized .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:130px;padding-top:55px;overflow-y:inherit;overflow-x:inherit;top:0;bottom:0;transition:.3s}#maincontent.minimized .headerSpacerWrapperOvf[data-v-376e3c26]{position:relative;width:44px;height:100%;overflow-y:hidden;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]{right:-300px;left:0;width:344px;padding-bottom:0;padding-top:0;max-height:600px;min-height:300px;overflow-x:hidden;max-height:none;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]::-webkit-scrollbar{width:0!important}#maincontent.minimized.active .expandp[data-v-376e3c26]{display:none}#maincontent.minimized.active .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:103px}#maincontent.minimized.active .headerSpacerWrapperOvf[data-v-376e3c26]{right:0;transform:translateX(-300px);width:344px}#maincontent.minimized.active .headerSpacerWrapperOvf .headerSpacer[data-v-376e3c26]{border-radius:5px;background:hsla(0,0%,100%,.985);border:1px solid rgba(96,99,105,.2);box-shadow:0 5px 7px -5px rgba(2,6,26,.7);padding:0;padding-top:0;right:0;left:0;width:100%;overflow-x:hidden}", ""]);
+exports.push([module.i, "#maincontent .expandp[data-v-376e3c26]{position:absolute;left:0;right:0;top:50px;bottom:100px;cursor:pointer;overflow-y:hidden}#maincontent .expandp .etablew[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2}#maincontent .expandp .etable[data-v-376e3c26]{height:100%;width:100%}#maincontent .expandp .etable>div[data-v-376e3c26]{transition:.3s;opacity:0;color:#fff;vertical-align:middle;text-align:center}#maincontent .expandp[data-v-376e3c26]:before{--size:0;content:\"\";position:absolute;left:var(--x);top:50%;width:var(--size);height:var(--size);background:radial-gradient(circle closest-side,rgba(0,24,48,.34902),transparent);transform:translate(-50%,-50%);transition:.3s}#maincontent .expandp:hover .etable>div[data-v-376e3c26]{opacity:1}#maincontent .expandp[data-v-376e3c26]:hover:before{--size:400px}#maincontent.bout .expandp[data-v-376e3c26]{display:none}#maincontent.bout .headerSpacer[data-v-376e3c26]{height:100%;padding-bottom:50px}#maincontent[data-v-376e3c26] .resize-observer{height:1px;overflow:hidden}#maincontent .headerSpacer[data-v-376e3c26]{position:static;left:0;right:0;top:0;bottom:0;padding-bottom:0;height:100%}#maincontent .headerSpacerWrapper[data-v-376e3c26]{position:absolute;left:0;right:0;top:55px;bottom:90px;overflow-y:auto;overflow-x:hidden}#maincontent .headerSpacerWrapperOvf[data-v-376e3c26]{position:absolute;left:0;right:0;top:0;bottom:0;overflow-y:scroll;overflow-x:hidden}#maincontent.minimized .headerSpacer[data-v-376e3c26]{position:absolute}#maincontent.minimized .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:130px;padding-top:55px;overflow-y:inherit;overflow-x:inherit;top:0;bottom:0;transition:.3s}#maincontent.minimized .headerSpacerWrapperOvf[data-v-376e3c26]{position:relative;width:44px;height:100%;overflow:visible;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]{right:-300px;left:0;width:344px;padding-bottom:0;padding-top:0;max-height:600px;min-height:300px;overflow-x:hidden;max-height:none;transition:.3s}#maincontent.minimized .headerSpacer[data-v-376e3c26]::-webkit-scrollbar{width:0!important}#maincontent.minimized.active .expandp[data-v-376e3c26]{display:none}#maincontent.minimized.active .headerSpacerWrapper[data-v-376e3c26]{padding-bottom:103px}#maincontent.minimized.active .headerSpacerWrapperOvf[data-v-376e3c26]{right:0;transform:translateX(-300px);width:344px}#maincontent.minimized.active .headerSpacerWrapperOvf .headerSpacer[data-v-376e3c26]{border-radius:5px;background:hsla(0,0%,100%,.985);border:1px solid rgba(96,99,105,.2);box-shadow:0 5px 7px -5px rgba(2,6,26,.7);padding:0;padding-top:0;right:0;left:0;width:100%;overflow-x:hidden}", ""]);
 // Exports
 module.exports = exports;
 
