@@ -83414,52 +83414,56 @@ var mtrx_MTRX = /*#__PURE__*/function () {
           while (1) {
             switch (_context4.prev = _context4.next) {
               case 0:
-                _context4.next = 2;
+                console.log('getClient1');
+                _context4.next = 3;
                 return this.setCredentials();
 
-              case 2:
+              case 3:
+                console.log('getClient2');
                 userClientData = {
                   baseUrl: this.baseUrl
                 };
                 client = sdk.createClient(this.baseUrl);
-                _context4.prev = 4;
-                _context4.next = 7;
+                _context4.prev = 6;
+                _context4.next = 9;
                 return client.login('m.login.password', {
                   user: this.credentials.username,
                   password: this.credentials.password
                 });
 
-              case 7:
+              case 9:
                 userData = _context4.sent;
-                _context4.next = 21;
+                _context4.next = 24;
                 break;
 
-              case 10:
-                _context4.prev = 10;
-                _context4.t0 = _context4["catch"](4);
-                _context4.next = 14;
+              case 12:
+                _context4.prev = 12;
+                _context4.t0 = _context4["catch"](6);
+                _context4.next = 16;
                 return client.isUsernameAvailable(this.credentials.username);
 
-              case 14:
+              case 16:
                 if (!_context4.sent) {
-                  _context4.next = 20;
+                  _context4.next = 23;
                   break;
                 }
 
-                _context4.next = 17;
+                _context4.next = 19;
                 return client.register(this.credentials.username, this.credentials.password, null, {
                   type: 'm.login.dummy'
                 });
 
-              case 17:
+              case 19:
                 userData = _context4.sent;
-                _context4.next = 21;
+                console.log('getClient2-2');
+                _context4.next = 24;
                 break;
 
-              case 20:
+              case 23:
                 throw 'Signup error, username is not available: ' + _context4.t0;
 
-              case 21:
+              case 24:
+                console.log('getClient3');
                 localStorage.accessToken = userData.access_token;
                 Object.assign(userClientData, {
                   userId: userData.user_id,
@@ -83468,20 +83472,21 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 });
                 userClient = sdk.createClient(userClientData);
                 window.client = userClient;
-                _context4.next = 27;
+                _context4.next = 31;
                 return userClient.startClient();
 
-              case 27:
+              case 31:
+                console.log('getClient4');
                 this.access = userClientData;
                 this.client = userClient;
                 return _context4.abrupt("return", userClient);
 
-              case 30:
+              case 35:
               case "end":
                 return _context4.stop();
             }
           }
-        }, _callee4, this, [[4, 10]]);
+        }, _callee4, this, [[6, 12]]);
       }));
 
       function getClient() {
