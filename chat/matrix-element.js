@@ -96453,8 +96453,8 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       // return devices[userkey] || null
     }
   }, {
-    key: "requst",
-    value: function requst(opts, clbk) {
+    key: "request",
+    value: function request(opts, clbk) {
       console.log("REQUEST");
       var response = null;
       var error = null;
@@ -96526,109 +96526,68 @@ var mtrx_MTRX = /*#__PURE__*/function () {
 
       return getFingerprint;
     }()
+    /*async loginOrRegister() {
+    
+    
+    	if (!this.credentials) {
+    		throw new Error('cannot login or register')
+    	}
+    	console.log('this.request', this.request)
+    	var client = sdk.createClient({
+    		baseUrl: this.baseUrl,
+    		deviceToImport: this.getDevice(),
+    
+    		request :  this.request
+    		///// request
+    	})
+    	var user = this.credentials.user.toLowerCase()
+    	var password = this.credentials.password
+    
+    	const auth = { type: "m.login.dummy" }
+    
+    	try {
+    
+    		var device = this.getDevice(user)
+    		if (!device) {
+    
+    			device = await this.getFingerprint()
+    			device = device + user
+    			this.nd = true
+    
+    		}
+    
+    		return await client.login("m.login.password", {
+    			user: user,
+    			password: password,
+    			device_id: device
+    		})
+    
+    	} catch (e) {
+    
+    		let checkUser = await client.isUsernameAvailable(user)
+    
+    
+    		if (checkUser) {
+    			return await client.register(user, password, this.credentials.sessionId, auth)
+    		}
+    
+    
+    		throw new Error('cantregister')
+    
+    	}
+    }*/
+
   }, {
-    key: "loginOrRegister",
+    key: "getClient",
     value: function () {
-      var _loginOrRegister = Object(asyncToGenerator["a" /* default */])( /*#__PURE__*/regenerator_default.a.mark(function _callee3() {
-        var client, user, password, auth, device, checkUser;
+      var _getClient = Object(asyncToGenerator["a" /* default */])( /*#__PURE__*/regenerator_default.a.mark(function _callee3() {
+        var userClientData, client, userData, userClient;
         return regenerator_default.a.wrap(function _callee3$(_context3) {
           while (1) {
             switch (_context3.prev = _context3.next) {
               case 0:
-                if (this.credentials) {
-                  _context3.next = 2;
-                  break;
-                }
-
-                throw new Error('cannot login or register');
-
-              case 2:
-                client = sdk.createClient({
-                  baseUrl: this.baseUrl,
-                  deviceToImport: this.getDevice(),
-                  request: this.requst ///// request
-
-                });
-                user = this.credentials.user.toLowerCase();
-                password = this.credentials.password;
-                auth = {
-                  type: "m.login.dummy"
-                };
-                _context3.prev = 6;
-                device = this.getDevice(user);
-
-                if (device) {
-                  _context3.next = 14;
-                  break;
-                }
-
-                _context3.next = 11;
-                return this.getFingerprint();
-
-              case 11:
-                device = _context3.sent;
-                device = device + user;
-                this.nd = true;
-
-              case 14:
-                _context3.next = 16;
-                return client.login("m.login.password", {
-                  user: user,
-                  password: password,
-                  device_id: device
-                });
-
-              case 16:
-                return _context3.abrupt("return", _context3.sent);
-
-              case 19:
-                _context3.prev = 19;
-                _context3.t0 = _context3["catch"](6);
-                _context3.next = 23;
-                return client.isUsernameAvailable(user);
-
-              case 23:
-                checkUser = _context3.sent;
-
-                if (!checkUser) {
-                  _context3.next = 28;
-                  break;
-                }
-
-                _context3.next = 27;
-                return client.register(user, password, this.credentials.sessionId, auth);
-
-              case 27:
-                return _context3.abrupt("return", _context3.sent);
-
-              case 28:
-                throw new Error('cantregister');
-
-              case 29:
-              case "end":
-                return _context3.stop();
-            }
-          }
-        }, _callee3, this, [[6, 19]]);
-      }));
-
-      function loginOrRegister() {
-        return _loginOrRegister.apply(this, arguments);
-      }
-
-      return loginOrRegister;
-    }()
-  }, {
-    key: "getClient",
-    value: function () {
-      var _getClient = Object(asyncToGenerator["a" /* default */])( /*#__PURE__*/regenerator_default.a.mark(function _callee4() {
-        var userClientData, client, userData, userClient;
-        return regenerator_default.a.wrap(function _callee4$(_context4) {
-          while (1) {
-            switch (_context4.prev = _context4.next) {
-              case 0:
                 console.log('getClient1');
-                _context4.next = 3;
+                _context3.next = 3;
                 return this.setCredentials();
 
               case 3:
@@ -96636,52 +96595,53 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 userClientData = {
                   baseUrl: this.baseUrl
                 };
+                console.log('this.request', this.request);
                 client = sdk.createClient({
                   baseUrl: this.baseUrl,
-                  request: this.requst
+                  request: this.request
                 });
                 console.log('getClient2553');
-                _context4.prev = 7;
-                _context4.next = 10;
+                _context3.prev = 8;
+                _context3.next = 11;
                 return client.login('m.login.password', {
                   user: this.credentials.username,
                   password: this.credentials.password
                 });
 
-              case 10:
-                userData = _context4.sent;
+              case 11:
+                userData = _context3.sent;
                 console.log('getClient23');
-                _context4.next = 27;
+                _context3.next = 28;
                 break;
 
-              case 14:
-                _context4.prev = 14;
-                _context4.t0 = _context4["catch"](7);
-                console.log("ERROR-0001", _context4.t0);
-                _context4.next = 19;
+              case 15:
+                _context3.prev = 15;
+                _context3.t0 = _context3["catch"](8);
+                console.log("ERROR-0001", _context3.t0);
+                _context3.next = 20;
                 return client.isUsernameAvailable(this.credentials.username);
 
-              case 19:
-                if (!_context4.sent) {
-                  _context4.next = 26;
+              case 20:
+                if (!_context3.sent) {
+                  _context3.next = 27;
                   break;
                 }
 
-                _context4.next = 22;
+                _context3.next = 23;
                 return client.register(this.credentials.username, this.credentials.password, null, {
                   type: 'm.login.dummy'
                 });
 
-              case 22:
-                userData = _context4.sent;
+              case 23:
+                userData = _context3.sent;
                 console.log('getClient2-2');
-                _context4.next = 27;
+                _context3.next = 28;
                 break;
 
-              case 26:
-                throw 'Signup error, username is not available: ' + _context4.t0;
-
               case 27:
+                throw 'Signup error, username is not available: ' + _context3.t0;
+
+              case 28:
                 console.log('getClient3');
                 localStorage.accessToken = userData.access_token;
                 Object.assign(userClientData, {
@@ -96689,23 +96649,25 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                   accessToken: userData.access_token // deviceId: userData.device_id,
 
                 });
+                userClientData.request = this.request;
+                console.log("HERE", userClientData);
                 userClient = sdk.createClient(userClientData);
                 window.client = userClient;
-                _context4.next = 34;
+                _context3.next = 37;
                 return userClient.startClient();
 
-              case 34:
+              case 37:
                 console.log('getClient4');
                 this.access = userClientData;
                 this.client = userClient;
-                return _context4.abrupt("return", userClient);
+                return _context3.abrupt("return", userClient);
 
-              case 38:
+              case 41:
               case "end":
-                return _context4.stop();
+                return _context3.stop();
             }
           }
-        }, _callee4, this, [[7, 14]]);
+        }, _callee3, this, [[8, 15]]);
       }));
 
       function getClient() {
@@ -96746,41 +96708,41 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "createClient",
     value: function () {
-      var _createClient = Object(asyncToGenerator["a" /* default */])( /*#__PURE__*/regenerator_default.a.mark(function _callee5() {
-        return regenerator_default.a.wrap(function _callee5$(_context5) {
+      var _createClient = Object(asyncToGenerator["a" /* default */])( /*#__PURE__*/regenerator_default.a.mark(function _callee4() {
+        return regenerator_default.a.wrap(function _callee4$(_context4) {
           while (1) {
-            switch (_context5.prev = _context5.next) {
+            switch (_context4.prev = _context4.next) {
               case 0:
-                _context5.prev = 0;
+                _context4.prev = 0;
                 console.log("createClient");
-                _context5.next = 4;
+                _context4.next = 4;
                 return this.getClient();
 
               case 4:
-                this.client = _context5.sent;
+                this.client = _context4.sent;
                 console.log("createClient1");
                 this.store = this.client.store;
                 console.log("createClient2");
                 this.ready = true;
                 console.log("createClientDone", this.ready);
-                _context5.next = 16;
+                _context4.next = 16;
                 break;
 
               case 12:
-                _context5.prev = 12;
-                _context5.t0 = _context5["catch"](0);
-                console.log("createClientError", _context5.t0);
-                this.error = _context5.t0;
+                _context4.prev = 12;
+                _context4.t0 = _context4["catch"](0);
+                console.log("createClientError", _context4.t0);
+                this.error = _context4.t0;
 
               case 16:
-                return _context5.abrupt("return", true);
+                return _context4.abrupt("return", true);
 
               case 17:
               case "end":
-                return _context5.stop();
+                return _context4.stop();
             }
           }
-        }, _callee5, this, [[0, 12]]);
+        }, _callee4, this, [[0, 12]]);
       }));
 
       function createClient() {
