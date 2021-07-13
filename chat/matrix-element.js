@@ -96752,31 +96752,35 @@ var mtrx_MTRX = /*#__PURE__*/function () {
             switch (_context5.prev = _context5.next) {
               case 0:
                 _context5.prev = 0;
-                _context5.next = 3;
+                console.log("createClient");
+                _context5.next = 4;
                 return this.getClient();
 
-              case 3:
+              case 4:
                 this.client = _context5.sent;
+                console.log("createClient1");
                 this.store = this.client.store;
+                console.log("createClient2");
                 this.ready = true;
-                _context5.next = 12;
+                console.log("createClientDone", this.ready);
+                _context5.next = 16;
                 break;
 
-              case 8:
-                _context5.prev = 8;
+              case 12:
+                _context5.prev = 12;
                 _context5.t0 = _context5["catch"](0);
-                console.log("Error", _context5.t0);
+                console.log("createClientError", _context5.t0);
                 this.error = _context5.t0;
 
-              case 12:
+              case 16:
                 return _context5.abrupt("return", true);
 
-              case 13:
+              case 17:
               case "end":
                 return _context5.stop();
             }
           }
-        }, _callee5, this, [[0, 8]]);
+        }, _callee5, this, [[0, 12]]);
       }));
 
       function createClient() {
@@ -96790,9 +96794,12 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     value: function wait() {
       var _this2 = this;
 
+      console.log("Wait");
       return functions["a" /* default */].pretry(function () {
         return _this2.ready;
       }).then(function () {
+        console.log("WaitDone", _this2.error);
+
         if (_this2.error) {
           return Promise.reject(_this2.error);
         }
@@ -96864,6 +96871,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     value: function initEvents() {
       var _this6 = this;
 
+      console.log("INITCHATEVENTS");
       var self = this;
       var userId = this.core.mtrx.client.credentials.userId;
       this.client.on("RoomMember.membership", function (event, member) {
