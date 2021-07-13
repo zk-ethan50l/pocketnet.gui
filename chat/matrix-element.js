@@ -86462,12 +86462,12 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"0e0cfc19-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=2ac9f1ec&shadow
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"0e0cfc19-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=a67059bc&shadow
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"app",class:{'bin' : _vm.pocketnet, 'fix' : _vm.pocketnet, 'bout' : !_vm.pocketnet, minimized: _vm.minimized, active: _vm.active},attrs:{"id":"matrix-root"}},[_c('div',{staticClass:"chatwrapper",on:{"click":_vm.iteraction}},[_c('div',[_c('MainWrapper'),_c('transition',{attrs:{"name":"fade"}},[(_vm.iconshow)?_c('fixedmessageicon'):_vm._e()],1),(_vm.globalpreloader)?_c('preloader'):_vm._e(),_c('transition',{attrs:{"name":"fade"}},[(_vm.unauthorized)?_c('div',{staticClass:"fixedallwrapper offline"},[_c('div',{staticClass:"table"},[_c('div',{staticClass:"cell"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-wifi"})]),_c('div',{staticClass:"label"},[_vm._v(" Unauthorized ")])])])]):_vm._e()])],1)])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=2ac9f1ec&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=a67059bc&shadow
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/defineProperty.js
 var defineProperty = __webpack_require__("ade3");
@@ -96392,6 +96392,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     this.version = 4;
     this.dversion = '2';
     this.backup = {};
+    this.customrequest = true;
     this.devicekey = 'm8_device';
   }
 
@@ -96458,7 +96459,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       console.log("REQUEST");
       var response = null;
       var error = null;
-      opts.uri;
       var aopts = {
         url: opts.uri,
         params: opts.qs,
@@ -96467,7 +96467,8 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         headers: opts.headers,
         json: opts.method,
         method: opts.method,
-        withCredentials: opts.withCredentials
+        withCredentials: opts.withCredentials,
+        _matrix_opts: opts
       };
       console.log(opts, aopts);
       mtrx_axios(aopts).then(function (response) {
@@ -96581,7 +96582,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     key: "getClient",
     value: function () {
       var _getClient = Object(asyncToGenerator["a" /* default */])( /*#__PURE__*/regenerator_default.a.mark(function _callee3() {
-        var userClientData, client, userData, userClient;
+        var userClientData, opts, client, userData, userClient;
         return regenerator_default.a.wrap(function _callee3$(_context3) {
           while (1) {
             switch (_context3.prev = _context3.next) {
@@ -96596,52 +96597,53 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                   baseUrl: this.baseUrl
                 };
                 console.log('this.request', this.request);
-                client = sdk.createClient({
-                  baseUrl: this.baseUrl,
-                  request: this.request
-                });
+                opts = {
+                  baseUrl: this.baseUrl
+                };
+                if (this.customrequest) opts.request = this.request;
+                client = sdk.createClient(opts);
                 console.log('getClient2553');
-                _context3.prev = 8;
-                _context3.next = 11;
+                _context3.prev = 10;
+                _context3.next = 13;
                 return client.login('m.login.password', {
                   user: this.credentials.username,
                   password: this.credentials.password
                 });
 
-              case 11:
+              case 13:
                 userData = _context3.sent;
                 console.log('getClient23');
-                _context3.next = 28;
+                _context3.next = 30;
                 break;
 
-              case 15:
-                _context3.prev = 15;
-                _context3.t0 = _context3["catch"](8);
+              case 17:
+                _context3.prev = 17;
+                _context3.t0 = _context3["catch"](10);
                 console.log("ERROR-0001", _context3.t0);
-                _context3.next = 20;
+                _context3.next = 22;
                 return client.isUsernameAvailable(this.credentials.username);
 
-              case 20:
+              case 22:
                 if (!_context3.sent) {
-                  _context3.next = 27;
+                  _context3.next = 29;
                   break;
                 }
 
-                _context3.next = 23;
+                _context3.next = 25;
                 return client.register(this.credentials.username, this.credentials.password, null, {
                   type: 'm.login.dummy'
                 });
 
-              case 23:
+              case 25:
                 userData = _context3.sent;
                 console.log('getClient2-2');
-                _context3.next = 28;
+                _context3.next = 30;
                 break;
 
-              case 27:
+              case 29:
                 throw 'Signup error, username is not available: ' + _context3.t0;
 
-              case 28:
+              case 30:
                 console.log('getClient3');
                 localStorage.accessToken = userData.access_token;
                 Object.assign(userClientData, {
@@ -96649,25 +96651,25 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                   accessToken: userData.access_token // deviceId: userData.device_id,
 
                 });
-                userClientData.request = this.request;
+                if (this.customrequest) userClientData.request = this.request;
                 console.log("HERE", userClientData);
                 userClient = sdk.createClient(userClientData);
                 window.client = userClient;
-                _context3.next = 37;
+                _context3.next = 39;
                 return userClient.startClient();
 
-              case 37:
+              case 39:
                 console.log('getClient4');
                 this.access = userClientData;
                 this.client = userClient;
                 return _context3.abrupt("return", userClient);
 
-              case 41:
+              case 43:
               case "end":
                 return _context3.stop();
             }
           }
-        }, _callee3, this, [[8, 15]]);
+        }, _callee3, this, [[10, 17]]);
       }));
 
       function getClient() {
@@ -99591,8 +99593,8 @@ vue_esm["default"].use(g);
   created: function created() {
     var _this = this;
 
-    /*this.pocketnet = false
-    this.mobile = true*/
+    this.pocketnet = false;
+    this.mobile = true;
     this.$store.commit('setPocketnet', this.pocketnet);
     this.$store.commit('setMobile', this.mobile);
     this.$store.commit('clearall');
