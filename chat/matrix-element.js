@@ -83463,45 +83463,48 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                   baseUrl: this.baseUrl
                 };
                 client = sdk.createClient(this.baseUrl);
-                _context4.prev = 6;
-                _context4.next = 9;
+                console.log('getClient2553');
+                _context4.prev = 7;
+                _context4.next = 10;
                 return client.login('m.login.password', {
                   user: this.credentials.username,
                   password: this.credentials.password
                 });
 
-              case 9:
+              case 10:
                 userData = _context4.sent;
-                _context4.next = 24;
+                console.log('getClient23');
+                _context4.next = 27;
                 break;
 
-              case 12:
-                _context4.prev = 12;
-                _context4.t0 = _context4["catch"](6);
-                _context4.next = 16;
+              case 14:
+                _context4.prev = 14;
+                _context4.t0 = _context4["catch"](7);
+                console.log("ERROR", _context4.t0);
+                _context4.next = 19;
                 return client.isUsernameAvailable(this.credentials.username);
 
-              case 16:
+              case 19:
                 if (!_context4.sent) {
-                  _context4.next = 23;
+                  _context4.next = 26;
                   break;
                 }
 
-                _context4.next = 19;
+                _context4.next = 22;
                 return client.register(this.credentials.username, this.credentials.password, null, {
                   type: 'm.login.dummy'
                 });
 
-              case 19:
+              case 22:
                 userData = _context4.sent;
                 console.log('getClient2-2');
-                _context4.next = 24;
+                _context4.next = 27;
                 break;
 
-              case 23:
+              case 26:
                 throw 'Signup error, username is not available: ' + _context4.t0;
 
-              case 24:
+              case 27:
                 console.log('getClient3');
                 localStorage.accessToken = userData.access_token;
                 Object.assign(userClientData, {
@@ -83511,21 +83514,21 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 });
                 userClient = sdk.createClient(userClientData);
                 window.client = userClient;
-                _context4.next = 31;
+                _context4.next = 34;
                 return userClient.startClient();
 
-              case 31:
+              case 34:
                 console.log('getClient4');
                 this.access = userClientData;
                 this.client = userClient;
                 return _context4.abrupt("return", userClient);
 
-              case 35:
+              case 38:
               case "end":
                 return _context4.stop();
             }
           }
-        }, _callee4, this, [[6, 12]]);
+        }, _callee4, this, [[7, 14]]);
       }));
 
       function getClient() {
@@ -83579,18 +83582,19 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 this.client = _context5.sent;
                 this.store = this.client.store;
                 this.ready = true;
-                _context5.next = 11;
+                _context5.next = 12;
                 break;
 
               case 8:
                 _context5.prev = 8;
                 _context5.t0 = _context5["catch"](0);
+                console.log("Error", _context5.t0);
                 this.error = _context5.t0;
 
-              case 11:
+              case 12:
                 return _context5.abrupt("return", true);
 
-              case 12:
+              case 13:
               case "end":
                 return _context5.stop();
             }
