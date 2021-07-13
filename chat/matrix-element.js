@@ -96480,15 +96480,15 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         }
       };
       console.log(opts, aopts);
-      mtrx_axios(aopts).then(function (response) {
+      return mtrx_axios(aopts).then(function (response) {
         return Promise.resolve(response);
       }).catch(function (e) {
         error = e;
         response = e.response;
         return Promise.resolve(response);
       }).then(function (response) {
-        console.log("SUCCESS", error);
         clbk(error, response, functions["a" /* default */].deep(response, 'request.responseText') || '');
+        if (error) return Promise.reject(error);
       });
       /*
       uri	string	The complete URI.
