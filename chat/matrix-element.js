@@ -96471,11 +96471,12 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       };
       console.log(opts, aopts);
       mtrx_axios(aopts).then(function (response) {
-        console.log('response', response);
+        console.log('response', response.request.responseText);
         return Promise.resolve(response);
       }).catch(function (e) {
         error = e;
         response = e.response;
+        console.log('ERROR', response, response.request.responseText);
         return Promise.resolve(response);
       }).then(function (response) {
         console.log("SUCCESS", error);
