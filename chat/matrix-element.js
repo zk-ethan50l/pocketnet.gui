@@ -96352,6 +96352,10 @@ var murmurX64Hash128 = x64hash128;
 /* harmony default export */ var fp_esm = (fp_esm_index);
 
 
+// EXTERNAL MODULE: ./node_modules/qs/lib/index.js
+var qs_lib = __webpack_require__("4328");
+var qs_lib_default = /*#__PURE__*/__webpack_require__.n(qs_lib);
+
 // CONCATENATED MODULE: ./src/application/mtrx.js
 
 
@@ -96371,6 +96375,8 @@ var sdk = __webpack_require__("c4f4");
 
 
 var mtrx_ = __webpack_require__("c46f");
+
+
 
 var _request = __webpack_require__("30dc");
 
@@ -96468,20 +96474,21 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         json: opts.method,
         method: opts.method,
         withCredentials: opts.withCredentials,
-        _matrix_opts: opts
+        _matrix_opts: opts,
+        paramsSerializer: function paramsSerializer(params) {
+          return qs_lib_default.a.stringify(params, opts.qsStringifyOptions);
+        }
       };
       console.log(opts, aopts);
       mtrx_axios(aopts).then(function (response) {
-        console.log('response', response.request.responseText);
         return Promise.resolve(response);
       }).catch(function (e) {
         error = e;
         response = e.response;
-        console.log('ERROR', response, response.request.responseText);
         return Promise.resolve(response);
       }).then(function (response) {
         console.log("SUCCESS", error);
-        clbk(error, response, response.request.responseText);
+        clbk(error, response, functions["a" /* default */].deep(response, 'request.responseText') || '');
       });
       /*
       uri	string	The complete URI.
@@ -97079,10 +97086,6 @@ var pnuser = __webpack_require__("e7f6");
 // EXTERNAL MODULE: ./node_modules/@nelsonomuto/axios-request-timeout/dist/index.js
 var axios_request_timeout_dist = __webpack_require__("6967");
 var axios_request_timeout_dist_default = /*#__PURE__*/__webpack_require__.n(axios_request_timeout_dist);
-
-// EXTERNAL MODULE: ./node_modules/qs/lib/index.js
-var qs_lib = __webpack_require__("4328");
-var qs_lib_default = /*#__PURE__*/__webpack_require__.n(qs_lib);
 
 // CONCATENATED MODULE: ./src/application/axios.js
 
