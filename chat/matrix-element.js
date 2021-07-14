@@ -96480,7 +96480,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         }
       };
       console.log(opts, aopts);
-      return mtrx_axios(aopts).then(function (response) {
+      var req = mtrx_axios(aopts).then(function (response) {
         return Promise.resolve(response);
       }).catch(function (e) {
         error = e;
@@ -96490,6 +96490,10 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         clbk(error, response, functions["a" /* default */].deep(response, 'request.responseText') || '');
         if (error) return Promise.reject(error);
       });
+
+      req.abort = function () {};
+
+      return req;
       /*
       uri	string	The complete URI.
       method	string	The HTTP method.
