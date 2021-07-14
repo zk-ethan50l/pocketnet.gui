@@ -96465,6 +96465,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       console.log("REQUEST");
       var response = null;
       var error = null;
+      var cancelTokenSource = mtrx_axios.CancelToken.source();
       var aopts = {
         url: opts.uri,
         params: opts.qs,
@@ -96475,6 +96476,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         method: opts.method,
         withCredentials: opts.withCredentials,
         _matrix_opts: opts,
+        cancelToken: cancelTokenSource.token,
         paramsSerializer: function paramsSerializer(params) {
           return qs_lib_default.a.stringify(params, opts.qsStringifyOptions);
         }
@@ -96491,7 +96493,9 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         if (error) return Promise.reject(error);
       });
 
-      req.abort = function () {};
+      req.abort = function () {
+        cancelTokenSource.cancel();
+      };
 
       return req;
       /*
@@ -97580,6 +97584,10 @@ var listeners_OnlineListener = function OnlineListener(platform) {
 
 var application_Core = function Core(vm, p) {
   Object(classCallCheck["a" /* default */])(this, Core);
+
+  Object(defineProperty["a" /* default */])(this, "canback", function () {
+    return this.store.state.gallery ? false : true;
+  });
 
   Object(defineProperty["a" /* default */])(this, "update", function (_ref) {
     var block = _ref.block;
