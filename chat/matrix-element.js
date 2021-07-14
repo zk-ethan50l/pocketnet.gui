@@ -93716,6 +93716,7 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
   Object(createClass["a" /* default */])(MTRXKIT, [{
     key: "tetatetid",
     value: function tetatetid(user1, user2) {
+      console.log(user1, user2);
       var seed = 2;
       var id = parseInt(user1.id, 16) * parseInt(user2.id, 16) * seed;
       var hash = SHA2.sha224(id.toString()).toString('hex');
@@ -96462,7 +96463,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "request",
     value: function request(opts, clbk) {
-      console.log("REQUEST");
       var response = null;
       var error = null;
       var cancelTokenSource = mtrx_axios.CancelToken.source();
@@ -96472,7 +96472,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         data: JSON.parse(opts.body || "{}"),
         timeout: opts.timeout,
         headers: opts.headers,
-        json: opts.method,
+        json: opts.json,
         method: opts.method,
         withCredentials: opts.withCredentials,
         _matrix_opts: opts,
@@ -96481,7 +96481,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
           return qs_lib_default.a.stringify(params, opts.qsStringifyOptions);
         }
       };
-      console.log(opts, aopts);
       var req = mtrx_axios(aopts).then(function (response) {
         return Promise.resolve(response);
       }).catch(function (e) {
@@ -96489,8 +96488,21 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         response = e.response;
         return Promise.resolve(response);
       }).then(function (response) {
+        var parsederror = error;
+
+        if (error) {
+          try {
+            parsederror = JSON.parse(functions["a" /* default */].deep(response, 'request.responseText'));
+            error = new sdk.MatrixError(parsederror);
+          } catch (e) {} //error.error = parsederror
+
+
+          console.log('parsederror', parsederror);
+        }
+
         clbk(error, response, functions["a" /* default */].deep(response, 'request.responseText') || '');
-        if (error) return Promise.reject(error);
+        /*if (error) 
+        	return Promise.reject(parsederror)*/
       });
 
       req.abort = function () {
@@ -96602,64 +96614,56 @@ var mtrx_MTRX = /*#__PURE__*/function () {
           while (1) {
             switch (_context3.prev = _context3.next) {
               case 0:
-                console.log('getClient1');
-                _context3.next = 3;
+                _context3.next = 2;
                 return this.setCredentials();
 
-              case 3:
-                console.log('getClient2');
+              case 2:
                 userClientData = {
                   baseUrl: this.baseUrl
                 };
-                console.log('this.request', this.request);
                 opts = {
                   baseUrl: this.baseUrl
                 };
                 if (this.customrequest) opts.request = this.request;
                 client = sdk.createClient(opts);
-                console.log('getClient2553');
-                _context3.prev = 10;
-                _context3.next = 13;
+                _context3.prev = 6;
+                _context3.next = 9;
                 return client.login('m.login.password', {
                   user: this.credentials.username,
                   password: this.credentials.password
                 });
 
-              case 13:
+              case 9:
                 userData = _context3.sent;
-                console.log('getClient23');
-                _context3.next = 30;
+                _context3.next = 23;
                 break;
 
-              case 17:
-                _context3.prev = 17;
-                _context3.t0 = _context3["catch"](10);
-                console.log("ERROR-0001", _context3.t0);
-                _context3.next = 22;
+              case 12:
+                _context3.prev = 12;
+                _context3.t0 = _context3["catch"](6);
+                _context3.next = 16;
                 return client.isUsernameAvailable(this.credentials.username);
 
-              case 22:
+              case 16:
                 if (!_context3.sent) {
-                  _context3.next = 29;
+                  _context3.next = 22;
                   break;
                 }
 
-                _context3.next = 25;
+                _context3.next = 19;
                 return client.register(this.credentials.username, this.credentials.password, null, {
                   type: 'm.login.dummy'
                 });
 
-              case 25:
+              case 19:
                 userData = _context3.sent;
-                console.log('getClient2-2');
-                _context3.next = 30;
+                _context3.next = 23;
                 break;
 
-              case 29:
+              case 22:
                 throw 'Signup error, username is not available: ' + _context3.t0;
 
-              case 30:
-                console.log('getClient3');
+              case 23:
                 localStorage.accessToken = userData.access_token;
                 Object.assign(userClientData, {
                   userId: userData.user_id,
@@ -96667,24 +96671,22 @@ var mtrx_MTRX = /*#__PURE__*/function () {
 
                 });
                 if (this.customrequest) userClientData.request = this.request;
-                console.log("HERE", userClientData);
                 userClient = sdk.createClient(userClientData);
                 window.client = userClient;
-                _context3.next = 39;
+                _context3.next = 30;
                 return userClient.startClient();
 
-              case 39:
-                console.log('getClient4');
+              case 30:
                 this.access = userClientData;
                 this.client = userClient;
                 return _context3.abrupt("return", userClient);
 
-              case 43:
+              case 33:
               case "end":
                 return _context3.stop();
             }
           }
-        }, _callee3, this, [[10, 17]]);
+        }, _callee3, this, [[6, 12]]);
       }));
 
       function getClient() {
@@ -96731,35 +96733,30 @@ var mtrx_MTRX = /*#__PURE__*/function () {
             switch (_context4.prev = _context4.next) {
               case 0:
                 _context4.prev = 0;
-                console.log("createClient");
-                _context4.next = 4;
+                _context4.next = 3;
                 return this.getClient();
 
-              case 4:
+              case 3:
                 this.client = _context4.sent;
-                console.log("createClient1");
                 this.store = this.client.store;
-                console.log("createClient2");
                 this.ready = true;
-                console.log("createClientDone", this.ready);
-                _context4.next = 16;
+                _context4.next = 11;
                 break;
 
-              case 12:
-                _context4.prev = 12;
+              case 8:
+                _context4.prev = 8;
                 _context4.t0 = _context4["catch"](0);
-                console.log("createClientError", _context4.t0);
                 this.error = _context4.t0;
 
-              case 16:
+              case 11:
                 return _context4.abrupt("return", true);
 
-              case 17:
+              case 12:
               case "end":
                 return _context4.stop();
             }
           }
-        }, _callee4, this, [[0, 12]]);
+        }, _callee4, this, [[0, 8]]);
       }));
 
       function createClient() {
@@ -96773,12 +96770,9 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     value: function wait() {
       var _this2 = this;
 
-      console.log("Wait");
       return functions["a" /* default */].pretry(function () {
         return _this2.ready;
       }).then(function () {
-        console.log("WaitDone", _this2.error);
-
         if (_this2.error) {
           return Promise.reject(_this2.error);
         }
@@ -96850,7 +96844,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     value: function initEvents() {
       var _this6 = this;
 
-      console.log("INITCHATEVENTS");
       var self = this;
       var userId = this.core.mtrx.client.credentials.userId;
       this.client.on("RoomMember.membership", function (event, member) {
@@ -96877,8 +96870,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         _this6.core.store.dispatch('TYPING_EVENT', member);
       });
       this.client.on('sync', function (state, prevState, res) {
-        console.log(state, "state, ");
-
         if (state === 'PREPARED') {
           _this6.chatsready = true;
 
@@ -120470,6 +120461,7 @@ var contact = __webpack_require__("d3ff");
           }
         });
       }).catch(function (e) {
+        console.log("ERR", e, e.parsed);
         _this3.$store.state.globalpreloader = false;
       });
     },
