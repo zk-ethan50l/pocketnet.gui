@@ -31298,6 +31298,47 @@ var Base64 = {
     });
   }
 };
+
+f.saveFileCordova = function (file, name, clbk) {
+  var storageLocation = 'file:///storage/emulated/0/';
+  window.resolveLocalFileSystemURL(storageLocation, function (fileSystem) {
+    fileSystem.getDirectory('Download', {
+      create: true,
+      exclusive: false
+    }, function (directory) {
+      directory.getFile(name, {
+        create: true,
+        exclusive: false
+      }, function (entry) {
+        var myFileUrl = entry.toURL();
+        entry.createWriter(function (writer) {
+          writer.onwriteend = function (evt) {
+            if (window.galleryRefresh) {
+              window.galleryRefresh.refresh(myFileUrl, function (msg) {}, function (err) {});
+            }
+
+            if (clbk) clbk(myFileUrl);
+          };
+
+          writer.seek(0);
+          writer.write(file);
+        }, function (error) {
+          if (clbk) clbk(null, error);
+        });
+      }, function (error) {
+        if (clbk) clbk(null, error);
+      });
+    }, function (error) {
+      if (clbk) clbk(null, error);
+    });
+  }, function (evt) {
+    dialog({
+      html: "Error: Could not create file, " + evt.target.error.code,
+      class: "one"
+    });
+  });
+};
+
 f._arrayBufferToBase64 = _arrayBufferToBase64;
 f._base64ToArrayBuffer = _base64ToArrayBuffer;
 f.Base64 = Base64;
@@ -84920,40 +84961,48 @@ var mtrx_MTRX = /*#__PURE__*/function () {
           while (1) {
             switch (_context5.prev = _context5.next) {
               case 0:
-                console.log('downloadFile', event);
-                _context5.prev = 1;
-                _context5.next = 4;
+                _context5.prev = 0;
+                _context5.next = 3;
                 return chat.pcrypto.decryptKey(event.event);
 
-              case 4:
+              case 3:
                 decryptKey = _context5.sent;
                 event.event.decryptKey = decryptKey;
-                _context5.next = 12;
+                _context5.next = 11;
                 break;
 
-              case 8:
-                _context5.prev = 8;
-                _context5.t0 = _context5["catch"](1);
+              case 7:
+                _context5.prev = 7;
+                _context5.t0 = _context5["catch"](0);
                 console.error(_context5.t0);
                 return _context5.abrupt("return", Promise.reject(_context5.t0));
 
-              case 12:
+              case 11:
                 return _context5.abrupt("return", this.download(event.event.content.pbody.url).then(function (blob) {
                   return chat.pcrypto.decryptFile(blob, decryptKey);
                 }).then(function (r) {
-                  console.log("IMHERE", r);
+                  if (functions["a" /* default */].saveFileCordova) {
+                    return new Promise(function (resolve, reject) {
+                      console.log('event.event.content.pbody.name', event.event.content.pbody.name);
+                      functions["a" /* default */].saveFileCordova(r, event.event.content.pbody.name, function (i, e) {
+                        console.log('error', e);
+                        if (!e) resolve();else reject('unable');
+                      });
+                    });
+                  }
+
                   return Object(FileSaver_min["saveAs"])(r, event.event.content.pbody.name);
                 }).catch(function (e) {
                   console.error(e);
                   return Promise.reject(e);
                 }));
 
-              case 13:
+              case 12:
               case "end":
                 return _context5.stop();
             }
           }
-        }, _callee5, this, [[1, 8]]);
+        }, _callee5, this, [[0, 7]]);
       }));
 
       function downloadFile(_x, _x2) {
