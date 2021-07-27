@@ -34701,9 +34701,13 @@ f.saveFileCordova = function (file, name, clbk) {
         var myFileUrl = entry.toURL();
         entry.createWriter(function (writer) {
           writer.onwriteend = function (evt) {
-            if (window.galleryRefresh) {
-              window.galleryRefresh.refresh(myFileUrl, function (msg) {}, function (err) {});
-            }
+            cordova.plugins.fileOpener2.open(myFileUrl, file.type, {
+              error: function error() {},
+              success: function success() {}
+            });
+            /*if (window.galleryRefresh){
+                window.galleryRefresh.refresh(myFileUrl, function (msg) {}, function (err) {})
+            }*/
 
             if (clbk) clbk(myFileUrl);
           };
