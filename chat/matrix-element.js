@@ -77630,12 +77630,12 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"da79e258-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=49860ea3&shadow
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"da79e258-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=8dbe2c1c&shadow
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"app",attrs:{"id":"matrix-root","theme":_vm.theme}},[_c('div',{staticClass:"rootcontent",class:{'bin' : _vm.pocketnet, 'fix' : _vm.pocketnet, 'bout' : !_vm.pocketnet, minimized: _vm.minimized, active: _vm.active}},[_c('div',{staticClass:"chatwrapper",on:{"click":_vm.iteraction}},[_c('div',[_c('MainWrapper'),_c('transition',{attrs:{"name":"fade"}},[(_vm.iconshow)?_c('fixedmessageicon'):_vm._e()],1),(_vm.globalpreloader)?_c('preloader'):_vm._e(),_c('transition',{attrs:{"name":"fade"}},[(_vm.unauthorized)?_c('div',{staticClass:"fixedallwrapper offline"},[_c('div',{staticClass:"table"},[_c('div',{staticClass:"cell"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-user-slash"})]),_c('div',{staticClass:"label"},[_vm._v(" Unauthorized ")])])])]):_vm._e()])],1)])])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=49860ea3&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=8dbe2c1c&shadow
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/defineProperty.js
 var defineProperty = __webpack_require__("ade3");
@@ -92870,7 +92870,7 @@ var availableLocales = {
 
       // Try to get a saved token
       var savedToken;
-      if (localStorage) savedToken = localStorage.getItem('fcmtoken2'); // If we need to set a new pusher, or delete one
+      if (localStorage) savedToken = localStorage.getItem('fcmtoken3'); // If we need to set a new pusher, or delete one
 
       if (savedToken != fcmtoken) {
         // Wait for Matrix client
@@ -92891,16 +92891,18 @@ var availableLocales = {
             kind: 'http',
             lang: localStorage.getItem('loc') || 'en',
             pushkey: fcmtoken,
-            aps: {
-              "sound": "default",
-              "content-available": 1
+            default_payload: {
+              aps: {
+                "sound": "default",
+                "content-available": 1
+              }
             }
           };
           console.log("Create pusher:");
           console.log(pusherData); // Create the new pusher
 
           _this.core.mtrx.client.setPusher(pusherData).then(function () {
-            localStorage.setItem('fcmtoken2', fcmtoken);
+            localStorage.setItem('fcmtoken3', fcmtoken);
           }, function (err) {
             console.log(err);
           });
@@ -92914,8 +92916,8 @@ var availableLocales = {
   created: function created() {
     var _this2 = this;
 
-    this.pocketnet = false;
-    this.mobile = !this.pocketnet;
+    /*this.pocketnet = false
+    this.mobile = !this.pocketnet*/
     this.$store.commit('setPocketnet', this.pocketnet);
     this.$store.commit('setMobile', this.mobile);
     this.$store.commit('clearall');
