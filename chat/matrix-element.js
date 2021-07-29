@@ -135735,8 +135735,7 @@ var chat = __webpack_require__("b163");
       enabled: true,
       page: 0,
       revealed: {},
-      lastEventDescription: '',
-      chatsWithoutBlocked: []
+      lastEventDescription: ''
     };
   },
   components: {
@@ -135780,7 +135779,7 @@ var chat = __webpack_require__("b163");
     },
     chats: function chats(state) {
       var self = this;
-      var sortedChats;
+      var chats;
 
       if (this.share) {
         index_all["default"].each(state.chats, function (chat) {
@@ -135794,23 +135793,19 @@ var chat = __webpack_require__("b163");
             if (self.core.mtrx.client.isUserIgnored(anotherUser[0].userId)) {
               return;
             } else {
-              self.chatsWithoutBlocked.push(chat);
+              chats.push(chat);
             }
           } else {
-            self.chatsWithoutBlocked.push(chat);
+            chats.push(chat);
           }
-
-          return self.chatsWithoutBlocked;
         });
-
-        return index_all["default"].sortBy(self.chatsWithoutBlocked, function (o) {
-          return o.lastModified;
-        }).reverse();
       } else {
-        return index_all["default"].sortBy(state.chats, function (o) {
-          return o.lastModified;
-        }).reverse();
+        chats = state.chats;
       }
+
+      return index_all["default"].sortBy(chats, function (o) {
+        return o.lastModified;
+      }).reverse();
     },
     withoutBlockedChats: function withoutBlockedChats() {
       var self = this;
@@ -135974,6 +135969,7 @@ var contacts = __webpack_require__("71da");
 
 
 
+
 /* harmony default export */ var topheader_vue_type_script_lang_js_ = ({
   name: 'chatsTopheader',
   props: {},
@@ -136035,13 +136031,23 @@ var contacts = __webpack_require__("71da");
     cordovashare: function cordovashare() {
       console.log(this.share);
       var share = this.share;
-      if (!window.plugins || !window.plugins.socialsharing) return;
-      var options = {
-        subject: "Message"
+      var options = {//subject : "Message"
       };
       if (share.messages) options.message = share.messages.join('. ');
-      if (share.images || share.files) share.files = [].concat(share.images, share.files);
-      window.plugins.socialsharing.shareWithOptions(options);
+
+      if (share.images || share.files) {
+        options.files = [].concat(share.images, share.files);
+        options.files = _.filter(options.files, function (f) {
+          return f;
+        });
+      }
+
+      console.log('options', options);
+
+      if (window.plugins && window.plugins.socialsharing) {
+        window.plugins.socialsharing.shareWithOptions(options);
+      }
+
       this.cancelShare();
     },
     cancelShare: function cancelShare() {
