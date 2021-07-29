@@ -134899,6 +134899,9 @@ var objectSpread2 = __webpack_require__("5530");
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.filter.js
 var es_array_filter = __webpack_require__("4de4");
 
+// EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.map.js
+var es_array_map = __webpack_require__("d81d");
+
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.esm.js
 var vuex_esm = __webpack_require__("2f62");
 
@@ -135773,6 +135776,7 @@ var chat = __webpack_require__("b163");
 
 
 
+
 /* harmony default export */ var list_vue_type_script_lang_js_ = ({
   name: "list",
   data: function data() {
@@ -135782,7 +135786,8 @@ var chat = __webpack_require__("b163");
       enabled: true,
       page: 0,
       revealed: {},
-      lastEventDescription: ''
+      lastEventDescription: '',
+      chatsWithoutBlocked: []
     };
   },
   components: {
@@ -135825,11 +135830,47 @@ var chat = __webpack_require__("b163");
       return this.core.mtrx.ready && this.chats.length === 0;
     },
     chats: function chats(state) {
-      var sortedChats = index_all["default"].sortBy(state.chats, function (o) {
-        return o.lastModified;
-      });
+      var self = this;
+      var sortedChats;
 
-      return sortedChats.reverse();
+      if (this.share) {
+        index_all["default"].each(state.chats, function (chat) {
+          var me = self.core.mtrx.client.credentials.userId;
+
+          if (chat.members.length === 2) {
+            var anotherUser = chat.members.filter(function (member) {
+              return member.userId !== me;
+            });
+
+            if (self.core.mtrx.client.isUserIgnored(anotherUser[0].userId)) {
+              return;
+            } else {
+              self.chatsWithoutBlocked.push(chat);
+            }
+          } else {
+            self.chatsWithoutBlocked.push(chat);
+          }
+
+          return self.chatsWithoutBlocked;
+        });
+
+        return index_all["default"].sortBy(self.chatsWithoutBlocked, function (o) {
+          return o.lastModified;
+        }).reverse();
+      } else {
+        return index_all["default"].sortBy(state.chats, function (o) {
+          return o.lastModified;
+        }).reverse();
+      }
+    },
+    withoutBlockedChats: function withoutBlockedChats() {
+      var self = this;
+
+      if (this.share) {
+        index_all["default"].map(self.chats, function (chat) {
+          console.log(chat.summary, "chat summary");
+        });
+      }
     },
     activeuser: function activeuser() {
       console.log(this.core.user.userinfo, "core user here");
