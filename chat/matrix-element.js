@@ -86539,11 +86539,16 @@ var vueimagesloaded_default = /*#__PURE__*/__webpack_require__.n(vueimagesloaded
         click: "share",
         title: this.$i18n.t("button.share"),
         icon: "fas fa-share-alt"
-      }, {
-        click: "delete",
-        title: this.$i18n.t("button.delete"),
-        icon: "far fa-trash-alt"
       }];
+
+      if (this.my) {
+        menu.push({
+          click: "delete",
+          title: this.$i18n.t("button.delete"),
+          icon: "far fa-trash-alt"
+        });
+      }
+
       var type = functions["a" /* default */].deep(this.origin, 'event.type');
 
       if (type == 'm.room.message') {
@@ -137056,6 +137061,7 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
       return sum;
     },
     aeskeys: function aeskeys(time, block) {
+      console.log("CALCULATE AES", time, block);
       var us = eaa.userspublics(time, block);
       var c = eaa.current(time, block);
       var su = {};
