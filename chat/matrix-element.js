@@ -103974,8 +103974,6 @@ var FileSaver_min_default = /*#__PURE__*/__webpack_require__.n(FileSaver_min);
 
 
 var sdk = __webpack_require__("0a00");
-/*const relations = require('matrix-js-sdk/src/models/relations');*/
-
 
 
 
@@ -150638,6 +150636,7 @@ var n = secp256k1.curve.n;
 
 var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
   var self = this;
+  this.configurable = false;
   var mtrxkit = pcrypto.core.mtrx.kit;
   var hashes = {};
   var users = {};
@@ -150779,9 +150778,9 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
 
       if (l) return true;
     });
-  };
+  }; //self.users = users
 
-  self.users = users;
+
   self.getusersinfobytime = getusersinfobytime;
 
   self.prepare = function () {
@@ -173059,7 +173058,7 @@ var component = Object(componentNormalizer["a" /* default */])(
           this['p_' + direction] = true;
           var count =
           /*this.firstPaginate ? 24 : */
-          12; //if(this.firstPaginate || direction === 'f') {
+          24; //if(this.firstPaginate || direction === 'f') {
 
           this.timeline.paginate(direction, count).then(function (e) {
             _this3.events = _this3.getEvents();
@@ -174604,6 +174603,7 @@ var url = __webpack_require__("6603");
           this.core.pcrypto.addroom(this.m_chat).then(function (r) {
             _this.ready = true;
             _this.encrypted = _this.m_chat.pcrypto.canBeEncrypt();
+            console.log("this.m_chat", _this.m_chat);
           });
         }
       }
