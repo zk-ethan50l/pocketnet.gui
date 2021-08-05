@@ -34904,6 +34904,35 @@ var Base64 = {
         return reject(error);
       };
     });
+  },
+  toFileFetch: function toFileFetch(base64) {
+    return fetch(base64).then(function (res) {
+      return res.blob();
+    }).then(function (blob) {
+      return new (window.wFile || window.File)([blob], "File name", {
+        type: "image/png"
+      });
+    });
+  },
+  toFile: function toFile(base64) {
+    try {
+      var arr = base64.split(','),
+          mime = arr[0].match(/:(.*?);/)[1],
+          bstr = atob(arr[1]),
+          n = bstr.length,
+          u8arr = new Uint8Array(n);
+
+      while (n--) {
+        u8arr[n] = bstr.charCodeAt(n);
+      }
+
+      var file = new (window.wFile || window.File)([u8arr], "Filename", {
+        type: mime
+      });
+      return Promise.resolve(file);
+    } catch (e) {
+      return Promise.reject(e);
+    }
   }
 };
 
@@ -91056,13 +91085,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     value: function sendImageBase64(chat, base64, meta, p) {
       var _this11 = this;
 
-      return fetch(base64).then(function (res) {
-        return res.blob();
-      }).then(function (blob) {
-        return new (window.wFile || window.File)([blob], "File name", {
-          type: "image/png"
-        });
-      }).then(function (file) {
+      return functions["a" /* default */].Base64.toFile(base64).then(function (file) {
         return _this11.sendImage(chat, base64, file, meta, p);
       });
     }
@@ -91297,7 +91320,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
     key: "blockUser",
     value: function blockUser(userId) {
       userId = this.core.user.matrixId(userId);
-      console.log('userId', userId);
 
       if (this.client.isUserIgnored(userId)) {
         return Promise.resolve();
@@ -92117,7 +92139,7 @@ var application_Core = /*#__PURE__*/function () {
     key: "share",
     value: function share(_share) {
       this.store.commit('SHARE', _share);
-      if (!this.vm.$route.name != 'chats') this.vm.$router.push('/chats');
+      this.vm.$router.push('/chats');
       return Promise.resolve();
     }
   }, {
@@ -135178,14 +135200,11 @@ var chat = __webpack_require__("b163");
 
       if (this.share) {
         var _share = this.share;
+        this.$store.commit('SHARE', null);
         this.core.mtrx.shareInChat(chat.roomId, _share).then(function (r) {
-          _this2.$store.commit('SHARE', null);
-
           _this2.$router.push(_share.route || 'chat?id=' + chat.roomId);
         }).catch(function (e) {
           console.log("ERROR", e);
-
-          _this2.$store.commit('SHARE', null);
 
           if (_share.route) {
             his.$router.push(_share.route);
@@ -156938,12 +156957,13 @@ var functions = __webpack_require__("3139");
       if (container && !this.loading && this.timeline && !this['p_' + direction]) {
         if (this.timeline.canPaginate(direction) || rnd) {
           this['p_' + direction] = true;
-          var count = this.firstPaginate ? 25 : 12;
+          var count = this.firstPaginate ? 12 : 12;
 
           if (this.firstPaginate || direction === 'f' || container.scrollTop < 700) {
             this.fixBottomScroll();
             this.timeline.paginate(direction, count).then(function (e) {
               _this3.events = _this3.getEvents();
+              console.log("EVENTS PAGINATED");
 
               _this3.readAll();
 
