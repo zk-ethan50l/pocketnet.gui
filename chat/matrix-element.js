@@ -19963,7 +19963,7 @@ exports.AEAD = AEAD;
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, "#chatInput[data-v-18cff616]{padding-bottom:.5em;padding-top:.5em}[data-v-18cff616] #modal.minimized .modal-wrapper{left:0}[data-v-18cff616] .previewWrapper{padding-left:.5em!important;padding-right:.5em!important}.inputWrapper[data-v-18cff616]{display:flex}.inputWrapper .left[data-v-18cff616]{width:35px;text-align:center}.inputWrapper .left .iconbutton[data-v-18cff616]{width:35px}.inputWrapper .leftdummy[data-v-18cff616]{width:.5em}.inputWrapper>div[data-v-18cff616]{transition:.3s}.inputWrapper .center[data-v-18cff616]{max-height:70px;display:flex;justify-content:center;align-items:center;flex-grow:1;border:1px solid transparent;border-radius:50px;padding-right:.5em;background:#fafafa;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}.inputWrapper input[data-v-18cff616]{border:1px solid hsla(0,0%,43.9%,.3);background:hsla(0,0%,92.5%,.5);border-radius:30px;width:100%;padding:.5em 1em}.notready[data-v-18cff616],.waitjoined[data-v-18cff616]{padding:.5em 0;text-align:center}.waitjoined span[data-v-18cff616]{font-size:.8em}.greetings[data-v-18cff616]{padding:.5em 0}.greetings[data-v-18cff616],[data-v-18cff616] .iconWrapper{text-align:center}.menu-item[data-v-18cff616]{padding:.5em;background:#fff;line-height:44px;display:flex}.menu-item .title[data-v-18cff616]{flex-grow:2;padding-right:44px;text-align:center}.menu-item .iconWrapper[data-v-18cff616]{width:44px}", ""]);
+exports.push([module.i, "#chatInput[data-v-18cff616]{padding-bottom:.5em}[data-v-18cff616] #modal.minimized .modal-wrapper{left:0}[data-v-18cff616] .previewWrapper{padding-left:.5em!important;padding-right:.5em!important}.inputWrapper[data-v-18cff616]{display:flex}.inputWrapper .left[data-v-18cff616]{width:35px;text-align:center}.inputWrapper .left .iconbutton[data-v-18cff616]{width:35px}.inputWrapper .leftdummy[data-v-18cff616]{width:.5em}.inputWrapper>div[data-v-18cff616]{transition:.3s}.inputWrapper .center[data-v-18cff616]{max-height:70px;display:flex;justify-content:center;align-items:center;flex-grow:1;border:1px solid transparent;border-radius:50px;padding-right:.5em;background:#fafafa;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}.inputWrapper input[data-v-18cff616]{border:1px solid hsla(0,0%,43.9%,.3);background:hsla(0,0%,92.5%,.5);border-radius:30px;width:100%;padding:.5em 1em}.notready[data-v-18cff616],.waitjoined[data-v-18cff616]{padding:.5em 0;text-align:center}.waitjoined span[data-v-18cff616]{font-size:.8em}.greetings[data-v-18cff616]{padding:.5em 0}.greetings[data-v-18cff616],[data-v-18cff616] .iconWrapper{text-align:center}.menu-item[data-v-18cff616]{padding:.5em;background:#fff;line-height:44px;display:flex}.menu-item .title[data-v-18cff616]{flex-grow:2;padding-right:44px;text-align:center}.menu-item .iconWrapper[data-v-18cff616]{width:44px}", ""]);
 // Exports
 module.exports = exports;
 
@@ -64022,7 +64022,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, "#matrix-root[theme=white] .encryptedInfo #slide[data-v-0538bb02]{background:#fff;border-bottom-right-radius:8px;border-top-right-radius:8px;-webkit-animation:slide .1s forwards;-webkit-animation-delay:.3s;animation:slide .1s forwards;animation-delay:.3s}#matrix-root[theme=white] .encryptedInfo .encryptedTxtIcon i[data-v-0538bb02],#matrix-root[theme=white] .encryptedInfo .encryptedTxtIcon span[data-v-0538bb02]{color:#06823a}#matrix-root[theme=white] .relationEvent .relationEventCaption span[data-v-0538bb02]{color:#00a4ff}#matrix-root[theme=white] .chatInputWrapper[data-v-0538bb02]{background:transparent}#matrix-root[theme=white] .encrypted[data-v-0538bb02]{color:#06823a}#matrix-root[theme=white] .chatEmpty[data-v-0538bb02],#matrix-root[theme=white] .roomMuted[data-v-0538bb02]{color:#606369}#matrix-root[theme=white] .preview-wrapper[data-v-0538bb02]{border:1px solid rgba(96,99,105,.3)}", ""]);
+exports.push([module.i, "#matrix-root[theme=white] .encryptedInfo #slide[data-v-0538bb02]{background:#fff;border-bottom-right-radius:8px;border-top-right-radius:8px;-webkit-animation:slide .1s forwards;-webkit-animation-delay:.3s;animation:slide .1s forwards;animation-delay:.3s}#matrix-root[theme=white] .encryptedInfo .encryptedTxtIcon i[data-v-0538bb02],#matrix-root[theme=white] .encryptedInfo .encryptedTxtIcon span[data-v-0538bb02]{color:#06823a}#matrix-root[theme=white] .relationEvent .relationEventCaption span[data-v-0538bb02]{color:#00a4ff}#matrix-root[theme=white] .chatInputWrapper[data-v-0538bb02]{background:transparent;background:#fff}#matrix-root[theme=white] .encrypted[data-v-0538bb02]{color:#06823a}#matrix-root[theme=white] .chatEmpty[data-v-0538bb02],#matrix-root[theme=white] .roomMuted[data-v-0538bb02]{color:#606369}#matrix-root[theme=white] .preview-wrapper[data-v-0538bb02]{border:1px solid rgba(96,99,105,.3)}", ""]);
 // Exports
 module.exports = exports;
 
@@ -96318,7 +96318,6 @@ var listeners_OnlineListener = function OnlineListener(platform) {
 
 
 
-
 /* harmony default export */ var invite_vue_type_script_lang_js_ = ({
   name: 'inviteChoice',
   props: {},
@@ -96335,7 +96334,7 @@ var listeners_OnlineListener = function OnlineListener(platform) {
 
     if (window.testpocketnet) domain = 'test.pocketnet.app';
     var link = 'https://' + domain + '/welcome' + connectpart;
-    var body = window.matrixchat.user.userinfo.name + ' ' + this.$i18n.t("caption.hasInvitedToJoin") + ': ' + link;
+    var body = this.$i18n.t("caption.hasInvitedToJoin") + ': ' + link;
     return {
       messageSubject: this.$i18n.t("caption.joinApp"),
       messageBody: body,
@@ -99251,12 +99250,12 @@ var mmessagevue_type_template_id_1529dcc3_staticRenderFns = []
 
 // CONCATENATED MODULE: ./src/editedplugins/vue-m-message/src/mmessage.vue?vue&type=template&id=1529dcc3&
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"da79e258-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/events/event/index.vue?vue&type=template&id=11f790b2&scoped=true&
-var eventvue_type_template_id_11f790b2_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return (!_vm.event.localRedactionEvent() && !_vm.event.getRedactionEvent() && !_vm.removed)?_c('div',{ref:"msgElement",staticClass:"event unselectable"},[(_vm.type === 'member' && !_vm.preview)?_c('member',{attrs:{"chat":_vm.chat,"event":_vm.event,"userinfo":_vm.userinfo,"readed":_vm.readed,"preview":_vm.preview || false}}):_vm._e(),(_vm.type === 'message' || _vm.preview)?_c('message',{attrs:{"chat":_vm.chat,"event":_vm.event,"origin":_vm.event,"decryptEvent":_vm.decryptEvent,"decryptedImage":_vm.decryptedImage,"encryptedData":_vm.encryptedData,"imgEvent":_vm.galleryData,"userinfo":_vm.userinfo,"readed":_vm.readed,"preview":_vm.preview || false,"withImage":_vm.withImage || false,"clientWidth":_vm.clientWidth,"encrypted":_vm.encrypted,"subtype":_vm.subtype,"error":_vm.error,"reference":_vm.reference,"downloaded":_vm.downloaded},on:{"openGalleryImg":_vm.openImage,"remove":_vm.removeEvent,"download":_vm.downloadFile,"editing":_vm.editing,"reply":_vm.reply,"share":_vm.share,"updatedSize":_vm.updatedSize}}):_vm._e(),(_vm.type === 'common')?_c('common',{attrs:{"event":_vm.event,"userinfo":_vm.userinfo,"readed":_vm.readed,"preview":_vm.preview || false}}):_vm._e(),(_vm.downloading)?_c('div',{staticClass:"loading"},[_c('linepreloader')],1):_vm._e()],1):_c('div',{staticClass:"deletedMessage"},[_c('i',{staticClass:"fas fa-eraser"}),_vm._v(" "+_vm._s(_vm.$t("caption.messageDeleted"))+" ")])}
-var eventvue_type_template_id_11f790b2_scoped_true_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"da79e258-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/events/event/index.vue?vue&type=template&id=0d1342e0&scoped=true&
+var eventvue_type_template_id_0d1342e0_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return (!_vm.event.localRedactionEvent() && !_vm.event.getRedactionEvent() && !_vm.removed)?_c('div',{ref:"msgElement",staticClass:"event unselectable"},[(_vm.type === 'member' && !_vm.preview)?_c('member',{attrs:{"chat":_vm.chat,"event":_vm.event,"userinfo":_vm.userinfo,"readed":_vm.readed,"preview":_vm.preview || false}}):_vm._e(),(_vm.type === 'message' || _vm.preview)?_c('message',{attrs:{"chat":_vm.chat,"event":_vm.event,"origin":_vm.event,"decryptEvent":_vm.decryptEvent,"decryptedImage":_vm.decryptedImage,"encryptedData":_vm.encryptedData,"imgEvent":_vm.galleryData,"userinfo":_vm.userinfo,"readed":_vm.readed,"preview":_vm.preview || false,"withImage":_vm.withImage || false,"clientWidth":_vm.clientWidth,"encrypted":_vm.encrypted,"subtype":_vm.subtype,"error":_vm.error,"reference":_vm.reference,"downloaded":_vm.downloaded},on:{"openGalleryImg":_vm.openImage,"remove":_vm.removeEvent,"download":_vm.downloadFile,"editing":_vm.editing,"reply":_vm.reply,"share":_vm.share,"updatedSize":_vm.updatedSize}}):_vm._e(),(_vm.type === 'common')?_c('common',{attrs:{"event":_vm.event,"userinfo":_vm.userinfo,"readed":_vm.readed,"preview":_vm.preview || false}}):_vm._e(),(_vm.downloading)?_c('div',{staticClass:"loading"},[_c('linepreloader')],1):_vm._e()],1):_c('div',{staticClass:"deletedMessage"},[_c('i',{staticClass:"fas fa-eraser"}),_vm._v(" "+_vm._s(_vm.$t("caption.messageDeleted"))+" ")])}
+var eventvue_type_template_id_0d1342e0_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/events/event/index.vue?vue&type=template&id=11f790b2&scoped=true&
+// CONCATENATED MODULE: ./src/components/events/event/index.vue?vue&type=template&id=0d1342e0&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js
 var asyncToGenerator = __webpack_require__("1da1");
@@ -100859,7 +100858,6 @@ var message_component = Object(componentNormalizer["a" /* default */])(
                 _this4.core.mtrx.getImage(_this4.chat, _this4.event).then(function (url) {
                   _this4.decryptedImage = url;
                 }).catch(function (e) {
-                  console.log("ERROR", e);
                   _this4.event.event.decryptKey = _this4.decryptKey = {
                     msgtype: 'm.bad.encrypted'
                   };
@@ -100944,7 +100942,7 @@ var message_component = Object(componentNormalizer["a" /* default */])(
 
 function event_injectStyles (context) {
   
-  var style0 = __webpack_require__("7753")
+  var style0 = __webpack_require__("af4c")
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -100953,11 +100951,11 @@ if (style0.__inject__) style0.__inject__(context)
 
 var event_component = Object(componentNormalizer["a" /* default */])(
   events_eventvue_type_script_lang_js_,
-  eventvue_type_template_id_11f790b2_scoped_true_render,
-  eventvue_type_template_id_11f790b2_scoped_true_staticRenderFns,
+  eventvue_type_template_id_0d1342e0_scoped_true_render,
+  eventvue_type_template_id_0d1342e0_scoped_true_staticRenderFns,
   false,
   event_injectStyles,
-  "11f790b2",
+  "0d1342e0",
   null
   ,true
 )
@@ -104866,9 +104864,9 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       fileInfo.name = file.name;
       fileInfo.size = file.size;
 
-      var encpromise = function encpromise() {
-        return Promise.resolve(r.file);
-      };
+      var encpromise = function () {
+        return Promise.resolve(file);
+      }();
 
       var promise = null;
 
@@ -106002,7 +106000,7 @@ var application_Core = /*#__PURE__*/function () {
           sharing: {
             image: '',
             images: [ui.i],
-            title: "Connect with" + ui.name + " in Pocketnet",
+            title: this.vm.$i18n.t("caption.joinApp"),
             html: {
               body: ui.name + ' ' + this.vm.$i18n.t("caption.hasInvitedToJoin"),
               preview: ui.name + ' ' + this.vm.$i18n.t("caption.hasInvitedToJoin")
@@ -124088,18 +124086,6 @@ module.exports.__inject__ = function (shadowRoot) {
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/volume-mute.ba0a52d8.svg";
-
-/***/ }),
-
-/***/ "7753":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_11f790b2_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("ef67");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_11f790b2_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_11f790b2_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_11f790b2_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_11f790b2_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
 
 /***/ }),
 
@@ -151022,7 +151008,7 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
     users = {};
   };
 
-  var lcachekey = 'pcrypto2_' + chat.roomId + '_';
+  var lcachekey = 'pcrypto3_' + chat.roomId + '_';
   var cache = {};
 
   self.preparedUsers = function (time) {
@@ -151208,10 +151194,14 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
       var keys = ls.get(k);
 
       if (keys) {
+        console.log("FROM CACHE");
         keys = convert.aeskeys.out(keys);
       } else {
         keys = eaac.aeskeys(time, block);
-        ls.set(k, convert.aeskeys.inp(keys));
+
+        if (self.preparedUsers(time).length > 1) {
+          ls.set(k, convert.aeskeys.inp(keys));
+        }
       }
 
       return keys;
@@ -166545,20 +166535,6 @@ module.exports = function from(source /* , mapfn, thisArg */) {
 
 /***/ }),
 
-/***/ "a082":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, ".deletedMessage[data-v-11f790b2]{font-size:.8em;text-align:center;opacity:.6}.event .loading[data-v-11f790b2]{width:100%;height:100%;text-align:center}.event .deletedMessage[data-v-11f790b2],.event .loading[data-v-11f790b2]{position:relative;left:0;top:0;padding:.5em}", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "a099":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -172833,6 +172809,18 @@ module.exports = function (METHOD_NAME) {
     return test !== test.toLowerCase() || test.split('"').length > 3;
   });
 };
+
+
+/***/ }),
+
+/***/ "af4c":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_0d1342e0_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("cd24");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_0d1342e0_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_0d1342e0_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_0d1342e0_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_0d1342e0_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -208219,6 +208207,24 @@ module.exports = Object.freeze({
 
 /***/ }),
 
+/***/ "cd24":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("e101");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("29279a3b", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "cd26":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -209751,7 +209757,7 @@ function indexOf(xs, x) {
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, "#matrix-root[theme=black] .encryptedInfo #slide[data-v-0538bb02]{background:#00060c;border-bottom-right-radius:8px;border-top-right-radius:8px;-webkit-animation:slide .1s forwards;-webkit-animation-delay:.3s;animation:slide .1s forwards;animation-delay:.3s}#matrix-root[theme=black] .encryptedInfo .encryptedTxtIcon i[data-v-0538bb02],#matrix-root[theme=black] .encryptedInfo .encryptedTxtIcon span[data-v-0538bb02]{color:#068222}#matrix-root[theme=black] .relationEvent .relationEventCaption span[data-v-0538bb02]{color:#00a4ff}#matrix-root[theme=black] .chatInputWrapper[data-v-0538bb02]{background:transparent}#matrix-root[theme=black] .encrypted[data-v-0538bb02]{color:#068222}#matrix-root[theme=black] .chatEmpty[data-v-0538bb02],#matrix-root[theme=black] .roomMuted[data-v-0538bb02]{color:#92979d}#matrix-root[theme=black] .preview-wrapper[data-v-0538bb02]{border:1px solid rgba(146,151,157,.3)}", ""]);
+exports.push([module.i, "#matrix-root[theme=black] .encryptedInfo #slide[data-v-0538bb02]{background:#00060c;border-bottom-right-radius:8px;border-top-right-radius:8px;-webkit-animation:slide .1s forwards;-webkit-animation-delay:.3s;animation:slide .1s forwards;animation-delay:.3s}#matrix-root[theme=black] .encryptedInfo .encryptedTxtIcon i[data-v-0538bb02],#matrix-root[theme=black] .encryptedInfo .encryptedTxtIcon span[data-v-0538bb02]{color:#068222}#matrix-root[theme=black] .relationEvent .relationEventCaption span[data-v-0538bb02]{color:#00a4ff}#matrix-root[theme=black] .chatInputWrapper[data-v-0538bb02]{background:transparent;background:#00060c}#matrix-root[theme=black] .encrypted[data-v-0538bb02]{color:#068222}#matrix-root[theme=black] .chatEmpty[data-v-0538bb02],#matrix-root[theme=black] .roomMuted[data-v-0538bb02]{color:#92979d}#matrix-root[theme=black] .preview-wrapper[data-v-0538bb02]{border:1px solid rgba(146,151,157,.3)}", ""]);
 // Exports
 module.exports = exports;
 
@@ -224486,6 +224492,20 @@ module.exports = __webpack_require__.p + "img/settings.e342aadb.svg";
 
 /***/ }),
 
+/***/ "e101":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, ".deletedMessage[data-v-0d1342e0]{font-size:.8em;text-align:center;opacity:.6}.event .loading[data-v-0d1342e0]{width:100%;height:100%;text-align:center}.event .deletedMessage[data-v-0d1342e0],.event .loading[data-v-0d1342e0]{position:relative;left:0;top:0;padding:.5em}", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "e14f":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -230719,7 +230739,7 @@ BlockHash.prototype._pad = function pad() {
 /***/ "edd4":
 /***/ (function(module) {
 
-module.exports = JSON.parse("{\"caption\":{\"uploadFiles\":\"Upload files\",\"header\":\"header\",\"dragAndDropAFile\":\"Drag and drop file\",\"chatInvite\":\"You were invited to chat with:\",\"cantJoin\":\"You can't join to chat with:\",\"chatInviteDecline\":\"You can join in chat or decline invitation\",\"creatorLeft\":\"Because creator left the room\",\"encrypted\":\"Encrypted\",\"noImages\":\"There are no images in this chat yet\",\"inviteUser\":\"Invite User\",\"invite\":\"Invite\",\"add\":\"Add\",\"mute\":\"Mute\",\"unmute\":\"Unmute\",\"leave\":\"Leave\",\"Info\":\"Info\",\"new\":\"New\",\"typing\":\"typing\",\"accNotFound\":\"Your registration is in progress, please wait...\",\"emptyList\":\"list is empty ( filtered or just empty )\",\"welcome\":\"Welcome to Pocketnet chat\",\"startNewChat\":\"Start a new chat\",\"chats\":\"Chats\",\"shareWith\":\"Share with\",\"newChat\":\"New Chat\",\"moveToChat\":\"Move to chat\",\"queryNoResults\":\"Query reports no results\",\"needMoreCharacters\":\"Need more characters for result\",\"createGroup\":\"Create Group\",\"unabletoDecrypt\":\"* Unable to decrypt\",\"messageDeleted\":\"Message Deleted\",\"sentImage\":\"sent image\",\"invitationToChat\":\"Invitation to chat\",\"leftChat\":\"left the chat\",\"joined\":\"joined\",\"chatRenamed\":\"Chat renamed to \",\"recentComment\":\"Recent comment:\",\"share\":\"SHARE\",\"followers\":\"Followers:\",\"reputation\":\"Reputation:\",\"following\":\"Following:\",\"theme\":\"Theme:\",\"contacts\":\"Contacts\",\"phoneContacts\":\"Phone contacts\",\"chooseInviteMedia\":\"Please choose how you want to invite:\",\"admin\":\"Admin\",\"moderator\":\"Moderator\",\"videocall\":\"Video Call\",\"call\":\"Call\",\"leaveAndDelete\":\"Leave and Delete\",\"donate\":\"Donate\",\"makeModerator\":\"Make Moderator\",\"ban\":\"Ban\",\"kick\":\"Kick\",\"members\":\"Members\",\"media\":\"Media\",\"files\":\"Files\",\"contactsList\":\"Contacts List\",\"send\":\"send\",\"pageCaption\":\"Page caption\",\"caption\":\"Caption\",\"text\":\"text\",\"placeholder\":\"placeholder\",\"sendTransactionTo\":\"Send Transaction To\",\"toBePaidByReceiver\":\"To be paid by Receiver\",\"toBePaidBySender\":\"To be paid by Sender\",\"source\":\"Source\",\"amount\":\"Amount\",\"receiver\":\"Receiver\",\"message\":\"Message\",\"includeFeesInAmount\":\"Include Fees in Amount\",\"transactionFees\":\"Transaction Fees\",\"totalAmount\":\"Total amount\",\"balanceTooLow\":\"Balance too low\",\"transactionError\":\"Error, can't make the transaction\",\"calculateFees\":\"Calculate Fees\",\"startChatWith\":\"Start chat with\",\"searchResult\":\"Search result\",\"joinedInTheChat\":\"joined in the chat\",\"invited\":\"invited \",\"inTheChat\":\" in the chat\",\"banned\":\"banned\",\"andRoom\":\"and room\",\"left\":\"left\",\"theChat\":\" the chat \",\"made\":\"made \",\"aModerator\":\" a moderator\",\"editedChatNameTo \":\"edited chat name to \",\"somebody\":\"Somebody\",\"sent\":\"sent\",\"PKOINto\":\" PKOIN to \",\"response\":\"Response\",\"messagefrom\":\"Forwarded message\",\"edited\":\"Edited\",\"settings\":\"Settings\",\"unauthorized\":\"Unauthorized\",\"search\":\"Search\",\"replyOnMessage\":\"Reply on Message\",\"editMessage\":\"Edit Message\",\"inviteFriend\":\"Invite friends\",\"emptyContactList\":\"Contacts list is empty\",\"joinApp\":\"Join Pocketnet\",\"hasInvitedToJoin\":\"has invited you to join Pocketnet\",\"contactsempty\":\"You do not have contacts yet, find them in the search\"},\"input\":{\"patientEmailPlaceholder\":\"Email\",\"refillNamePlaceholder\":\"Refill name\"},\"message\":{},\"button\":{\"starChatButton\":\"Start chat\",\"decline\":\"Decline\",\"declineandignore\":\"Ignore User\",\"join\":\"Join\",\"ok\":\"Ok\",\"copy\":\"Copy\",\"forward\":\"Forward\",\"delete\":\"Delete\",\"reply\":\"Reply\",\"share\":\"Share\",\"download\":\"Download\",\"downloaded\":\"Downloaded\",\"goToPocketnetProfile\":\"Go to Pocketnet profile\",\"sendFile\":\"Send File\",\"takePhotoOrVideo\":\"Send image\",\"sendCoins\":\"Send coins\",\"edit\":\"Edit\",\"block\":\"Block\",\"unblock\":\"Unblock\",\"blockUser\":\"Block user\"},\"yes\":\"Yes\",\"cancel\":\"Cancel\"}");
+module.exports = JSON.parse("{\"caption\":{\"uploadFiles\":\"Upload files\",\"header\":\"header\",\"dragAndDropAFile\":\"Drag and drop file\",\"chatInvite\":\"You were invited to chat with:\",\"cantJoin\":\"You can't join to chat with:\",\"chatInviteDecline\":\"You can join in chat or decline invitation\",\"creatorLeft\":\"Because creator left the room\",\"encrypted\":\"Encrypted\",\"noImages\":\"There are no images in this chat yet\",\"inviteUser\":\"Invite User\",\"invite\":\"Invite\",\"add\":\"Add\",\"mute\":\"Mute\",\"unmute\":\"Unmute\",\"leave\":\"Leave\",\"Info\":\"Info\",\"new\":\"New\",\"typing\":\"typing\",\"accNotFound\":\"Your registration is in progress, please wait...\",\"emptyList\":\"list is empty ( filtered or just empty )\",\"welcome\":\"Welcome to Pocketnet chat\",\"startNewChat\":\"Start a new chat\",\"chats\":\"Chats\",\"shareWith\":\"Share with\",\"newChat\":\"New Chat\",\"moveToChat\":\"Move to chat\",\"queryNoResults\":\"Query reports no results\",\"needMoreCharacters\":\"Need more characters for result\",\"createGroup\":\"Create Group\",\"unabletoDecrypt\":\"* Unable to decrypt\",\"messageDeleted\":\"Message Deleted\",\"sentImage\":\"sent image\",\"invitationToChat\":\"Invitation to chat\",\"leftChat\":\"left the chat\",\"joined\":\"joined\",\"chatRenamed\":\"Chat renamed to \",\"recentComment\":\"Recent comment:\",\"share\":\"SHARE\",\"followers\":\"Followers:\",\"reputation\":\"Reputation:\",\"following\":\"Following:\",\"theme\":\"Theme:\",\"contacts\":\"Contacts\",\"phoneContacts\":\"Phone contacts\",\"chooseInviteMedia\":\"Please choose how you want to invite:\",\"admin\":\"Admin\",\"moderator\":\"Moderator\",\"videocall\":\"Video Call\",\"call\":\"Call\",\"leaveAndDelete\":\"Leave and Delete\",\"donate\":\"Donate\",\"makeModerator\":\"Make Moderator\",\"ban\":\"Ban\",\"kick\":\"Kick\",\"members\":\"Members\",\"media\":\"Media\",\"files\":\"Files\",\"contactsList\":\"Contacts List\",\"send\":\"send\",\"pageCaption\":\"Page caption\",\"caption\":\"Caption\",\"text\":\"text\",\"placeholder\":\"placeholder\",\"sendTransactionTo\":\"Send Transaction To\",\"toBePaidByReceiver\":\"To be paid by Receiver\",\"toBePaidBySender\":\"To be paid by Sender\",\"source\":\"Source\",\"amount\":\"Amount\",\"receiver\":\"Receiver\",\"message\":\"Message\",\"includeFeesInAmount\":\"Include Fees in Amount\",\"transactionFees\":\"Transaction Fees\",\"totalAmount\":\"Total amount\",\"balanceTooLow\":\"Balance too low\",\"transactionError\":\"Error, can't make the transaction\",\"calculateFees\":\"Calculate Fees\",\"startChatWith\":\"Start chat with\",\"searchResult\":\"Search result\",\"joinedInTheChat\":\"joined in the chat\",\"invited\":\"invited \",\"inTheChat\":\" in the chat\",\"banned\":\"banned\",\"andRoom\":\"and room\",\"left\":\"left\",\"theChat\":\" the chat \",\"made\":\"made \",\"aModerator\":\" a moderator\",\"editedChatNameTo \":\"edited chat name to \",\"somebody\":\"Somebody\",\"sent\":\"sent\",\"PKOINto\":\" PKOIN to \",\"response\":\"Response\",\"messagefrom\":\"Forwarded message\",\"edited\":\"Edited\",\"settings\":\"Settings\",\"unauthorized\":\"Unauthorized\",\"search\":\"Search\",\"replyOnMessage\":\"Reply on Message\",\"editMessage\":\"Edit Message\",\"inviteFriend\":\"Invite friends\",\"emptyContactList\":\"Contacts list is empty\",\"joinApp\":\"Please connect with me for secure chat in Pocketnet\",\"hasInvitedToJoin\":\"It is not private and not connected to your phone number. Let's chat!\",\"contactsempty\":\"You do not have contacts yet, find them in the search\"},\"input\":{\"patientEmailPlaceholder\":\"Email\",\"refillNamePlaceholder\":\"Refill name\"},\"message\":{},\"button\":{\"starChatButton\":\"Start chat\",\"decline\":\"Decline\",\"declineandignore\":\"Ignore User\",\"join\":\"Join\",\"ok\":\"Ok\",\"copy\":\"Copy\",\"forward\":\"Forward\",\"delete\":\"Delete\",\"reply\":\"Reply\",\"share\":\"Share\",\"download\":\"Download\",\"downloaded\":\"Downloaded\",\"goToPocketnetProfile\":\"Go to Pocketnet profile\",\"sendFile\":\"Send File\",\"takePhotoOrVideo\":\"Send image\",\"sendCoins\":\"Send coins\",\"edit\":\"Edit\",\"block\":\"Block\",\"unblock\":\"Unblock\",\"blockUser\":\"Block user\"},\"yes\":\"Yes\",\"cancel\":\"Cancel\"}");
 
 /***/ }),
 
@@ -231490,24 +231510,6 @@ Entity.prototype.encode = function encode(data, enc, /* internal */ reporter) {
   return this._getEncoder(enc).encode(data, reporter);
 };
 
-
-/***/ }),
-
-/***/ "ef67":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("a082");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("8c12587c", content, shadowRoot)
-};
 
 /***/ }),
 
@@ -234843,7 +234845,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, ".attachements[data-v-0538bb02]{position:absolute;left:0;top:0;right:0;padding:.5em .5em;overflow-x:scroll}.attachements .attachementsWrapper[data-v-0538bb02]{display:flex;align-items:center;flex-wrap:nowrap;flex-grow:1;flex-direction:row}.attachements .attachementsWrapper[data-v-0538bb02] #chatAttachement{margin-right:.5em;min-width:120px}.encryptedInfo[data-v-0538bb02]{position:relative;z-index:9999;display:flex;justify-content:center;align-items:center;flex-direction:column}.encryptedInfo #slide[data-v-0538bb02]{padding:0 .5em;position:absolute;left:-180px;top:0;background:#fff;border-bottom-right-radius:8px;border-top-right-radius:8px;-webkit-animation:slide-data-v-0538bb02 .1s forwards;-webkit-animation-delay:.3s;animation:slide-data-v-0538bb02 .1s forwards;animation-delay:.3s;box-shadow:0 8px 24px rgba(149,157,165,.2)}@-webkit-keyframes slide-data-v-0538bb02{to{left:0}}@keyframes slide-data-v-0538bb02{to{left:0}}.encryptedInfo button[data-v-0538bb02]{cursor:pointer;display:flex;align-items:center;justify-content:flex-start;text-align:left}.encryptedInfo button i[data-v-0538bb02]{margin-right:5px}.encryptedInfo .encryptedTxtIcon[data-v-0538bb02]{flex-direction:column;align-items:center;justify-content:center;padding:.25em .25em;text-align:center}.encryptedInfo .encryptedTxtIcon span[data-v-0538bb02]{color:#06823a;font-size:.8em}.encryptedInfo .encryptedTxtIcon i[data-v-0538bb02]{color:#06823a;display:none}.blockedcaption[data-v-0538bb02]{text-align:center}.blockedcaption span[data-v-0538bb02]{font-size:.8em}.relationEvent[data-v-0538bb02]{display:flex;align-items:flex-end;width:100%}.relationEvent .relationEventWrapper[data-v-0538bb02]{padding-bottom:1em}.relationEvent .relationEventCaption[data-v-0538bb02]{padding:1em 0;padding-bottom:.5em}.relationEvent .relationEventCaption span[data-v-0538bb02]{font-size:.8em;font-weight:700;color:#0a68ad}.relationEvent .relationEventPreview[data-v-0538bb02]{flex-grow:1;padding:0 1em;padding-top:0}.relationEvent[data-v-0538bb02] .previewMessage{font-size:.9em}.relationEvent .relationEventActions[data-v-0538bb02]{width:66px;min-width:66px}.relationEvent .relationEventActions .item[data-v-0538bb02]{width:100%;padding:.5em 0;cursor:pointer;text-align:center}.chatInputWrapper[data-v-0538bb02]{position:absolute;z-index:3;bottom:0;background:transparent;left:0;right:0;padding-bottom:30px}.chatInputWrapper.bin[data-v-0538bb02]{position:absolute;left:1px;right:1px;bottom:0;border-radius:5px}#chat.minimized .chatInputWrapper[data-v-0538bb02]{opacity:0;padding-bottom:0}#chat.minimized.active[data-v-0538bb02]{padding-bottom:90px}#chat.minimized.active .chatInputWrapper[data-v-0538bb02]{opacity:1}.encrypted[data-v-0538bb02]{position:absolute;left:0;top:0;z-index:2;color:#06823a;padding:.25em .5em}.encrypted i[data-v-0538bb02]{font-size:.8em;cursor:pointer}.roomMuted[data-v-0538bb02]{position:absolute;left:5px;top:20px;z-index:2;color:#606369}.roomMuted i[data-v-0538bb02]{font-size:.8em}.chatEmpty[data-v-0538bb02]{padding:4em;text-align:center;color:#606369}.chatEmpty span[data-v-0538bb02]{font-size:.8em}.preview-wrapper[data-v-0538bb02]{max-height:350px;overflow-y:auto;border:1px solid rgba(96,99,105,.3);border-radius:10px;margin:0 auto;width:98%}.preview-wrapper[data-v-0538bb02]::-webkit-scrollbar{width:0!important}", ""]);
+exports.push([module.i, ".attachements[data-v-0538bb02]{position:absolute;left:0;top:0;right:0;padding:.5em .5em;overflow-x:scroll}.attachements .attachementsWrapper[data-v-0538bb02]{display:flex;align-items:center;flex-wrap:nowrap;flex-grow:1;flex-direction:row}.attachements .attachementsWrapper[data-v-0538bb02] #chatAttachement{margin-right:.5em;min-width:120px}.encryptedInfo[data-v-0538bb02]{position:relative;z-index:9999;display:flex;justify-content:center;align-items:center;flex-direction:column}.encryptedInfo #slide[data-v-0538bb02]{padding:0 .5em;position:absolute;left:-180px;top:0;background:#fff;border-bottom-right-radius:8px;border-top-right-radius:8px;-webkit-animation:slide-data-v-0538bb02 .1s forwards;-webkit-animation-delay:.3s;animation:slide-data-v-0538bb02 .1s forwards;animation-delay:.3s;box-shadow:0 8px 24px rgba(149,157,165,.2)}@-webkit-keyframes slide-data-v-0538bb02{to{left:0}}@keyframes slide-data-v-0538bb02{to{left:0}}.encryptedInfo button[data-v-0538bb02]{cursor:pointer;display:flex;align-items:center;justify-content:flex-start;text-align:left}.encryptedInfo button i[data-v-0538bb02]{margin-right:5px}.encryptedInfo .encryptedTxtIcon[data-v-0538bb02]{flex-direction:column;align-items:center;justify-content:center;padding:.25em .25em;text-align:center}.encryptedInfo .encryptedTxtIcon span[data-v-0538bb02]{color:#06823a;font-size:.8em}.encryptedInfo .encryptedTxtIcon i[data-v-0538bb02]{color:#06823a;display:none}.blockedcaption[data-v-0538bb02]{text-align:center}.blockedcaption span[data-v-0538bb02]{font-size:.8em}.relationEvent[data-v-0538bb02]{display:flex;align-items:flex-end;width:100%}.relationEvent .relationEventWrapper[data-v-0538bb02]{padding-bottom:1em}.relationEvent .relationEventCaption[data-v-0538bb02]{padding:1em 0;padding-bottom:.5em}.relationEvent .relationEventCaption span[data-v-0538bb02]{font-size:.8em;font-weight:700;color:#0a68ad}.relationEvent .relationEventPreview[data-v-0538bb02]{flex-grow:1;padding:0 1em;padding-top:0}.relationEvent[data-v-0538bb02] .previewMessage{font-size:.9em}.relationEvent .relationEventActions[data-v-0538bb02]{width:66px;min-width:66px}.relationEvent .relationEventActions .item[data-v-0538bb02]{width:100%;padding:.5em 0;cursor:pointer;text-align:center}.chatInputWrapper[data-v-0538bb02]{position:absolute;z-index:3;bottom:-1px;background:transparent;left:0;right:0;padding-bottom:31px;background:#fff}.chatInputWrapper.bin[data-v-0538bb02]{position:absolute;left:1px;right:1px;bottom:0;border-radius:5px}#chat.minimized .chatInputWrapper[data-v-0538bb02]{opacity:0;padding-bottom:0}#chat.minimized.active[data-v-0538bb02]{padding-bottom:90px}#chat.minimized.active .chatInputWrapper[data-v-0538bb02]{opacity:1}.encrypted[data-v-0538bb02]{position:absolute;left:0;top:0;z-index:2;color:#06823a;padding:.25em .5em}.encrypted i[data-v-0538bb02]{font-size:.8em;cursor:pointer}.roomMuted[data-v-0538bb02]{position:absolute;left:5px;top:20px;z-index:2;color:#606369}.roomMuted i[data-v-0538bb02]{font-size:.8em}.chatEmpty[data-v-0538bb02]{padding:4em;text-align:center;color:#606369}.chatEmpty span[data-v-0538bb02]{font-size:.8em}.preview-wrapper[data-v-0538bb02]{max-height:350px;overflow-y:auto;border:1px solid rgba(96,99,105,.3);border-radius:10px;margin:0 auto;width:98%}.preview-wrapper[data-v-0538bb02]::-webkit-scrollbar{width:0!important}", ""]);
 // Exports
 module.exports = exports;
 
