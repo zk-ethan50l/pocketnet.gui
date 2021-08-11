@@ -174931,27 +174931,41 @@ var url = __webpack_require__("6603");
       item: 'chat'
     });
     this.$store.commit('SET_CURRENT_ROOM', false);
+    this.clearintrv();
   },
   watch: {
-    chatusers: function chatusers() {
+    needcreatekey: function needcreatekey() {
       var _this = this;
+
+      if (this.needcreatekey) {
+        if (!this.intrv) {
+          this.intrv = setInterval(function () {
+            _this.refreshkeys(true);
+          }, 20000);
+        }
+      } else {
+        this.clearintrv();
+      }
+    },
+    chatusers: function chatusers() {
+      var _this2 = this;
 
       if (this.m_chat && this.m_chat.pcrypto) {
         this.m_chat.pcrypto.userschanded().then(function (r) {
-          _this.checkcrypto();
+          _this2.checkcrypto();
         });
       }
     },
     m_chat: {
       immediate: true,
       handler: function handler() {
-        var _this2 = this;
+        var _this3 = this;
 
         if (this.m_chat && !index_all["default"].isEmpty(this.m_chat)) {
           this.core.pcrypto.addroom(this.m_chat).then(function (r) {
-            _this2.ready = true;
+            _this3.ready = true;
 
-            _this2.checkcrypto();
+            _this3.checkcrypto();
             /*this.encrypted = this.m_chat.pcrypto.canBeEncrypt()
             this.cantchat = this.m_chat.pcrypto.cantchat()*/
 
@@ -175002,6 +175016,9 @@ var url = __webpack_require__("6603");
         return 'younotgen';
       } else return 'usernotgen';
     },
+    needcreatekey: function needcreatekey() {
+      return this.keyproblem == 'younotgen' && this.cantchat && !this.cantchatexc;
+    },
     membership: function membership() {
       if (this.m_chat) {
         console.log('this.m_chat.getMyMembership()', this.m_chat.getMyMembership());
@@ -175042,6 +175059,12 @@ var url = __webpack_require__("6603");
     }
   }),
   methods: {
+    clearintrv: function clearintrv() {
+      if (this.intrv) {
+        clearInterval(this.intrv);
+        this.intrv = null;
+      }
+    },
     checkcrypto: function checkcrypto() {
       this.encrypted = this.m_chat.pcrypto.canBeEncrypt();
       this.cantchat = this.m_chat.pcrypto.cantchat();
@@ -175061,11 +175084,11 @@ var url = __webpack_require__("6603");
       this.m_chat.pcrypto.userschanded();
     },
     getuserinfo: function getuserinfo() {
-      var _this3 = this;
+      var _this4 = this;
 
       if (this.u) {
         this.core.user.usersInfo(this.u).then(function (info) {
-          _this3.usersinfo = info;
+          _this4.usersinfo = info;
         });
       }
     },
@@ -175076,22 +175099,22 @@ var url = __webpack_require__("6603");
       this.cantchatexc = true;
     },
     refreshkeys: function refreshkeys() {
-      var _this4 = this;
+      var _this5 = this;
 
       console.log('refreshkeys');
       this.core.user.userInfo(true).then(function (r) {
-        if (_this4.u) {
-          _this4.core.user.usersInfo(_this4.u, false, true).then(function (info) {
+        if (_this5.u) {
+          _this5.core.user.usersInfo(_this5.u, false, true).then(function (info) {
             var _info = info[0];
 
-            if (_info && _info.keys && _info.keys.length >= 12 && _this4.core.user.userinfo.keys.length >= 12) {
-              _this4.cantchat = false;
+            if (_info && _info.keys && _info.keys.length >= 12 && _this5.core.user.userinfo.keys.length >= 12) {
+              _this5.cantchat = false;
             }
 
-            _this4.usersinfo = info; //this.m_chat.pcrypto.userschanded()
+            _this5.usersinfo = info; //this.m_chat.pcrypto.userschanded()
           });
         } else {
-          _this4.core.store.dispatch('RELOAD_CHAT_USERS', [_this4.m_chat]).then(function (r) {
+          _this5.core.store.dispatch('RELOAD_CHAT_USERS', [_this5.m_chat]).then(function (r) {
             /*this.m_chat.pcrypto.userschanded()
                   this.checkcrypto()*/
           });
