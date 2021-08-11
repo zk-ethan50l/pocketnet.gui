@@ -104188,6 +104188,7 @@ var FileSaver_min_default = /*#__PURE__*/__webpack_require__.n(FileSaver_min);
 
 
 
+
 var sdk = __webpack_require__("0a00");
 
 
@@ -104205,6 +104206,10 @@ var mtrx_axios = __webpack_require__("bc3a");
 var mtrx_MTRX = /*#__PURE__*/function () {
   function MTRX(core, p) {
     Object(classCallCheck["a" /* default */])(this, MTRX);
+
+    Object(defineProperty["a" /* default */])(this, "fastsync", function () {
+      return this.client.retryImmediately();
+    });
 
     if (!p) p = {};
     this.core = core;
