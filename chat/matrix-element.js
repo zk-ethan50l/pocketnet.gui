@@ -105407,8 +105407,8 @@ var notifier_Notifier = /*#__PURE__*/function () {
 
       var pushAction = this.core.mtrx.client.getPushActionsForEvent(_event); //let timeFromNow = moment(moment.utc(event.event.origin_server_ts).toDate()).local().fromNow()
 
-      var date = moment_default.a.utc(_event.event.origin_server_ts).toDate();
-      var iftime = functions["a" /* default */].date.addseconds(date, 10) > functions["a" /* default */].now();
+      var date = moment_default()(moment_default.a.utc(_event.event.origin_server_ts).toDate()).local().toDate();
+      var iftime = functions["a" /* default */].date.addseconds(date, 10) > moment_default()().toDate();
       this.core.mtrx.isReaded(_event, true).then(function (r) {
         if (!_this2.core.mtrx.me(_event.getSender()) && _event.getSender() && !r && _event.getSender() !== _this2.core.mtrx.client.credentials.userId) {
           _this2.core.user.usersInfo([functions["a" /* default */].getmatrixid(_event.getSender())]).then(function (info) {
