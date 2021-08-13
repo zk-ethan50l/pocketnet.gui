@@ -101555,7 +101555,7 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
         tt = m_chat.name == '#' + this.tetatetid(users[0], users[1]);
       }
 
-      m_chat.tetatet = tt;
+      if (users.length) m_chat.tetatet = tt;
       return tt;
     }
   }, {
