@@ -47706,6 +47706,20 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
+/***/ "31f0":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, ".metaMsg[data-v-7c8226ad]{width:100%;padding:0;height:auto;overflow:hidden}.metaMsg .customURL[data-v-7c8226ad]{background:hsla(0,0%,43.9%,.1);border-radius:5px}.metaMsg .link[data-v-7c8226ad]{max-width:80%;padding:1em .5em;padding-top:.5em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.metaMsg .link i[data-v-7c8226ad]{opacity:.5;font-size:.8em}.metaMsg .link span[data-v-7c8226ad]{opacity:.7;text-decoration:underline;font-size:.8em}.metaMsg .header[data-v-7c8226ad]{display:flex}.metaMsg .header .header-text[data-v-7c8226ad]{flex-direction:column;padding:.5em}.metaMsg .header .header-text .title[data-v-7c8226ad]{margin:0}.metaMsg .header .pocketnet[data-v-7c8226ad]{font-size:11px;font-weight:500;color:grey}.metaMsg .bgimage[data-v-7c8226ad]{width:50px;height:50px;border-radius:5px;border-bottom-left-radius:0;border-top-right-radius:0}.metaMsg .textMsg[data-v-7c8226ad]{word-break:break-all;font-size:.8em;cursor:pointer}.metaMsg .textMsg:hover a[data-v-7c8226ad]{display:block;width:100%;height:100%;color:#62bcf9}.metaMsg .textMsg a[data-v-7c8226ad]{font-weight:700;color:#0059ff}.metaMsg .title[data-v-7c8226ad]{font-weight:700;display:block;font-size:.9em;margin:.4em 0}.metaMsg .title span[data-v-7c8226ad]{display:block}.metaMsg .description[data-v-7c8226ad]{padding:.5em;display:flex;justify-content:flex-start}.metaMsg .description span[data-v-7c8226ad]{font-size:.8em}.metaMsg .image[data-v-7c8226ad]{margin:.2em 0}.metaMsg .image img[data-v-7c8226ad]{display:block;-o-object-fit:contain;object-fit:contain;border-radius:.5em;width:100%;-o-object-fit:cover;object-fit:cover}.metaMsg .video[data-v-7c8226ad]{margin:.5em 0}.metaMsg .video iframe[data-v-7c8226ad]{border:0;border-radius:.5em}.metaMsg[data-v-7c8226ad] .videoTips{display:none!important}", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "3280":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -62514,6 +62528,16 @@ function promiseifyTxn(txn) {
     };
   });
 }
+
+/***/ }),
+
+/***/ "3c35":
+/***/ (function(module, exports) {
+
+/* WEBPACK VAR INJECTION */(function(__webpack_amd_options__) {/* globals __webpack_amd_options__ */
+module.exports = __webpack_amd_options__;
+
+/* WEBPACK VAR INJECTION */}.call(this, {}))
 
 /***/ }),
 
@@ -88984,6 +89008,760 @@ module.exports = withPublic
 
 /***/ }),
 
+/***/ "52c1":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(module) {/* harmony import */ var C_inetpub_wwwroot_matrix_node_modules_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("53ca");
+/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__("4de4");
+/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var core_js_modules_es_number_constructor_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__("a9e3");
+/* harmony import */ var core_js_modules_es_number_constructor_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_number_constructor_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__("ac1f");
+/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var core_js_modules_es_string_split_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__("1276");
+/* harmony import */ var core_js_modules_es_string_split_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_split_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("159b");
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("b64b");
+/* harmony import */ var core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var core_js_modules_es_array_slice_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__("fb6a");
+/* harmony import */ var core_js_modules_es_array_slice_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_slice_js__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__("a15b");
+/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var core_js_modules_es_string_match_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__("466d");
+/* harmony import */ var core_js_modules_es_string_match_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_match_js__WEBPACK_IMPORTED_MODULE_9__);
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__("7db0");
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_10__);
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__("e260");
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_11__);
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__("d3b7");
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_12__);
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__("3ca3");
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_13__);
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__("ddb0");
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_14__);
+/* harmony import */ var core_js_modules_web_url_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__("2b3d");
+/* harmony import */ var core_js_modules_web_url_js__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_url_js__WEBPACK_IMPORTED_MODULE_15__);
+/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__("5319");
+/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_16__);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+!function (l) {
+  if ("undefined" != typeof window) {
+    var e,
+        m = 0,
+        g = !1,
+        o = !1,
+        x = "message".length,
+        M = "[iFrameSizer]",
+        I = M.length,
+        k = null,
+        r = window.requestAnimationFrame,
+        h = {
+      max: 1,
+      scroll: 1,
+      bodyScroll: 1,
+      documentElementScroll: 1
+    },
+        F = {},
+        i = null,
+        p = {
+      autoResize: !0,
+      bodyBackground: null,
+      bodyMargin: null,
+      bodyMarginV1: 8,
+      bodyPadding: null,
+      checkOrigin: !0,
+      inPageLinks: !1,
+      enablePublicMethods: !0,
+      heightCalculationMethod: "bodyOffset",
+      id: "iFrameResizer",
+      interval: 32,
+      log: !1,
+      maxHeight: 1 / 0,
+      maxWidth: 1 / 0,
+      minHeight: 0,
+      minWidth: 0,
+      mouseEvents: !0,
+      resizeFrom: "parent",
+      scrolling: !1,
+      sizeHeight: !0,
+      sizeWidth: !1,
+      warningTimeout: 5e3,
+      tolerance: 0,
+      widthCalculationMethod: "scroll",
+      onClose: function onClose() {
+        return !0;
+      },
+      onClosed: function onClosed() {},
+      onInit: function onInit() {},
+      onMessage: function onMessage() {
+        N("onMessage function not defined");
+      },
+      onMouseEnter: function onMouseEnter() {},
+      onMouseLeave: function onMouseLeave() {},
+      onBeforeResized: function onBeforeResized() {},
+      onResized: function onResized() {},
+      onScroll: function onScroll() {
+        return !0;
+      }
+    },
+        z = {};
+    window.jQuery && ((e = window.jQuery).fn ? e.fn.iFrameResize || (e.fn.iFrameResize = function (i) {
+      return this.filter("iframe").each(function (e, n) {
+        d(n, i);
+      }).end();
+    }) : E("", "Unable to bind to jQuery, it is not fully loaded.")), "function" == typeof define && __webpack_require__("3c35") ? define([], v) : "object" == ( false ? undefined : Object(C_inetpub_wwwroot_matrix_node_modules_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(module)) && "object" == Object(C_inetpub_wwwroot_matrix_node_modules_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(module.exports) && (module.exports = v()), window.iFrameResize = window.iFrameResize || v();
+  }
+
+  function w() {
+    return window.MutationObserver || window.WebKitMutationObserver || window.MozMutationObserver;
+  }
+
+  function O(e, n, i) {
+    e.addEventListener(n, i, !1);
+  }
+
+  function R(e, n, i) {
+    e.removeEventListener(n, i, !1);
+  }
+
+  function a(e) {
+    return M + "[" + function (e) {
+      var n = "Host page: " + e;
+      return window.top !== window.self && (n = window.parentIFrame && window.parentIFrame.getId ? window.parentIFrame.getId() + ": " + e : "Nested host page: " + e), n;
+    }(e) + "]";
+  }
+
+  function t(e) {
+    return F[e] ? F[e].log : g;
+  }
+
+  function T(e, n) {
+    s("log", e, n, t(e));
+  }
+
+  function E(e, n) {
+    s("info", e, n, t(e));
+  }
+
+  function N(e, n) {
+    s("warn", e, n, !0);
+  }
+
+  function s(e, n, i, t) {
+    !0 === t && "object" == Object(C_inetpub_wwwroot_matrix_node_modules_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(window.console) && console[e](a(n), i);
+  }
+
+  function n(n) {
+    function e() {
+      i("Height"), i("Width"), L(function () {
+        c("onBeforeResized", y), A(y), H(v), c("onResized", y);
+      }, y, "init");
+    }
+
+    function i(e) {
+      var n = Number(F[v]["max" + e]),
+          i = Number(F[v]["min" + e]),
+          t = e.toLowerCase(),
+          o = Number(y[t]);
+      T(v, "Checking " + t + " is in range " + i + "-" + n), o < i && (o = i, T(v, "Set " + t + " to min value")), n < o && (o = n, T(v, "Set " + t + " to max value")), y[t] = "" + o;
+    }
+
+    function t(e) {
+      return b.substr(b.indexOf(":") + x + e);
+    }
+
+    function a(e, n) {
+      !function (e, n, i) {
+        z[i] || (z[i] = setTimeout(function () {
+          z[i] = null, e();
+        }, n));
+      }(function () {
+        B("Send Page Info", "pageInfo:" + function () {
+          var e = document.body.getBoundingClientRect(),
+              n = y.iframe.getBoundingClientRect();
+          return JSON.stringify({
+            iframeHeight: n.height,
+            iframeWidth: n.width,
+            clientHeight: Math.max(document.documentElement.clientHeight, window.innerHeight || 0),
+            clientWidth: Math.max(document.documentElement.clientWidth, window.innerWidth || 0),
+            offsetTop: parseInt(n.top - e.top, 10),
+            offsetLeft: parseInt(n.left - e.left, 10),
+            scrollTop: window.pageYOffset,
+            scrollLeft: window.pageXOffset,
+            documentHeight: document.documentElement.clientHeight,
+            documentWidth: document.documentElement.clientWidth,
+            windowHeight: window.innerHeight,
+            windowWidth: window.innerWidth
+          });
+        }(), e, n);
+      }, 32, n);
+    }
+
+    function r(e) {
+      var n = e.getBoundingClientRect();
+      return S(v), {
+        x: Math.floor(Number(n.left) + Number(k.x)),
+        y: Math.floor(Number(n.top) + Number(k.y))
+      };
+    }
+
+    function o(e) {
+      var n = e ? r(y.iframe) : {
+        x: 0,
+        y: 0
+      },
+          i = {
+        x: Number(y.width) + n.x,
+        y: Number(y.height) + n.y
+      };
+      T(v, "Reposition requested from iFrame (offset x:" + n.x + " y:" + n.y + ")"), window.top !== window.self ? window.parentIFrame ? window.parentIFrame["scrollTo" + (e ? "Offset" : "")](i.x, i.y) : N(v, "Unable to scroll to requested position, window.parentIFrame not found") : (k = i, s(), T(v, "--"));
+    }
+
+    function s() {
+      !1 !== c("onScroll", k) ? H(v) : j();
+    }
+
+    function d(e) {
+      var n = {};
+
+      if (0 === Number(y.width) && 0 === Number(y.height)) {
+        var i = t(9).split(":");
+        n = {
+          x: i[1],
+          y: i[0]
+        };
+      } else n = {
+        x: y.width,
+        y: y.height
+      };
+
+      c(e, {
+        iframe: y.iframe,
+        screenX: Number(n.x),
+        screenY: Number(n.y),
+        type: y.type
+      });
+    }
+
+    function c(e, n) {
+      return W(v, e, n);
+    }
+
+    var u,
+        f,
+        l,
+        m,
+        g,
+        h,
+        p,
+        w,
+        b = n.data,
+        y = {},
+        v = null;
+    "[iFrameResizerChild]Ready" === b ? function () {
+      for (var e in F) {
+        B("iFrame requested init", q(e), F[e].iframe, e);
+      }
+    }() : M === ("" + b).substr(0, I) && b.substr(I).split(":")[0] in F ? (g = b.substr(I).split(":"), h = g[1] ? parseInt(g[1], 10) : 0, p = F[g[0]] && F[g[0]].iframe, w = getComputedStyle(p), y = {
+      iframe: p,
+      id: g[0],
+      height: h + function (e) {
+        if ("border-box" !== e.boxSizing) return 0;
+        var n = e.paddingTop ? parseInt(e.paddingTop, 10) : 0,
+            i = e.paddingBottom ? parseInt(e.paddingBottom, 10) : 0;
+        return n + i;
+      }(w) + function (e) {
+        if ("border-box" !== e.boxSizing) return 0;
+        var n = e.borderTopWidth ? parseInt(e.borderTopWidth, 10) : 0,
+            i = e.borderBottomWidth ? parseInt(e.borderBottomWidth, 10) : 0;
+        return n + i;
+      }(w),
+      width: g[2],
+      type: g[3]
+    }, v = y.id, F[v] && (F[v].loaded = !0), (m = y.type in {
+      true: 1,
+      false: 1,
+      undefined: 1
+    }) && T(v, "Ignoring init message from meta parent page"), !m && (l = !0, F[f = v] || (l = !1, N(y.type + " No settings for " + f + ". Message was: " + b)), l) && (T(v, "Received: " + b), u = !0, null === y.iframe && (N(v, "IFrame (" + y.id + ") not found"), u = !1), u && function () {
+      var e,
+          i = n.origin,
+          t = F[v] && F[v].checkOrigin;
+      if (t && "" + i != "null" && !(t.constructor === Array ? function () {
+        var e = 0,
+            n = !1;
+
+        for (T(v, "Checking connection is from allowed list of origins: " + t); e < t.length; e++) {
+          if (t[e] === i) {
+            n = !0;
+            break;
+          }
+        }
+
+        return n;
+      }() : (e = F[v] && F[v].remoteHost, T(v, "Checking connection is from: " + e), i === e))) throw new Error("Unexpected message received from: " + i + " for " + y.iframe.id + ". Message was: " + n.data + ". This error can be disabled by setting the checkOrigin: false option or by providing of array of trusted domains.");
+      return !0;
+    }() && function () {
+      switch (F[v] && F[v].firstRun && F[v] && (F[v].firstRun = !1), y.type) {
+        case "close":
+          C(y.iframe);
+          break;
+
+        case "message":
+          !function (e) {
+            T(v, "onMessage passed: {iframe: " + y.iframe.id + ", message: " + e + "}"), c("onMessage", {
+              iframe: y.iframe,
+              message: JSON.parse(e)
+            }), T(v, "--");
+          }(t(6));
+          break;
+
+        case "mouseenter":
+          d("onMouseEnter");
+          break;
+
+        case "mouseleave":
+          d("onMouseLeave");
+          break;
+
+        case "autoResize":
+          F[v].autoResize = JSON.parse(t(9));
+          break;
+
+        case "scrollTo":
+          o(!1);
+          break;
+
+        case "scrollToOffset":
+          o(!0);
+          break;
+
+        case "pageInfo":
+          a(F[v] && F[v].iframe, v), function () {
+            function e(n, i) {
+              function t() {
+                F[r] ? a(F[r].iframe, r) : o();
+              }
+
+              ["scroll", "resize"].forEach(function (e) {
+                T(r, n + e + " listener for sendPageInfo"), i(window, e, t);
+              });
+            }
+
+            function o() {
+              e("Remove ", R);
+            }
+
+            var r = v;
+            e("Add ", O), F[r] && (F[r].stopPageInfo = o);
+          }();
+          break;
+
+        case "pageInfoStop":
+          F[v] && F[v].stopPageInfo && (F[v].stopPageInfo(), delete F[v].stopPageInfo);
+          break;
+
+        case "inPageLink":
+          !function (e) {
+            var n,
+                i = e.split("#")[1] || "",
+                t = decodeURIComponent(i),
+                o = document.getElementById(t) || document.getElementsByName(t)[0];
+            o ? (n = r(o), T(v, "Moving to in page link (#" + i + ") at x: " + n.x + " y: " + n.y), k = {
+              x: n.x,
+              y: n.y
+            }, s(), T(v, "--")) : window.top !== window.self ? window.parentIFrame ? window.parentIFrame.moveToAnchor(i) : T(v, "In page link #" + i + " not found and window.parentIFrame not found") : T(v, "In page link #" + i + " not found");
+          }(t(9));
+          break;
+
+        case "reset":
+          P(y);
+          break;
+
+        case "init":
+          e(), c("onInit", y.iframe);
+          break;
+
+        default:
+          0 === Number(y.width) && 0 === Number(y.height) ? N("Unsupported message received (" + y.type + "), this is likely due to the iframe containing a later version of iframe-resizer than the parent page") : e();
+      }
+    }())) : E(v, "Ignored: " + b);
+  }
+
+  function W(e, n, i) {
+    var t = null,
+        o = null;
+
+    if (F[e]) {
+      if ("function" != typeof (t = F[e][n])) throw new TypeError(n + " on iFrame[" + e + "] is not a function");
+      o = t(i);
+    }
+
+    return o;
+  }
+
+  function b(e) {
+    var n = e.id;
+    delete F[n];
+  }
+
+  function C(e) {
+    var n = e.id;
+
+    if (!1 !== W(n, "onClose", n)) {
+      T(n, "Removing iFrame: " + n);
+
+      try {
+        e.parentNode && e.parentNode.removeChild(e);
+      } catch (e) {
+        N(e);
+      }
+
+      W(n, "onClosed", n), T(n, "--"), b(e);
+    } else T(n, "Close iframe cancelled by onClose event");
+  }
+
+  function S(e) {
+    null === k && T(e, "Get page position: " + (k = {
+      x: window.pageXOffset !== l ? window.pageXOffset : document.documentElement.scrollLeft,
+      y: window.pageYOffset !== l ? window.pageYOffset : document.documentElement.scrollTop
+    }).x + "," + k.y);
+  }
+
+  function H(e) {
+    null !== k && (window.scrollTo(k.x, k.y), T(e, "Set page position: " + k.x + "," + k.y), j());
+  }
+
+  function j() {
+    k = null;
+  }
+
+  function P(e) {
+    T(e.id, "Size reset requested by " + ("init" === e.type ? "host page" : "iFrame")), S(e.id), L(function () {
+      A(e), B("reset", "reset", e.iframe, e.id);
+    }, e, "reset");
+  }
+
+  function A(n) {
+    function i(e) {
+      o || "0" !== n[e] || (o = !0, T(t, "Hidden iFrame detected, creating visibility listener"), function () {
+        function n() {
+          Object.keys(F).forEach(function (e) {
+            !function (n) {
+              function e(e) {
+                return "0px" === (F[n] && F[n].iframe.style[e]);
+              }
+
+              F[n] && null !== F[n].iframe.offsetParent && (e("height") || e("width")) && B("Visibility change", "resize", F[n].iframe, n);
+            }(e);
+          });
+        }
+
+        function i(e) {
+          T("window", "Mutation observed: " + e[0].target + " " + e[0].type), c(n, 16);
+        }
+
+        var t = w();
+        t && function () {
+          var e = document.querySelector("body");
+          new t(i).observe(e, {
+            attributes: !0,
+            attributeOldValue: !1,
+            characterData: !0,
+            characterDataOldValue: !1,
+            childList: !0,
+            subtree: !0
+          });
+        }();
+      }());
+    }
+
+    function e(e) {
+      !function (e) {
+        n.id ? (n.iframe.style[e] = n[e] + "px", T(n.id, "IFrame (" + t + ") " + e + " set to " + n[e] + "px")) : T("undefined", "messageData id not set");
+      }(e), i(e);
+    }
+
+    var t = n.iframe.id;
+    F[t] && (F[t].sizeHeight && e("height"), F[t].sizeWidth && e("width"));
+  }
+
+  function L(e, n, i) {
+    i !== n.type && r && !window.jasmine ? (T(n.id, "Requesting animation frame"), r(e)) : e();
+  }
+
+  function B(e, n, i, t, o) {
+    var r,
+        a = !1;
+    t = t || i.id, F[t] && (i && "contentWindow" in i && null !== i.contentWindow ? (r = F[t] && F[t].targetOrigin, T(t, "[" + e + "] Sending msg to iframe[" + t + "] (" + n + ") targetOrigin: " + r), i.contentWindow.postMessage(M + n, r)) : N(t, "[" + e + "] IFrame(" + t + ") not found"), o && F[t] && F[t].warningTimeout && (F[t].msgTimeout = setTimeout(function () {
+      !F[t] || F[t].loaded || a || (a = !0, N(t, "IFrame has not responded within " + F[t].warningTimeout / 1e3 + " seconds. Check iFrameResizer.contentWindow.js has been loaded in iFrame. This message can be ignored if everything is working, or you can set the warningTimeout option to a higher value or zero to suppress this warning."));
+    }, F[t].warningTimeout)));
+  }
+
+  function q(e) {
+    return e + ":" + F[e].bodyMarginV1 + ":" + F[e].sizeWidth + ":" + F[e].log + ":" + F[e].interval + ":" + F[e].enablePublicMethods + ":" + F[e].autoResize + ":" + F[e].bodyMargin + ":" + F[e].heightCalculationMethod + ":" + F[e].bodyBackground + ":" + F[e].bodyPadding + ":" + F[e].tolerance + ":" + F[e].inPageLinks + ":" + F[e].resizeFrom + ":" + F[e].widthCalculationMethod + ":" + F[e].mouseEvents;
+  }
+
+  function d(i, e) {
+    function n(e) {
+      var n = e.split("Callback");
+
+      if (2 === n.length) {
+        var i = "on" + n[0].charAt(0).toUpperCase() + n[0].slice(1);
+        this[i] = this[e], delete this[e], N(c, "Deprecated: '" + e + "' has been renamed '" + i + "'. The old method will be removed in the next major version.");
+      }
+    }
+
+    var t,
+        o,
+        r,
+        a,
+        s,
+        d,
+        c = ("" === (o = i.id) && (i.id = (t = e && e.id || p.id + m++, null !== document.getElementById(t) && (t += m++), o = t), g = (e || {}).log, T(o, "Added missing iframe ID: " + o + " (" + i.src + ")")), o);
+
+    function u(e) {
+      1 / 0 !== F[c][e] && 0 !== F[c][e] && (i.style[e] = F[c][e] + "px", T(c, "Set " + e + " = " + F[c][e] + "px"));
+    }
+
+    function f(e) {
+      if (F[c]["min" + e] > F[c]["max" + e]) throw new Error("Value for min" + e + " can not be greater than max" + e);
+    }
+
+    c in F && "iFrameResizer" in i ? N(c, "Ignored iFrame, already setup.") : (d = (d = e) || {}, F[c] = {
+      firstRun: !0,
+      iframe: i,
+      remoteHost: i.src && i.src.split("/").slice(0, 3).join("/")
+    }, function (e) {
+      if ("object" != Object(C_inetpub_wwwroot_matrix_node_modules_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(e)) throw new TypeError("Options is not an object");
+    }(d), Object.keys(d).forEach(n, d), function (e) {
+      for (var n in p) {
+        Object.prototype.hasOwnProperty.call(p, n) && (F[c][n] = Object.prototype.hasOwnProperty.call(e, n) ? e[n] : p[n]);
+      }
+    }(d), F[c] && (F[c].targetOrigin = !0 === F[c].checkOrigin ? function (e) {
+      return "" === e || null !== e.match(/^(about:blank|javascript:|file:\/\/)/) ? "*" : e;
+    }(F[c].remoteHost) : "*"), function () {
+      switch (T(c, "IFrame scrolling " + (F[c] && F[c].scrolling ? "enabled" : "disabled") + " for " + c), i.style.overflow = !1 === (F[c] && F[c].scrolling) ? "hidden" : "auto", F[c] && F[c].scrolling) {
+        case "omit":
+          break;
+
+        case !0:
+          i.scrolling = "yes";
+          break;
+
+        case !1:
+          i.scrolling = "no";
+          break;
+
+        default:
+          i.scrolling = F[c] ? F[c].scrolling : "no";
+      }
+    }(), f("Height"), f("Width"), u("maxHeight"), u("minHeight"), u("maxWidth"), u("minWidth"), "number" != typeof (F[c] && F[c].bodyMargin) && "0" !== (F[c] && F[c].bodyMargin) || (F[c].bodyMarginV1 = F[c].bodyMargin, F[c].bodyMargin = F[c].bodyMargin + "px"), r = q(c), (s = w()) && (a = s, i.parentNode && new a(function (e) {
+      e.forEach(function (e) {
+        Array.prototype.slice.call(e.removedNodes).forEach(function (e) {
+          e === i && C(i);
+        });
+      });
+    }).observe(i.parentNode, {
+      childList: !0
+    })), O(i, "load", function () {
+      B("iFrame.onload", r, i, l, !0), function () {
+        var e = F[c] && F[c].firstRun,
+            n = F[c] && F[c].heightCalculationMethod in h;
+        !e && n && P({
+          iframe: i,
+          height: 0,
+          width: 0,
+          type: "init"
+        });
+      }();
+    }), B("init", r, i, l, !0), F[c] && (F[c].iframe.iFrameResizer = {
+      close: C.bind(null, F[c].iframe),
+      removeListeners: b.bind(null, F[c].iframe),
+      resize: B.bind(null, "Window resize", "resize", F[c].iframe),
+      moveToAnchor: function moveToAnchor(e) {
+        B("Move to anchor", "moveToAnchor:" + e, F[c].iframe, c);
+      },
+      sendMessage: function sendMessage(e) {
+        B("Send Message", "message:" + (e = JSON.stringify(e)), F[c].iframe, c);
+      }
+    }));
+  }
+
+  function c(e, n) {
+    null === i && (i = setTimeout(function () {
+      i = null, e();
+    }, n));
+  }
+
+  function u() {
+    "hidden" !== document.visibilityState && (T("document", "Trigger event: Visiblity change"), c(function () {
+      f("Tab Visable", "resize");
+    }, 16));
+  }
+
+  function f(n, i) {
+    Object.keys(F).forEach(function (e) {
+      !function (e) {
+        return F[e] && "parent" === F[e].resizeFrom && F[e].autoResize && !F[e].firstRun;
+      }(e) || B(n, i, F[e].iframe, e);
+    });
+  }
+
+  function y() {
+    O(window, "message", n), O(window, "resize", function () {
+      !function (e) {
+        T("window", "Trigger event: " + e), c(function () {
+          f("Window " + e, "resize");
+        }, 16);
+      }("resize");
+    }), O(document, "visibilitychange", u), O(document, "-webkit-visibilitychange", u);
+  }
+
+  function v() {
+    function i(e, n) {
+      n && (function () {
+        if (!n.tagName) throw new TypeError("Object is not a valid DOM element");
+        if ("IFRAME" !== n.tagName.toUpperCase()) throw new TypeError("Expected <IFRAME> tag, found <" + n.tagName + ">");
+      }(), d(n, e), t.push(n));
+    }
+
+    var t;
+    return function () {
+      var e,
+          n = ["moz", "webkit", "o", "ms"];
+
+      for (e = 0; e < n.length && !r; e += 1) {
+        r = window[n[e] + "RequestAnimationFrame"];
+      }
+
+      r ? r = r.bind(window) : T("setup", "RequestAnimationFrame not supported");
+    }(), y(), function (e, n) {
+      switch (t = [], function (e) {
+        e && e.enablePublicMethods && N("enablePublicMethods option has been removed, public methods are now always available in the iFrame");
+      }(e), Object(C_inetpub_wwwroot_matrix_node_modules_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(n)) {
+        case "undefined":
+        case "string":
+          Array.prototype.forEach.call(document.querySelectorAll(n || "iframe"), i.bind(l, e));
+          break;
+
+        case "object":
+          i(e, n);
+          break;
+
+        default:
+          throw new TypeError("Unexpected data type (" + Object(C_inetpub_wwwroot_matrix_node_modules_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(n) + ")");
+      }
+
+      return t;
+    };
+  }
+}();
+
+var PNWIDGETS = function PNWIDGETS() {
+  var self = this;
+  self.renders = {
+    iframe: function iframe(seed, action, id, p) {
+      var domain = window.pocketnetdomain || 'pocketnet.app';
+      return '<iframe width="100%" src="https://' + domain + '/openapi.html?action=' + action + '&id=' + id + '&embeddingSettigns=' + p + '" id="pocketnet_iframe_' + seed + '" scrolling="no" style="border: none;" frameborder="0" marginheight="0" marginwidth="0" loading="lazy" allowfullscreen allowautoplay></iframe>';
+    }
+  };
+
+  self.make = function (seed, action, id, p, fast, __el, resized, additional) {
+    if (!additional) additional = {};
+    var elem = document.getElementById('pocketnet_' + seed);
+
+    if (window.POCKETNETINSTANCE && fast) {
+      elem = $(__el).find('#pocketnet_' + seed);
+      var app = window.POCKETNETINSTANCE;
+      var embeddingSettigns = {};
+
+      try {
+        embeddingSettigns = JSON.parse(hexDecode(p || "7B7D"));
+      } catch (e) {}
+
+      embeddingSettigns.openapi = true;
+      embeddingSettigns = _.extend(embeddingSettigns, additional);
+      elem.addClass('openapipnet');
+      app.platform.papi[action](id, elem, null, embeddingSettigns);
+    } else {
+      elem.innerHTML = self.renders.iframe(seed, action, id, p);
+      var iframe = iFrameResize({
+        onResized: function onResized() {
+          //window.requestAnimationFrame(function(){
+          if (resized) resized(); //s})
+        },
+        onBeforeResized: function onBeforeResized() {
+          if (resized) resized(true);
+        }
+      }, '#pocketnet_iframe_' + seed);
+    }
+  };
+
+  self.url = function (url) {
+    var parsed_url = new URL(url);
+    var postid = parsed_url.searchParams.get('s') || parsed_url.searchParams.get('v');
+    var action = parsed_url.searchParams.get('commentid') ? 'commment' : postid ? 'lenta' : 'channel';
+    var id = action === 'channel' ? parsed_url.pathname.replace('/', '') : postid;
+    var connect = parsed_url.searchParams.get('connect');
+
+    if (connect) {
+      action = 'connect';
+      id = connect;
+    }
+
+    var p = '7b22626c61636b223a66616c73652c22636f6d6d656e7473223a226e6f222c22726566223a2250503538325634375038764376586a645633696e77594e677853635a437554577371227d';
+    console.log("ppppps", p);
+    var txid = parsed_url.searchParams.get('stx');
+
+    if (txid) {
+      ///pocketnet://i?stx=txid
+      id = txid;
+      action = 'transaction';
+    }
+
+    return {
+      action: action,
+      id: id,
+      p: p
+    };
+  };
+
+  self.makefromurl = function (el, url, resized, additional) {
+    var seed = Math.floor(Math.random() * 100000);
+    var h = '<div id="pocketnet_' + seed + '">';
+    h += '</div>';
+    el.innerHTML = h;
+    var ps = self.url(url);
+    self.make(seed, ps.action, ps.id, ps.p, true, el, resized, additional);
+  };
+
+  return self;
+};
+
+window.PNWIDGETS = PNWIDGETS;
+/* harmony default export */ __webpack_exports__["a"] = (PNWIDGETS);
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__("dd40")(module)))
+
+/***/ }),
+
 /***/ "52cc":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -89183,6 +89961,50 @@ var add = __webpack_require__("35d6").default
 module.exports.__inject__ = function (shadowRoot) {
   add("073cc7e5", content, shadowRoot)
 };
+
+/***/ }),
+
+/***/ "53ca":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return _typeof; });
+/* harmony import */ var core_js_modules_es_symbol_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("a4d3");
+/* harmony import */ var core_js_modules_es_symbol_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_symbol_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var core_js_modules_es_symbol_description_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__("e01a");
+/* harmony import */ var core_js_modules_es_symbol_description_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_symbol_description_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__("d3b7");
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var core_js_modules_es_symbol_iterator_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__("d28b");
+/* harmony import */ var core_js_modules_es_symbol_iterator_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_symbol_iterator_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__("e260");
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("3ca3");
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("ddb0");
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6__);
+
+
+
+
+
+
+
+function _typeof(obj) {
+  "@babel/helpers - typeof";
+
+  if (typeof Symbol === "function" && typeof Symbol.iterator === "symbol") {
+    _typeof = function _typeof(obj) {
+      return typeof obj;
+    };
+  } else {
+    _typeof = function _typeof(obj) {
+      return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj;
+    };
+  }
+
+  return _typeof(obj);
+}
 
 /***/ }),
 
@@ -95702,31 +96524,28 @@ var listeners_OnlineListener = function OnlineListener(platform) {
   }
 
   self.init = function () {
-    interval = functions["a" /* default */].retry(function () {
-      var online = functions["a" /* default */].deep(window, 'navigator.onLine');
-
-      if (self.online != online) {
-        self.online = online;
-        return true;
-      }
-    }, function () {
-      if (!self.online) {
-        var onlinetime = platform.currentTime();
-        var time = onlinetime - (offlinetime || onlinetime);
-
-        _.each(self.clbks.online, function (c) {
-          c(time);
-        });
-      } else {
-        offlinetime = platform.currentTime();
-
-        _.each(self.clbks.offline, function (c) {
-          c();
-        });
-      }
-
-      self.init();
-    }, 50);
+    /*interval = f.retry(function () {
+          var online = f.deep(window, 'navigator.onLine');
+          if (self.online != online) {
+              self.online = online;
+              return true;
+          }
+        }, function () {
+          if (!self.online) {
+              var onlinetime = platform.currentTime()
+            var time = onlinetime - (offlinetime || onlinetime)
+              _.each(self.clbks.online, function (c) {
+                c(time)
+            })
+        }
+        else {
+              offlinetime = platform.currentTime()
+              _.each(self.clbks.offline, function (c) {
+                c()
+            })
+        }
+          self.init();
+      }, 50)*/
   };
 
   self.destroy = function () {
@@ -99701,7 +100520,7 @@ var VuePictureSwipe_component = Object(componentNormalizer["a" /* default */])(
 
 /* harmony default export */ var src_main = (VuePictureSwipe);
 
-// EXTERNAL MODULE: ./src/components/events/event/url/index.vue + 15 modules
+// EXTERNAL MODULE: ./src/components/events/event/url/index.vue + 14 modules
 var event_url = __webpack_require__("6603");
 
 // EXTERNAL MODULE: ./node_modules/vue-images-loaded/dist/vueimagesloaded.js
@@ -110486,6 +111305,24 @@ module.exports = function isInteger(it) {
 
 /***/ }),
 
+/***/ "5e92":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("31f0");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("4c4b2f4e", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "5ee7":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -113414,6 +114251,18 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
+/***/ "641a":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_7c8226ad_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("5e92");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_7c8226ad_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_7c8226ad_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_7c8226ad_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_7c8226ad_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "6430":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -116152,12 +117001,12 @@ var es_array_find = __webpack_require__("7db0");
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.esm.js
 var vuex_esm = __webpack_require__("2f62");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"780488d8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/events/event/metaMessage/index.vue?vue&type=template&id=247645a0&scoped=true&
-var metaMessagevue_type_template_id_247645a0_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{ref:"metaMsg",staticClass:"metaMsg"},[(_vm.iframe)?_c('div',{ref:"iframe",staticClass:"pocketnet_iframe"}):_c('div',{staticClass:"customURL"},[(_vm.image || _vm.title)?_c('div',{staticClass:"header"},[(_vm.image)?_c('div',[_c('bgimage',{attrs:{"src":_vm.image}})],1):_vm._e(),_c('div',{staticClass:"header-text"},[_c('span',{staticClass:"title"},[_vm._v(_vm._s(_vm.title))])])]):_vm._e(),(_vm.description)?_c('div',{staticClass:"description"},[_c('span',[_vm._v(_vm._s(_vm.description))])]):_vm._e(),(!_vm.video)?_c('div',{staticClass:"image"},[(_vm.image)?_c('img',{directives:[{name:"images-loaded",rawName:"v-images-loaded:on.loaded",value:(_vm.imagesLoaded),expression:"imagesLoaded",arg:"on",modifiers:{"loaded":true}}],attrs:{"src":_vm.image,"alt":"meta Image"}}):_vm._e()]):_vm._e(),(_vm.video)?_c('Player',{attrs:{"video":_vm.video_url,"autoplay":true}}):_vm._e(),_c('div',{staticClass:"link"},[_c('a',{attrs:{"href":_vm.url,"target":"_blank"}},[_c('i',{staticClass:"fas fa-link"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.url))])])])],1)])}
-var metaMessagevue_type_template_id_247645a0_scoped_true_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"780488d8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/events/event/metaMessage/index.vue?vue&type=template&id=7c8226ad&scoped=true&
+var metaMessagevue_type_template_id_7c8226ad_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{ref:"metaMsg",staticClass:"metaMsg"},[(_vm.iframe)?_c('div',{ref:"iframe",staticClass:"pocketnet_iframe"}):_c('div',{staticClass:"customURL"},[(_vm.image || _vm.title)?_c('div',{staticClass:"header"},[(_vm.image)?_c('div',[_c('bgimage',{attrs:{"src":_vm.image}})],1):_vm._e(),_c('div',{staticClass:"header-text"},[_c('span',{staticClass:"title"},[_vm._v(_vm._s(_vm.title))])])]):_vm._e(),(_vm.description)?_c('div',{staticClass:"description"},[_c('span',[_vm._v(_vm._s(_vm.description))])]):_vm._e(),(!_vm.video)?_c('div',{staticClass:"image"},[(_vm.image)?_c('img',{directives:[{name:"images-loaded",rawName:"v-images-loaded:on.loaded",value:(_vm.imagesLoaded),expression:"imagesLoaded",arg:"on",modifiers:{"loaded":true}}],attrs:{"src":_vm.image,"alt":"meta Image"}}):_vm._e()]):_vm._e(),(_vm.video)?_c('Player',{attrs:{"video":_vm.video_url,"autoplay":true}}):_vm._e(),_c('div',{staticClass:"link"},[_c('div',{on:{"click":function($event){return _vm.openlink(_vm.url)}}},[_c('i',{staticClass:"fas fa-link"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.url))])])])],1)])}
+var metaMessagevue_type_template_id_7c8226ad_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/events/event/metaMessage/index.vue?vue&type=template&id=247645a0&scoped=true&
+// CONCATENATED MODULE: ./src/components/events/event/metaMessage/index.vue?vue&type=template&id=7c8226ad&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.number.constructor.js
 var es_number_constructor = __webpack_require__("a9e3");
@@ -116246,99 +117095,9 @@ var component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var Player = (component.exports);
-// CONCATENATED MODULE: ./src/application/utils/widgets.js
+// EXTERNAL MODULE: ./src/application/utils/widgets.js
+var widgets = __webpack_require__("52c1");
 
-
-
-
-
-
-
-
-
-var PNWIDGETS = function PNWIDGETS() {
-  var self = this;
-  self.renders = {
-    iframe: function iframe(seed, action, id, p) {
-      var domain = window.pocketnetdomain || 'pocketnet.app';
-      return '<iframe width="100%" src="https://' + domain + '/openapi.html?action=' + action + '&id=' + id + '&embeddingSettigns=' + p + '" id="pocketnet_iframe_' + seed + '" scrolling="no" style="border: none;" frameborder="0" marginheight="0" marginwidth="0" loading="lazy" allowfullscreen allowautoplay></iframe>';
-    }
-  };
-
-  self.make = function (seed, action, id, p, fast, __el, resized, additional) {
-    if (!additional) additional = {};
-    var elem = document.getElementById('pocketnet_' + seed);
-
-    if (window.POCKETNETINSTANCE && fast) {
-      elem = $(__el).find('#pocketnet_' + seed);
-      var app = window.POCKETNETINSTANCE;
-      var embeddingSettigns = {};
-
-      try {
-        embeddingSettigns = JSON.parse(hexDecode(p || "7B7D"));
-      } catch (e) {}
-
-      embeddingSettigns.openapi = true;
-      embeddingSettigns = _.extend(embeddingSettigns, additional);
-      elem.addClass('openapipnet');
-      app.platform.papi[action](id, elem, null, embeddingSettigns);
-    } else {
-      elem.innerHTML = self.renders.iframe(seed, action, id, p);
-      var iframe = iFrameResize({
-        onResized: function onResized() {
-          //window.requestAnimationFrame(function(){
-          if (resized) resized(); //s})
-        },
-        onBeforeResized: function onBeforeResized() {
-          if (resized) resized(true);
-        }
-      }, '#pocketnet_iframe_' + seed);
-    }
-  };
-
-  self.url = function (url) {
-    var parsed_url = new URL(url);
-    var postid = parsed_url.searchParams.get('s') || parsed_url.searchParams.get('v');
-    var action = parsed_url.searchParams.get('commentid') ? 'commment' : postid ? 'lenta' : 'channel';
-    var id = action === 'channel' ? parsed_url.pathname.replace('/', '') : postid;
-    var connect = parsed_url.searchParams.get('connect');
-
-    if (connect) {
-      action = 'connect';
-      id = connect;
-    }
-
-    var p = '7b22626c61636b223a66616c73652c22636f6d6d656e7473223a226e6f222c22726566223a2250503538325634375038764376586a645633696e77594e677853635a437554577371227d';
-    console.log("ppppps", p);
-    var txid = parsed_url.searchParams.get('stx');
-
-    if (txid) {
-      ///pocketnet://i?stx=txid
-      id = txid;
-      action = 'transaction';
-    }
-
-    return {
-      action: action,
-      id: id,
-      p: p
-    };
-  };
-
-  self.makefromurl = function (el, url, resized, additional) {
-    var seed = Math.floor(Math.random() * 100000);
-    var h = '<div id="pocketnet_' + seed + '">';
-    h += '</div>';
-    el.innerHTML = h;
-    var ps = self.url(url);
-    self.make(seed, ps.action, ps.id, ps.p, true, el, resized, additional);
-  };
-
-  return self;
-};
-
-window.PNWIDGETS = PNWIDGETS;
-/* harmony default export */ var widgets = (PNWIDGETS);
 // EXTERNAL MODULE: ./node_modules/vue-images-loaded/dist/vueimagesloaded.js
 var vueimagesloaded = __webpack_require__("8ff0");
 var vueimagesloaded_default = /*#__PURE__*/__webpack_require__.n(vueimagesloaded);
@@ -116353,6 +117112,7 @@ var functions = __webpack_require__("3139");
 
 
 
+//
 //
 //
 //
@@ -116457,7 +117217,7 @@ var functions = __webpack_require__("3139");
     console.log('this.type', this.url, this.type);
 
     if (this.type === 'pocketnet') {
-      var widget = new widgets();
+      var widget = new widgets["a" /* default */]();
       console.log('this.url', this.url, this.type);
       functions["a" /* default */].pretry(function () {
         return _this.$refs.iframe;
@@ -116471,6 +117231,17 @@ var functions = __webpack_require__("3139");
     }
   },
   methods: {
+    openlink: function openlink(url) {
+      console.log("URO", url);
+
+      if (typeof window != 'undefined' && typeof window.cordova != 'undefined' && cordova.InAppBrowser) {
+        console.log("HERE");
+        var ref = cordova.InAppBrowser.open(url, '_blank');
+        return false;
+      } else {
+        window.open("https://www.youraddress.com", "_blank");
+      }
+    },
     imagesLoaded: function imagesLoaded() {
       this.updatedSize();
     },
@@ -116491,7 +117262,7 @@ function metaMessage_injectStyles (context) {
 if (style0.__inject__) style0.__inject__(context)
 var style1 = __webpack_require__("e948")
 if (style1.__inject__) style1.__inject__(context)
-var style2 = __webpack_require__("86ae")
+var style2 = __webpack_require__("641a")
 if (style2.__inject__) style2.__inject__(context)
 
 }
@@ -116500,11 +117271,11 @@ if (style2.__inject__) style2.__inject__(context)
 
 var metaMessage_component = Object(componentNormalizer["a" /* default */])(
   event_metaMessagevue_type_script_lang_js_,
-  metaMessagevue_type_template_id_247645a0_scoped_true_render,
-  metaMessagevue_type_template_id_247645a0_scoped_true_staticRenderFns,
+  metaMessagevue_type_template_id_7c8226ad_scoped_true_render,
+  metaMessagevue_type_template_id_7c8226ad_scoped_true_staticRenderFns,
   false,
   metaMessage_injectStyles,
-  "247645a0",
+  "7c8226ad",
   null
   ,true
 )
@@ -132057,18 +132828,6 @@ module.exports = exports;
 
 /***/ }),
 
-/***/ "86ae":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_247645a0_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("dd5b");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_247645a0_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_247645a0_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_247645a0_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_2_id_247645a0_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "8707":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -137260,20 +138019,6 @@ var component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var preview = __webpack_exports__["a"] = (component.exports);
-
-/***/ }),
-
-/***/ "92ac":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, ".metaMsg[data-v-247645a0]{width:100%;padding:0;height:auto;overflow:hidden}.metaMsg .customURL[data-v-247645a0]{background:hsla(0,0%,43.9%,.1);border-radius:5px}.metaMsg .link[data-v-247645a0]{max-width:80%;padding:1em .5em;padding-top:.5em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.metaMsg .link i[data-v-247645a0]{opacity:.5;font-size:.8em}.metaMsg .link span[data-v-247645a0]{opacity:.7;text-decoration:underline;font-size:.8em}.metaMsg .header[data-v-247645a0]{display:flex}.metaMsg .header .header-text[data-v-247645a0]{flex-direction:column;padding:.5em}.metaMsg .header .header-text .title[data-v-247645a0]{margin:0}.metaMsg .header .pocketnet[data-v-247645a0]{font-size:11px;font-weight:500;color:grey}.metaMsg .bgimage[data-v-247645a0]{width:50px;height:50px;border-radius:5px;border-bottom-left-radius:0;border-top-right-radius:0}.metaMsg .textMsg[data-v-247645a0]{word-break:break-all;font-size:.8em;cursor:pointer}.metaMsg .textMsg:hover a[data-v-247645a0]{display:block;width:100%;height:100%;color:#62bcf9}.metaMsg .textMsg a[data-v-247645a0]{font-weight:700;color:#0059ff}.metaMsg .title[data-v-247645a0]{font-weight:700;display:block;font-size:.9em;margin:.4em 0}.metaMsg .title span[data-v-247645a0]{display:block}.metaMsg .description[data-v-247645a0]{padding:.5em;display:flex;justify-content:flex-start}.metaMsg .description span[data-v-247645a0]{font-size:.8em}.metaMsg .image[data-v-247645a0]{margin:.2em 0}.metaMsg .image img[data-v-247645a0]{display:block;-o-object-fit:contain;object-fit:contain;border-radius:.5em;width:100%;-o-object-fit:cover;object-fit:cover}.metaMsg .video[data-v-247645a0]{margin:.5em 0}.metaMsg .video iframe[data-v-247645a0]{border:0;border-radius:.5em}.metaMsg[data-v-247645a0] .videoTips{display:none!important}", ""]);
-// Exports
-module.exports = exports;
-
 
 /***/ }),
 
@@ -174874,7 +175619,7 @@ var attachement_component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var attachement = (attachement_component.exports);
-// EXTERNAL MODULE: ./src/components/events/event/url/index.vue + 15 modules
+// EXTERNAL MODULE: ./src/components/events/event/url/index.vue + 14 modules
 var url = __webpack_require__("6603");
 
 // CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"780488d8-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chat/userRoomStatus/index.vue?vue&type=template&id=85cc32fa&scoped=true&
@@ -222107,21 +222852,34 @@ exports.InRoomRequests = InRoomRequests;
 
 /***/ }),
 
-/***/ "dd5b":
-/***/ (function(module, exports, __webpack_require__) {
+/***/ "dd40":
+/***/ (function(module, exports) {
 
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("92ac");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("5b827af5", content, shadowRoot)
+module.exports = function(originalModule) {
+	if (!originalModule.webpackPolyfill) {
+		var module = Object.create(originalModule);
+		// module.parent = undefined by default
+		if (!module.children) module.children = [];
+		Object.defineProperty(module, "loaded", {
+			enumerable: true,
+			get: function() {
+				return module.l;
+			}
+		});
+		Object.defineProperty(module, "id", {
+			enumerable: true,
+			get: function() {
+				return module.i;
+			}
+		});
+		Object.defineProperty(module, "exports", {
+			enumerable: true
+		});
+		module.webpackPolyfill = 1;
+	}
+	return module;
 };
+
 
 /***/ }),
 
