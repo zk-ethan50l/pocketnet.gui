@@ -107339,7 +107339,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                 localStorage.accessToken = userData.access_token;
                 store = new sdk.IndexedDBStore({
                   indexedDB: window.indexedDB,
-                  dbName: 'matrix-js-sdk:default'
+                  dbName: 'matrix-js-sdk:' + this.credentials.username
                 });
                 _context3.next = 27;
                 return store.startup();
