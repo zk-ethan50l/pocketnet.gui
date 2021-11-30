@@ -15524,8 +15524,6 @@ var icon = __webpack_require__("3094");
   mounted: function mounted() {
     var _this = this;
 
-    console.log('mounted');
-
     if (this.m_chat && !_.isEmpty(this.m_chat)) {
       this.core.mtrx.kit.prepareChat(this.m_chat).then(function (r) {
         _this.ready = true;
@@ -95134,9 +95132,12 @@ var store_store = new vuex_esm["a" /* default */].Store({
     },
     SET_CHATS_USERS: function SET_CHATS_USERS(state, v) {
       index_all["default"].each(v || {}, function (u, i) {
-        if (!state.chatusers[i] || state.chatusers[i].length != u.length) vue_esm["default"].set(state.chatusers, i, u);
-      }); //state.chatusers = v || {}
+        if (!state.chatusers[i] || !index_all["default"].isEqual(state.chatusers[i], u)) {
+          vue_esm["default"].set(state.chatusers, i, u);
+        }
+      });
 
+      console.log('state.chatusers', state.chatusers); //state.chatusers = v || {}
     },
     SET_CONTACTS_FROM_MATRIX: function SET_CONTACTS_FROM_MATRIX(state, v) {
       var mp = {};
@@ -95337,8 +95338,11 @@ var store_store = new vuex_esm["a" /* default */].Store({
       });
 
       commit('SET_PRECHATS_TO_STORE', chats);
-      commit('SET_CHATS_TO_STORE', chats);
-      return store_store._vm.core.mtrx.kit.fillContacts(m_chats);
+      return store_store._vm.core.mtrx.kit.allchatmembers(m_chats).then(function (r) {
+        commit('SET_CHATS_TO_STORE', chats);
+        commit('SET_CHATS_USERS', store_store._vm.core.mtrx.kit.usersFromChats(m_chats));
+        return store_store._vm.core.mtrx.kit.fillContacts(m_chats);
+      });
       return Promise.resolve();
       return store_store._vm.core.mtrx.kit.usersInfoForChats(m_chats).then(function (i) {
         commit('SET_CHATS_USERS', store_store._vm.core.mtrx.kit.usersFromChats(m_chats));
@@ -95367,9 +95371,8 @@ var store_store = new vuex_esm["a" /* default */].Store({
         });
       });
 
-      store_store._vm.core.mtrx.kit.usersInfoForChats(m_chats).then(function (i) {
-        commit('SET_EVENTS_TO_STORE', events);
-      });
+      commit('SET_EVENTS_TO_STORE', events); //store._vm.core.mtrx.kit.usersInfoForChatsStore(m_chats).then(i => {
+      //})
     }
   }
 });
@@ -104434,6 +104437,7 @@ var createClass = __webpack_require__("bee2");
 
 
 
+
 var mtrxkit_ = __webpack_require__("c46f");
 
 var SHA2 = __webpack_require__("cd17");
@@ -104508,15 +104512,10 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
     value: function fillContacts(m_chats) {
       var _this2 = this;
 
-      console.log('m_chats1', m_chats);
       m_chats = mtrxkit_.filter(m_chats, function (ch) {
-        // console.log(ch.name.length)
         return ch._selfMembership == 'join' && ch.name.length == 57;
       });
-      console.log('m_chats2', m_chats.length);
       return this.usersInfoForChatsStore(m_chats).then(function (i) {
-        console.log('SET_CONTACTS_FROM_MATRIX', i);
-
         _this2.core.store.commit('SET_CONTACTS_FROM_MATRIX', mtrxkit_.filter(i, function (m) {
           return !_this2.core.user.userinfo || m.id !== _this2.core.user.userinfo.id;
         }));
@@ -104536,16 +104535,14 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
       });
     }
   }, {
-    key: "usersInfoForChats",
-    value: function usersInfoForChats(m_chats, reload) {
+    key: "allchatmembers",
+    value: function allchatmembers(m_chats, reload) {
       var _this4 = this;
 
-      /// TODO FILTER CONTACTS
       var members = [];
 
       var promises = mtrxkit_.map(m_chats, function (chat) {
-        //return Promise.resolve()
-        if (reload || chat._selfMembership === 'invite' && !chat.summary.members && !chat.summary.membersloading) {
+        if (chat._selfMembership === 'invite' && (!chat.summary.members || reload) && !chat.summary.membersloading) {
           chat.summary.membersloading = true;
           return chat._loadMembersFromServer().then(function (r) {
             chat.summary.membersloading = false;
@@ -104560,20 +104557,17 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
             });
 
             if (chat._selfMembership === 'invite' && _this4.core.user.userinfo) {
-              /*console.log({
-                name: this.core.user.userinfo.id,
-                membership: 'invite',
-                user: this.core.user.userinfo,
-                userId : this.core.user.matrixId(this.core.user.userinfo.id),
-                powerLevel : 0
-              })*/
-              chat.summary.members.push({
-                name: _this4.core.user.userinfo.id,
-                membership: 'invite',
-                user: _this4.core.user.userinfo,
-                userId: _this4.core.user.matrixId(_this4.core.user.userinfo.id),
-                powerLevel: 0
-              });
+              if (!mtrxkit_.find(chat.summary.members, function (m) {
+                return m.userId == _this4.core.user.matrixId(_this4.core.user.userinfo.id);
+              })) {
+                chat.summary.members.push({
+                  name: _this4.core.user.userinfo.id,
+                  membership: 'invite',
+                  user: _this4.core.user.userinfo,
+                  userId: _this4.core.user.matrixId(_this4.core.user.userinfo.id),
+                  powerLevel: 0
+                });
+              }
             }
 
             return Promise.resolve();
@@ -104591,7 +104585,20 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
           members = members.concat(mtrxkit_.toArray(chat.currentState.members), chat.summary.members || []);
         });
 
-        return _this4.usersInfo(members, reload);
+        members = mtrxkit_.uniq(members, function (m) {
+          return m.userId;
+        });
+        return Promise.resolve(members);
+      });
+    }
+  }, {
+    key: "usersInfoForChats",
+    value: function usersInfoForChats(m_chats, reload) {
+      var _this5 = this;
+
+      /// TODO FILTER CONTACTS
+      return this.allchatmembers(m_chats, reload).then(function (members) {
+        return _this5.usersInfo(members, reload);
       });
     }
   }, {
@@ -104607,13 +104614,13 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
   }, {
     key: "groupId",
     value: function groupId(users) {
-      var _this5 = this;
+      var _this6 = this;
 
       var id = [];
       var idForInviting = [];
       var self = this;
       users.forEach(function (user) {
-        idForInviting.push(_this5.core.user.matrixId(user.id));
+        idForInviting.push(_this6.core.user.matrixId(user.id));
       });
       users.forEach(function (user) {
         var idsForHash = parseInt(user.id, 16);
@@ -104632,7 +104639,7 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
   }, {
     key: "groupIdLight",
     value: function groupIdLight(ids) {
-      var _this6 = this;
+      var _this7 = this;
 
       var id = [];
       var idForInviting = [];
@@ -104642,7 +104649,7 @@ var mtrxkit_MTRXKIT = /*#__PURE__*/function () {
 
       mtrxkit_.each(domains, function (domain) {
         mtrxkit_.each(ids, function (id) {
-          idForInviting.push(_this6.core.user.matrixId(id, domain));
+          idForInviting.push(_this7.core.user.matrixId(id, domain));
         });
       });
 
@@ -107756,14 +107763,8 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         _this6.core.store.dispatch('TYPING_EVENT', member);
       });
       this.client.on('sync', function (state, prevState, res) {
-        console.log('state', state);
-
         if (state === 'PREPARED') {
-          if (!_this6.chatsready) {
-            _this6.chatsready = true;
-
-            _this6.core.store.commit('SET_CHATS_READY', true);
-          }
+          _this6.setready();
         }
 
         _this6.core.store.dispatch('FETCH_CHATS').then(function (r) {
@@ -107774,24 +107775,29 @@ var mtrx_MTRX = /*#__PURE__*/function () {
 
         _this6.core.store.commit('ALL_NOTIFICATIONS_COUNT', _this6.client.getRooms());
       });
-      /*setTimeout(() => {
-      			if(!this.chatsready){
-      		this.chatsready = true
-      		this.core.store.commit('SET_CHATS_READY', true)
-      	}
-      		}, 1000)*/
+    }
+  }, {
+    key: "setready",
+    value: function setready() {
+      if (!this.chatsready) {
+        this.chatsready = true;
+        this.core.store.commit('SET_CHATS_READY', true);
+      }
     }
   }, {
     key: "init",
     value: function init() {
       var _this7 = this;
 
-      this.createClient();
-      return this.wait().then(function (r) {
+      return this.createClient().then(function (r) {
         _this7.initEvents();
 
         return Promise.resolve();
       });
+      /*return this.wait().then(r => {
+      			this.initEvents()
+      			return Promise.resolve()
+      })*/
     }
   }, {
     key: "destroy",
@@ -131396,7 +131402,7 @@ module.exports = exports;
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, "#teamroom[data-v-b6b04ae8]{margin-bottom:10px}#teamroom.active[data-v-b6b04ae8]{margin-bottom:6px;margin-top:10px}#teamroom[data-v-b6b04ae8]:hover{cursor:pointer}#teamroom .teamChatWrapper[data-v-b6b04ae8]{padding:.5em .25em;display:flex;align-items:center}#teamroom .teamChatWrapper .iconWrapper[data-v-b6b04ae8]{width:44px;display:flex;align-items:center;margin-top:5px;min-width:44px;position:relative}#teamroom .teamChatWrapper .iconWrapper .logo[data-v-b6b04ae8]{background-size:cover;background-position:50%;background-repeat:no-repeat;height:38px;width:38px;margin-left:3px;margin-top:3px;position:absolute;background:#fff;border-radius:50%}#teamroom .teamChatWrapper .iconWrapper .unseen[data-v-b6b04ae8]{background:rgba(0,164,255,.9);color:#fff;position:absolute;width:22px;height:22px;right:-10%;top:-10%;line-height:22px;text-align:center;font-weight:500;border-radius:50%;z-index:2;font-size:.6em}#teamroom .teamChatWrapper .infoWrapper[data-v-b6b04ae8]{padding-left:.5em;padding-top:5px}#teamroom .teamChatWrapper .infoWrapper>div[data-v-b6b04ae8]{display:flex;align-content:center}#teamroom .teamChatWrapper .infoWrapper .infoName span[data-v-b6b04ae8]{font-size:.9em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:700;display:inline-block;max-width:190px;color:#02061a}#teamroom .teamChatWrapper .infoWrapper .previewMessage[data-v-b6b04ae8]{display:flex;justify-content:flex-start;align-items:center;width:100%}#teamroom .teamChatWrapper .infoWrapper .previewMessage span[data-v-b6b04ae8]{display:block;color:#707070;font-size:.9em;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;text-align:left;max-width:210px}#teamroom:not(.active) .teamChatWrapper[data-v-b6b04ae8]{padding:.5em 0}#teamroom.mobile .teamChatWrapper[data-v-b6b04ae8]{padding:.5em .5em}", ""]);
+exports.push([module.i, "#teamroom[data-v-b6b04ae8]{margin-bottom:10px}#teamroom.active[data-v-b6b04ae8]{margin-bottom:6px;margin-top:10px}#teamroom[data-v-b6b04ae8]:hover{cursor:pointer}#teamroom .teamChatWrapper[data-v-b6b04ae8]{padding:.5em .25em;display:flex;align-items:center}#teamroom .teamChatWrapper .iconWrapper[data-v-b6b04ae8]{width:44px;display:flex;align-items:center;margin-top:5px;min-width:44px;position:relative}#teamroom .teamChatWrapper .iconWrapper .logo[data-v-b6b04ae8]{background-size:cover;background-position:50%;background-repeat:no-repeat;height:44px;width:44px;margin-left:0;margin-top:0;position:absolute;background:#fff;border-radius:50%;padding-top:8px}#teamroom .teamChatWrapper .iconWrapper .logo img[data-v-b6b04ae8]{width:28px;height:28px;margin:0 auto}#teamroom .teamChatWrapper .iconWrapper .unseen[data-v-b6b04ae8]{background:rgba(0,164,255,.9);color:#fff;position:absolute;width:22px;height:22px;right:-10%;top:-10%;line-height:22px;text-align:center;font-weight:500;border-radius:50%;z-index:2;font-size:.6em}#teamroom .teamChatWrapper .infoWrapper[data-v-b6b04ae8]{padding-left:.5em;padding-top:5px}#teamroom .teamChatWrapper .infoWrapper>div[data-v-b6b04ae8]{display:flex;align-content:center}#teamroom .teamChatWrapper .infoWrapper .infoName span[data-v-b6b04ae8]{font-size:.9em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:700;display:inline-block;max-width:190px;color:#02061a}#teamroom .teamChatWrapper .infoWrapper .previewMessage[data-v-b6b04ae8]{display:flex;justify-content:flex-start;align-items:center;width:100%}#teamroom .teamChatWrapper .infoWrapper .previewMessage span[data-v-b6b04ae8]{display:block;color:#707070;font-size:.9em;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;text-align:left;max-width:210px}#teamroom:not(.active) .teamChatWrapper[data-v-b6b04ae8]{padding:.5em 0}#teamroom.mobile .teamChatWrapper[data-v-b6b04ae8]{padding:.5em .5em}", ""]);
 // Exports
 module.exports = exports;
 
@@ -178266,12 +178272,12 @@ $({ target: 'Reflect', stat: true }, {
 
 "use strict";
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"16f1d159-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/assets/name.vue?vue&type=template&id=3a3c963e&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"16f1d159-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/assets/name.vue?vue&type=template&id=e755923e&scoped=true&
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('span',{staticClass:"nameline"},[_vm._v(" "+_vm._s(_vm.convertedName)+" ")])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/chats/assets/name.vue?vue&type=template&id=3a3c963e&scoped=true&
+// CONCATENATED MODULE: ./src/components/chats/assets/name.vue?vue&type=template&id=e755923e&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.function.name.js
 var es_function_name = __webpack_require__("b0c0");
@@ -178345,7 +178351,8 @@ var es_array_join = __webpack_require__("a15b");
 
       if (!names.length) {
         if (this.core.mtrx.chatUsers(this.chat.roomId).length) {
-          return 'Empty chat';
+          console.log('this.$store.state.users', this.$store.state.users, this.core.mtrx.chatUsers(this.chat.roomId));
+          return 'Empty chat: ' + this.chat.roomId;
         }
 
         return '-';
@@ -178378,7 +178385,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "3a3c963e",
+  "e755923e",
   null
   ,true
 )
@@ -232668,7 +232675,7 @@ if (typeof BigInt == 'function') {
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, ".minimized.active .dummyline[data-v-0ddd72e7]{height:44px;opacity:.3}.minimized.active .dummyicon[data-v-0ddd72e7]{width:44px;height:44px;opacity:.3}.previewWrapper[data-v-0ddd72e7]{cursor:pointer;display:flex;align-items:center;padding:10px 0}.previewWrapper .dummyline[data-v-0ddd72e7]{margin-top:.25em;height:22px;border-radius:5px;transition:.3s}.previewWrapper .dummyicon[data-v-0ddd72e7]{width:22px;height:22px;border-radius:50%;margin:0 auto;transition:.3s}.previewWrapper .iconWrapper[data-v-0ddd72e7]{width:44px;display:flex;align-items:center;min-width:44px}.previewWrapper .infoWrapper[data-v-0ddd72e7]{padding-left:.5em;flex-grow:1;overflow:hidden;text-overflow:ellipsis}.emptyEvent span[data-v-0ddd72e7]{color:#06823a;font-size:.8em}.eventsLine[data-v-0ddd72e7]{position:relative}.eventsLine .roomMuted[data-v-0ddd72e7]{position:absolute;right:8px;top:0}.eventsLine .roomMuted i[data-v-0ddd72e7]{color:#606369}.eventsLine[data-v-0ddd72e7] .previewMessage{max-width:90%;overflow:hidden;text-overflow:ellipsis}.eventsLine[data-v-0ddd72e7] .deletedMessage{text-align:left;font-size:.9em}.eventsLine[data-v-0ddd72e7] span{color:#606369;opacity:.8;font-size:.9em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.roomMuted[data-v-0ddd72e7]{position:relative;top:-3px;left:6px}.roomMuted i[data-v-0ddd72e7]{font-size:.7em}.summaryLine[data-v-0ddd72e7]{display:flex}.summaryLine .time[data-v-0ddd72e7]{padding-top:.25em;opacity:.3;font-weight:500;text-align:right;white-space:nowrap;text-overflow:ellipsis;padding-right:.5em}.summaryLine .time[data-v-0ddd72e7] span{font-size:.8em;display:block}.summaryLine .caption[data-v-0ddd72e7]{flex-grow:1;display:flex;align-items:center}.summaryLine .caption[data-v-0ddd72e7] span{font-size:1em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:500;display:inline-block;max-width:190px}", ""]);
+exports.push([module.i, ".minimized.active .dummyline[data-v-0ddd72e7]{height:44px;opacity:.3}.minimized.active .dummyicon[data-v-0ddd72e7]{width:44px;height:44px;opacity:.3}.previewWrapper[data-v-0ddd72e7]{cursor:pointer;display:flex;align-items:center;padding:10px 0}.previewWrapper .dummyline[data-v-0ddd72e7]{margin-top:.25em;height:22px;border-radius:5px;transition:.3s}.previewWrapper .dummyicon[data-v-0ddd72e7]{width:22px;height:22px;border-radius:50%;margin:0 auto;transition:.3s}.previewWrapper .iconWrapper[data-v-0ddd72e7]{width:44px;display:flex;align-items:center;min-width:44px}.previewWrapper .iconWrapper[data-v-0ddd72e7] .oneuser i{font-size:.7em}.previewWrapper .infoWrapper[data-v-0ddd72e7]{padding-left:.5em;flex-grow:1;overflow:hidden;text-overflow:ellipsis}.emptyEvent span[data-v-0ddd72e7]{color:#06823a;font-size:.8em}.eventsLine[data-v-0ddd72e7]{position:relative}.eventsLine .roomMuted[data-v-0ddd72e7]{position:absolute;right:8px;top:0}.eventsLine .roomMuted i[data-v-0ddd72e7]{color:#606369}.eventsLine[data-v-0ddd72e7] .previewMessage{max-width:90%;overflow:hidden;text-overflow:ellipsis}.eventsLine[data-v-0ddd72e7] .deletedMessage{text-align:left;font-size:.9em}.eventsLine[data-v-0ddd72e7] span{color:#606369;opacity:.8;font-size:.9em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.roomMuted[data-v-0ddd72e7]{position:relative;top:-3px;left:6px}.roomMuted i[data-v-0ddd72e7]{font-size:.7em}.summaryLine[data-v-0ddd72e7]{display:flex}.summaryLine .time[data-v-0ddd72e7]{padding-top:.25em;opacity:.3;font-weight:500;text-align:right;white-space:nowrap;text-overflow:ellipsis;padding-right:.5em}.summaryLine .time[data-v-0ddd72e7] span{font-size:.8em;display:block}.summaryLine .caption[data-v-0ddd72e7]{flex-grow:1;display:flex;align-items:center}.summaryLine .caption[data-v-0ddd72e7] span{font-size:1em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:500;display:inline-block;max-width:190px}", ""]);
 // Exports
 module.exports = exports;
 
