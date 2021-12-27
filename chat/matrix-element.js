@@ -4677,6 +4677,20 @@ exports.decrypt = function (self, block) {
 
 /***/ }),
 
+/***/ "0153":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, ".referenceTop[data-v-7dfa47fc]{margin-left:.25em;margin-right:.25em;border-radius:10px;border-bottom-left-radius:0;overflow:hidden;margin-bottom:.5em}.referenceTop.my[data-v-7dfa47fc]{border-bottom-right-radius:0;border-bottom-left-radius:10px}.burn.big[data-v-7dfa47fc]{color:#ff0c69}.burn.medium[data-v-7dfa47fc]{opacity:.8}.showImage[data-v-7dfa47fc]{width:100%;position:relative;overflow:hidden}.showImage .abswrapper[data-v-7dfa47fc]{position:absolute;left:0;top:0;bottom:0;right:0;display:flex;text-align:center;align-items:center;justify-content:center}.preloaderImage[data-v-7dfa47fc]{padding-bottom:100px;border-radius:10px;background:rgba(2,6,26,.05);width:100%;position:relative}.preloaderImage .abswrapper[data-v-7dfa47fc]{position:absolute;left:0;top:0;bottom:0;right:0;display:flex;text-align:center;align-items:center;justify-content:center}.preloaderImage .abswrapper>div[data-v-7dfa47fc]{opacity:.2}.statusWrapper[data-v-7dfa47fc]{padding:.5em;margin-top:.5em;border-top:.5em solid rgba(33,56,80,.03)}.statusWrapper .my[data-v-7dfa47fc]{font-size:.7em;opacity:.5;text-align:center}.messageRow[data-v-7dfa47fc]{display:flex;align-items:flex-end;padding-left:.25em;min-height:34px}.messageRow.my[data-v-7dfa47fc]{padding-left:0;padding-right:.25em}.messageRow.my .messageImg .imgMsg .showImage .abswrapper[data-v-7dfa47fc]{border-radius:1em;border-top-right-radius:0;border-top-left-radius:1em}.messageRow .maxcontent[data-v-7dfa47fc]{max-width:82%}.messageRow .maxcontent.my[data-v-7dfa47fc]{max-width:87%}.messageRow.allscreen[data-v-7dfa47fc]{flex-wrap:wrap}.messageRow.allscreen[data-v-7dfa47fc] .userpic{position:relative}.messageRow.allscreen[data-v-7dfa47fc] .userpic:after{border-radius:50%;content:\"\";position:absolute;left:-5px;right:-5px;top:-5px;bottom:-5px;border:5px solid #fff;z-index:1;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}.messageRow .badenctyptedText .decryptagain[data-v-7dfa47fc]{font-size:.8em}.messageRow .metaMsg[data-v-7dfa47fc]{width:100%}.messageRow .badencrypted[data-v-7dfa47fc]{position:absolute;background:hsla(0,0%,98%,.95);left:0;right:0;top:0;bottom:0;padding:.5em}.messageRow .encryptedDataIcon[data-v-7dfa47fc]{position:absolute;color:#fff;opacity:.3;padding:.25em .5em;text-shadow:1px 1px 2px #000;left:0;top:0}.messageRow .encryptedDataIcon i[data-v-7dfa47fc]{font-size:.7em}.messageRow .filePreview .encryptedDataIcon[data-v-7dfa47fc]{color:#606369;text-shadow:none;right:0;left:auto}.messageRow .messageImg[data-v-7dfa47fc]{width:85%;position:relative;margin-top:.125em}.messageRow .messageImg .img[data-v-7dfa47fc]{display:block;border-radius:.5em;position:relative;max-width:100%}.messageRow .messageImg .loadingImg[data-v-7dfa47fc]{display:flex;align-items:center;justify-content:center;border-radius:.5em;position:relative;max-width:300px;height:250px}.messageRow .messageImg .loadingImg .imgPreview[data-v-7dfa47fc]{border-radius:.5em;position:relative;max-width:100%;height:100%;opacity:.6}.messageRow .messageImg .loadingImg .clipLoader[data-v-7dfa47fc]{position:absolute;z-index:9999;left:50%;right:0;top:50%;bottom:0;transform:translate(-50,50);display:flex;align-items:center;justify-content:center}.messageRow .messageImg .imgMsg .showImage[data-v-7dfa47fc]{display:flex}.messageRow .messageImg .imgMsg img[data-v-7dfa47fc]{max-width:100%;-o-object-fit:cover;object-fit:cover;display:block}.messageRow .messageImg .imgMsg .abswrapper[data-v-7dfa47fc]{border-radius:1em;border-top-left-radius:0;overflow:hidden;background:hsla(0,0%,43.9%,.2)}.messageRow .messageImg .metaLink[data-v-7dfa47fc]{background:#000}.messageRow .messageImg .metaLink .metaMessageLink .metaTitle[data-v-7dfa47fc]{font-weight:700;font-size:.9em}.messageRow .messageImg .metaLink .metaMessageLink .metaDescription[data-v-7dfa47fc]{margin:.5em 0;font-size:.8em}.messageRow .messageImg .metaLink .metaMessageLink .metaImgWrapper[data-v-7dfa47fc]{display:block;max-width:300px;-o-object-fit:cover;object-fit:cover}.messageRow .messageImg .metaLink .metaMessageLink .metaImgWrapper img[data-v-7dfa47fc]{display:block;width:100%;height:100%}.messageRow .filePreview[data-v-7dfa47fc]{width:90%;border:1px solid hsla(0,0%,43.9%,.2);overflow:hidden;border-radius:10px;position:relative;margin-top:.5em;height:100px}.messageRow .filePreview .table[data-v-7dfa47fc]{height:100%}.messageRow .linkPreview[data-v-7dfa47fc]{width:100%}.messageRow .messagePreview[data-v-7dfa47fc]{width:100%;overflow:hidden;text-overflow:ellipsis}.messageRow .messagePreview span[data-v-7dfa47fc]{word-break:break-all;white-space:normal}.messageRow .fromimagesfiles[data-v-7dfa47fc]{order:5;padding:.5em .25em;padding-right:.5em}.messageRow .fromimagesfiles .fromCaption[data-v-7dfa47fc]{font-size:.8em}.messageRow .actionsWrapper[data-v-7dfa47fc]{order:4;flex-grow:1;padding-left:.5em;padding-right:1.25em;cursor:pointer;text-align:right}.messageRow .actionsWrapper i[data-v-7dfa47fc]{font-size:.7em;opacity:.3}.messageRow .actionsWrapper:hover i[data-v-7dfa47fc]{opacity:1}.messageRow .statusWrapper[data-v-7dfa47fc]{order:5;padding:.5em .25em;opacity:.6}.messageRow .statusWrapper div[data-v-7dfa47fc],.messageRow .statusWrapper span[data-v-7dfa47fc]{font-size:.7em}.messageRow .sendername[data-v-7dfa47fc]{order:3;opacity:.6;overflow:hidden;font-size:.7em}.messageRow .timeWrapper[data-v-7dfa47fc]{text-align:left;order:2;padding:0 .25em;line-height:33px;opacity:.6;flex-grow:1}.messageRow .timeWrapper span[data-v-7dfa47fc]{white-space:nowrap;font-size:.7em}.messageRow .showreference[data-v-7dfa47fc]{cursor:pointer}.messageRow.referenceshowed .messageText[data-v-7dfa47fc]{background:rgba(96,99,105,.2)!important;color:#181717!important}.messageRow.referenceshowed .reference[data-v-7dfa47fc]{padding-bottom:0!important}.messageRow.referenceshowed .referenceCaption button[data-v-7dfa47fc]{width:100%}.messageRow .messageText[data-v-7dfa47fc]{margin-left:.25em;background:rgba(96,99,105,.2);color:#02061a;padding:.5em .75em;padding-top:.5em;border-radius:1em;border-bottom-left-radius:0;font-weight:400;white-space:normal;display:flex;flex-direction:column-reverse}.messageRow .messageText .msgtext[data-v-7dfa47fc]{text-align:left;white-space:pre-wrap}.messageRow .messageText .reference[data-v-7dfa47fc]{height:32px}.messageRow .messageText .from[data-v-7dfa47fc],.messageRow .messageText .reference[data-v-7dfa47fc]{opacity:.8;border-bottom:1px solid #fff;padding:.5em 0;padding-top:0;margin-bottom:.5em;display:flex}.messageRow .messageText .from .event[data-v-7dfa47fc],.messageRow .messageText .reference .event[data-v-7dfa47fc]{max-height:38px;text-align:left}.messageRow .messageText .from i[data-v-7dfa47fc],.messageRow .messageText .reference i[data-v-7dfa47fc]{width:30px;text-align:center;font-size:.8em}.messageRow .messageText .from .referenceCaption[data-v-7dfa47fc],.messageRow .messageText .reference .referenceCaption[data-v-7dfa47fc]{min-width:28px}.messageRow .messageText .from .fromCaption[data-v-7dfa47fc],.messageRow .messageText .from .referenceCaption[data-v-7dfa47fc],.messageRow .messageText .reference .fromCaption[data-v-7dfa47fc],.messageRow .messageText .reference .referenceCaption[data-v-7dfa47fc]{font-size:.8em}.messageRow .messageText .from .sendername[data-v-7dfa47fc],.messageRow .messageText .reference .sendername[data-v-7dfa47fc]{white-space:nowrap}.messageRow .messageText .from[data-v-7dfa47fc] .messagePreview,.messageRow .messageText .reference[data-v-7dfa47fc] .messagePreview{font-size:.9em;height:22px}.messageRow .messageText .from[data-v-7dfa47fc] .messagePreview .previewMessage,.messageRow .messageText .reference[data-v-7dfa47fc] .messagePreview .previewMessage{white-space:nowrap}.messageRow .messageText .edited[data-v-7dfa47fc]{font-size:.7em;opacity:.5;text-align:right}.messageRow .messageText div[data-v-7dfa47fc]{overflow:hidden;text-overflow:ellipsis}.messageRow .badenctyptedText[data-v-7dfa47fc]{margin-left:.5em;color:#fff;padding:.5em .75em;border-radius:1em;background:#707070;word-break:break-all;white-space:normal}.messageRow .badenctyptedText span[data-v-7dfa47fc]{font-size:.9em}.messageRow .iconWrapper[data-v-7dfa47fc]{width:33px;min-width:33px}.messageRow .withsendername[data-v-7dfa47fc]{position:relative}.messageRow .withsendername .sendername[data-v-7dfa47fc]{position:absolute;top:100%;margin-top:-5px;left:20px;color:#727272}.messageRow .withsendername .sendername span[data-v-7dfa47fc]{font-size:.7em}.messageRow[my=true][data-v-7dfa47fc]{justify-content:flex-end}.messageRow[my=true] .iconWrapper[data-v-7dfa47fc]{margin-left:.5em;order:1;align-self:flex-start}.messageRow[my=true] .fromimagesfiles[data-v-7dfa47fc]{order:-5}.messageRow[my=true] .actionsWrapper[data-v-7dfa47fc]{text-align:left;padding-left:.75em;padding-right:.25em;order:-4}.messageRow[my=true] .statusWrapper[data-v-7dfa47fc]{order:-3}.messageRow[my=true] .timeWrapper[data-v-7dfa47fc]{order:-2;text-align:right}.messageRow[my=true] .messageText[data-v-7dfa47fc]{background:#2261d6;color:#fff;text-align:right;border-radius:1em;border-bottom-left-radius:1em;border-top-right-radius:0}.messageRow.urlpreview[data-v-7dfa47fc]{background:rgba(96,99,105,.05);padding:.5em;padding-left:.25em;padding-bottom:1em}.messageRow.urlpreview .actionsWrapper[data-v-7dfa47fc]{padding-right:.5em;padding-left:.5em}.messageRow.allscreen .filePreview[data-v-7dfa47fc],.messageRow.allscreen .linkPreview[data-v-7dfa47fc],.messageRow.allscreen .messageImg[data-v-7dfa47fc],.messageRow.allscreen .metaMsg[data-v-7dfa47fc]{order:4;padding-left:.125em}.messageRow.allscreen[my=true] .filePreview[data-v-7dfa47fc],.messageRow.allscreen[my=true] .linkPreview[data-v-7dfa47fc],.messageRow.allscreen[my=true] .messageImg[data-v-7dfa47fc],.messageRow.allscreen[my=true] .metaMsg[data-v-7dfa47fc]{order:6}.messageRow.not-preview[data-v-7dfa47fc]{align-items:center;justify-content:center;color:#707070;text-align:center;flex-direction:column-reverse}.messageRow.not-preview .messageNoticeWithLink[data-v-7dfa47fc]{color:#004680}", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "0171":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11573,6 +11587,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_a78af53a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("2015");
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_a78af53a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_a78af53a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
 /* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_a78af53a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_a78af53a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
+/***/ "0504":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("ca20");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -19078,6 +19104,24 @@ module.exports = exports;
 
 /***/ }),
 
+/***/ "0ff8":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("d597");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("eec29942", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ 1:
 /***/ (function(module, exports) {
 
@@ -19557,6 +19601,18 @@ module.exports = Object.is || function is(x, y) {
   // eslint-disable-next-line no-self-compare -- NaN check
   return x === y ? x !== 0 || 1 / x === 1 / y : x != x && y != y;
 };
+
+
+/***/ }),
+
+/***/ "12db":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("0ff8");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -32034,24 +32090,6 @@ module.exports = function (options, source) {
   }
 };
 
-
-/***/ }),
-
-/***/ "240c":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("742d");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("0e6ebe79", content, shadowRoot)
-};
 
 /***/ }),
 
@@ -45761,17 +45799,15 @@ function createNewMatrixCall(client, roomId, options) {
 
 
 
-
-var createHash = __webpack_require__("98e6");
-
-var linkify = __webpack_require__("74fe");
-
-linkify.registerCustomProtocol('pocketnet');
-linkify.registerCustomProtocol('bastyon');
+var createHash = null;
+var linkify = null;
 var f = {};
-var gsha = null;
 
 f.sha224 = function (text) {
+  if (!createHash) {
+    createHash = __webpack_require__("98e6");
+  }
+
   var hash = createHash('sha224');
   hash.update(text);
   return hash.digest();
@@ -46346,6 +46382,12 @@ var knsite = function knsite(url) {
 };
 
 var getUrl = function getUrl(data) {
+  if (!linkify) {
+    linkify = __webpack_require__("74fe");
+    linkify.registerCustomProtocol('pocketnet');
+    linkify.registerCustomProtocol('bastyon');
+  }
+
   var links = linkify.find(data);
 
   if (links.length) {
@@ -73992,6 +74034,18 @@ module.exports = exports;
 
 /***/ }),
 
+/***/ "4c58":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("e7b9");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_7dfa47fc_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "4c6b":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -92167,11 +92221,30 @@ var application_Core = /*#__PURE__*/function () {
     });
 
     if (!p) p = {};
-    if (!p.mtrx) p.mtrx = {};
-    p.mtrx.baseUrl = 'https://' + p.domain;
     this.options = {
       listofproxies: p.listofproxies
     };
+    if (!p.mtrx) p.mtrx = {};
+    p.mtrx.baseUrl = 'https://' + p.domain;
+
+    if (p.mtrx.baseUrl == 'https://vamily.ru') {
+      p.mtrx.baseUrl = 'http://vamily.ru:5009';
+      p.domain = 'vamily.ru:5009';
+      this.options.burn = {
+        v: 'minutes',
+        w: 120,
+        m: 30,
+        b: 15
+      };
+    } else {
+      this.options.burn = {
+        v: 'days',
+        w: 7,
+        m: 2,
+        b: 1
+      };
+    }
+
     this.apiHandlers = {
       error: function error() {},
       success: function success() {}
@@ -98090,20 +98163,6 @@ module.exports = collection('Set', function (init) {
 
 /***/ }),
 
-/***/ "6069":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, ".referenceTop[data-v-92e19c98]{margin-left:.25em;margin-right:.25em;border-radius:10px;border-bottom-left-radius:0;overflow:hidden;margin-bottom:.5em}.referenceTop.my[data-v-92e19c98]{border-bottom-right-radius:0;border-bottom-left-radius:10px}.showImage[data-v-92e19c98]{width:100%;position:relative;overflow:hidden}.showImage .abswrapper[data-v-92e19c98]{position:absolute;left:0;top:0;bottom:0;right:0;display:flex;text-align:center;align-items:center;justify-content:center}.preloaderImage[data-v-92e19c98]{padding-bottom:100px;border-radius:10px;background:rgba(2,6,26,.05);width:100%;position:relative}.preloaderImage .abswrapper[data-v-92e19c98]{position:absolute;left:0;top:0;bottom:0;right:0;display:flex;text-align:center;align-items:center;justify-content:center}.preloaderImage .abswrapper>div[data-v-92e19c98]{opacity:.2}.statusWrapper[data-v-92e19c98]{padding:.5em;margin-top:.5em;border-top:.5em solid rgba(33,56,80,.03)}.statusWrapper .my[data-v-92e19c98]{font-size:.7em;opacity:.5;text-align:center}.messageRow[data-v-92e19c98]{display:flex;align-items:flex-end;padding-left:.25em;min-height:34px}.messageRow.my[data-v-92e19c98]{padding-left:0;padding-right:.25em}.messageRow.my .messageImg .imgMsg .showImage .abswrapper[data-v-92e19c98]{border-radius:1em;border-top-right-radius:0;border-top-left-radius:1em}.messageRow .maxcontent[data-v-92e19c98]{max-width:82%}.messageRow .maxcontent.my[data-v-92e19c98]{max-width:87%}.messageRow.allscreen[data-v-92e19c98]{flex-wrap:wrap}.messageRow.allscreen[data-v-92e19c98] .userpic{position:relative}.messageRow.allscreen[data-v-92e19c98] .userpic:after{border-radius:50%;content:\"\";position:absolute;left:-5px;right:-5px;top:-5px;bottom:-5px;border:5px solid #fff;z-index:1;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}.messageRow .badenctyptedText .decryptagain[data-v-92e19c98]{font-size:.8em}.messageRow .metaMsg[data-v-92e19c98]{width:100%}.messageRow .badencrypted[data-v-92e19c98]{position:absolute;background:hsla(0,0%,98%,.95);left:0;right:0;top:0;bottom:0;padding:.5em}.messageRow .encryptedDataIcon[data-v-92e19c98]{position:absolute;color:#fff;opacity:.3;padding:.25em .5em;text-shadow:1px 1px 2px #000;left:0;top:0}.messageRow .encryptedDataIcon i[data-v-92e19c98]{font-size:.7em}.messageRow .filePreview .encryptedDataIcon[data-v-92e19c98]{color:#606369;text-shadow:none;right:0;left:auto}.messageRow .messageImg[data-v-92e19c98]{width:85%;position:relative;margin-top:.125em}.messageRow .messageImg .img[data-v-92e19c98]{display:block;border-radius:.5em;position:relative;max-width:100%}.messageRow .messageImg .loadingImg[data-v-92e19c98]{display:flex;align-items:center;justify-content:center;border-radius:.5em;position:relative;max-width:300px;height:250px}.messageRow .messageImg .loadingImg .imgPreview[data-v-92e19c98]{border-radius:.5em;position:relative;max-width:100%;height:100%;opacity:.6}.messageRow .messageImg .loadingImg .clipLoader[data-v-92e19c98]{position:absolute;z-index:9999;left:50%;right:0;top:50%;bottom:0;transform:translate(-50,50);display:flex;align-items:center;justify-content:center}.messageRow .messageImg .imgMsg .showImage[data-v-92e19c98]{display:flex}.messageRow .messageImg .imgMsg img[data-v-92e19c98]{max-width:100%;-o-object-fit:cover;object-fit:cover;display:block}.messageRow .messageImg .imgMsg .abswrapper[data-v-92e19c98]{border-radius:1em;border-top-left-radius:0;overflow:hidden;background:hsla(0,0%,43.9%,.2)}.messageRow .messageImg .metaLink[data-v-92e19c98]{background:#000}.messageRow .messageImg .metaLink .metaMessageLink .metaTitle[data-v-92e19c98]{font-weight:700;font-size:.9em}.messageRow .messageImg .metaLink .metaMessageLink .metaDescription[data-v-92e19c98]{margin:.5em 0;font-size:.8em}.messageRow .messageImg .metaLink .metaMessageLink .metaImgWrapper[data-v-92e19c98]{display:block;max-width:300px;-o-object-fit:cover;object-fit:cover}.messageRow .messageImg .metaLink .metaMessageLink .metaImgWrapper img[data-v-92e19c98]{display:block;width:100%;height:100%}.messageRow .filePreview[data-v-92e19c98]{width:90%;border:1px solid hsla(0,0%,43.9%,.2);overflow:hidden;border-radius:10px;position:relative;margin-top:.5em;height:100px}.messageRow .filePreview .table[data-v-92e19c98]{height:100%}.messageRow .linkPreview[data-v-92e19c98]{width:100%}.messageRow .messagePreview[data-v-92e19c98]{width:100%;overflow:hidden;text-overflow:ellipsis}.messageRow .messagePreview span[data-v-92e19c98]{word-break:break-all;white-space:normal}.messageRow .fromimagesfiles[data-v-92e19c98]{order:5;padding:.5em .25em;padding-right:.5em}.messageRow .fromimagesfiles .fromCaption[data-v-92e19c98]{font-size:.8em}.messageRow .actionsWrapper[data-v-92e19c98]{order:4;flex-grow:1;padding-left:.5em;padding-right:1.25em;cursor:pointer;text-align:right}.messageRow .actionsWrapper i[data-v-92e19c98]{font-size:.7em;opacity:.3}.messageRow .actionsWrapper:hover i[data-v-92e19c98]{opacity:1}.messageRow .statusWrapper[data-v-92e19c98]{order:5;padding:.5em .25em;opacity:.6}.messageRow .statusWrapper div[data-v-92e19c98],.messageRow .statusWrapper span[data-v-92e19c98]{font-size:.7em}.messageRow .sendername[data-v-92e19c98]{order:3;opacity:.6;overflow:hidden;font-size:.7em}.messageRow .timeWrapper[data-v-92e19c98]{text-align:left;order:2;padding:0 .25em;line-height:33px;opacity:.6;flex-grow:1}.messageRow .timeWrapper span[data-v-92e19c98]{white-space:nowrap;font-size:.7em}.messageRow .showreference[data-v-92e19c98]{cursor:pointer}.messageRow.referenceshowed .messageText[data-v-92e19c98]{background:rgba(96,99,105,.2)!important;color:#181717!important}.messageRow.referenceshowed .reference[data-v-92e19c98]{padding-bottom:0!important}.messageRow.referenceshowed .referenceCaption button[data-v-92e19c98]{width:100%}.messageRow .messageText[data-v-92e19c98]{margin-left:.25em;background:rgba(96,99,105,.2);color:#02061a;padding:.5em .75em;padding-top:.5em;border-radius:1em;border-bottom-left-radius:0;font-weight:400;white-space:normal;display:flex;flex-direction:column-reverse}.messageRow .messageText .msgtext[data-v-92e19c98]{text-align:left;white-space:pre-wrap}.messageRow .messageText .reference[data-v-92e19c98]{height:32px}.messageRow .messageText .from[data-v-92e19c98],.messageRow .messageText .reference[data-v-92e19c98]{opacity:.8;border-bottom:1px solid #fff;padding:.5em 0;padding-top:0;margin-bottom:.5em;display:flex}.messageRow .messageText .from .event[data-v-92e19c98],.messageRow .messageText .reference .event[data-v-92e19c98]{max-height:38px;text-align:left}.messageRow .messageText .from i[data-v-92e19c98],.messageRow .messageText .reference i[data-v-92e19c98]{width:30px;text-align:center;font-size:.8em}.messageRow .messageText .from .referenceCaption[data-v-92e19c98],.messageRow .messageText .reference .referenceCaption[data-v-92e19c98]{min-width:28px}.messageRow .messageText .from .fromCaption[data-v-92e19c98],.messageRow .messageText .from .referenceCaption[data-v-92e19c98],.messageRow .messageText .reference .fromCaption[data-v-92e19c98],.messageRow .messageText .reference .referenceCaption[data-v-92e19c98]{font-size:.8em}.messageRow .messageText .from .sendername[data-v-92e19c98],.messageRow .messageText .reference .sendername[data-v-92e19c98]{white-space:nowrap}.messageRow .messageText .from[data-v-92e19c98] .messagePreview,.messageRow .messageText .reference[data-v-92e19c98] .messagePreview{font-size:.9em;height:22px}.messageRow .messageText .from[data-v-92e19c98] .messagePreview .previewMessage,.messageRow .messageText .reference[data-v-92e19c98] .messagePreview .previewMessage{white-space:nowrap}.messageRow .messageText .edited[data-v-92e19c98]{font-size:.7em;opacity:.5;text-align:right}.messageRow .messageText div[data-v-92e19c98]{overflow:hidden;text-overflow:ellipsis}.messageRow .badenctyptedText[data-v-92e19c98]{margin-left:.5em;color:#fff;padding:.5em .75em;border-radius:1em;background:#707070;word-break:break-all;white-space:normal}.messageRow .badenctyptedText span[data-v-92e19c98]{font-size:.9em}.messageRow .iconWrapper[data-v-92e19c98]{width:33px;min-width:33px}.messageRow .withsendername[data-v-92e19c98]{position:relative}.messageRow .withsendername .sendername[data-v-92e19c98]{position:absolute;top:100%;margin-top:-5px;left:20px;color:#727272}.messageRow .withsendername .sendername span[data-v-92e19c98]{font-size:.7em}.messageRow[my=true][data-v-92e19c98]{justify-content:flex-end}.messageRow[my=true] .iconWrapper[data-v-92e19c98]{margin-left:.5em;order:1;align-self:flex-start}.messageRow[my=true] .fromimagesfiles[data-v-92e19c98]{order:-5}.messageRow[my=true] .actionsWrapper[data-v-92e19c98]{text-align:left;padding-left:.75em;padding-right:.25em;order:-4}.messageRow[my=true] .statusWrapper[data-v-92e19c98]{order:-3}.messageRow[my=true] .timeWrapper[data-v-92e19c98]{order:-2;text-align:right}.messageRow[my=true] .messageText[data-v-92e19c98]{background:#2261d6;color:#fff;text-align:right;border-radius:1em;border-bottom-left-radius:1em;border-top-right-radius:0}.messageRow.urlpreview[data-v-92e19c98]{background:rgba(96,99,105,.05);padding:.5em;padding-left:.25em;padding-bottom:1em}.messageRow.urlpreview .actionsWrapper[data-v-92e19c98]{padding-right:.5em;padding-left:.5em}.messageRow.allscreen .filePreview[data-v-92e19c98],.messageRow.allscreen .linkPreview[data-v-92e19c98],.messageRow.allscreen .messageImg[data-v-92e19c98],.messageRow.allscreen .metaMsg[data-v-92e19c98]{order:4;padding-left:.125em}.messageRow.allscreen[my=true] .filePreview[data-v-92e19c98],.messageRow.allscreen[my=true] .linkPreview[data-v-92e19c98],.messageRow.allscreen[my=true] .messageImg[data-v-92e19c98],.messageRow.allscreen[my=true] .metaMsg[data-v-92e19c98]{order:6}.messageRow.not-preview[data-v-92e19c98]{align-items:center;justify-content:center;color:#707070;text-align:center;flex-direction:column-reverse}.messageRow.not-preview .messageNoticeWithLink[data-v-92e19c98]{color:#004680}", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "60bd":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -98656,12 +98715,12 @@ var member_component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var member = (member_component.exports);
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"1b267c67-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/events/event/message/index.vue?vue&type=template&id=92e19c98&scoped=true&
-var messagevue_type_template_id_92e19c98_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"eventsMessage"},[(_vm.referenceshowed && _vm.reference && !_vm.preview && !_vm.fromreference)?_c('div',{staticClass:"reference referenceTop",class:{my: _vm.my}},[_c('eventsEvent',{attrs:{"event":_vm.reference,"chat":_vm.chat,"preview":false,"fromreference":true}})],1):_vm._e(),(!_vm.preview && _vm.content.msgtype !== 'm.notice')?_c('div',{directives:[{name:"touch",rawName:"v-touch:longtap",value:(_vm.dropDownMenuShow),expression:"dropDownMenuShow",arg:"longtap"}],class:{referenceshowed: _vm.referenceshowed, showmeta : _vm.showmeta, my: _vm.my,'messageRow': 'messageRow', urlpreview : _vm.urlpreview, allscreen : _vm.urlpreview || _vm.content.msgtype === 'm.image'|| _vm.file},attrs:{"my":_vm.my}},[((_vm.urlpreview || _vm.imageUrl || _vm.content.msgtype === 'm.image') || (_vm.showmeta && (_vm.my)) || _vm.file)?_c('div',{staticClass:"timeWrapper"},[_c('span',[_vm._v(" "+_vm._s(_vm.format_date(_vm.origin._localTimestamp) || "Now")+" ")])]):_vm._e(),(_vm.content.msgtype !== 'm.file')?_c('div',{staticClass:"actionsWrapper",on:{"click":_vm.setmenu}},[_c('i',{staticClass:"fas fa-ellipsis-h"})]):_vm._e(),(!_vm.my || _vm.showmyicon)?_c('div',{staticClass:"iconWrapper",on:{"click":function($event){return _vm.core.mtrx.opencontact(_vm.userinfo)}}},[_c('userpic',{attrs:{"userinfo":_vm.userinfo}})],1):_vm._e(),((_vm.content.from || _vm.imageFrom) && (_vm.file || (_vm.content.msgtype === 'm.image' && _vm.imageUrl)))?_c('div',{staticClass:"fromimagesfiles"},[_c('div',{staticClass:"fromCaption"},[_c('i',{staticClass:"fas fa-share-alt"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t("caption.messagefrom")))])])]):_vm._e(),(_vm.content.msgtype === 'm.image')?_c('div',{staticClass:"messageImg"},[(_vm.imageUrl)?_c('div',{},[(_vm.encryptedData)?_c('div',{staticClass:"encryptedDataIcon"},[_c('i',{staticClass:"fas fa-lock"})]):_vm._e(),_c('div',{staticClass:"imgMsg"},[_c('div',{staticClass:"showImage",style:(_vm.imagePaddingStyle(_vm.content)),on:{"click":function($event){return _vm.openImageGallery(_vm.origin)}}},[_c('div',{staticClass:"abswrapper"},[_c('img',{directives:[{name:"images-loaded",rawName:"v-images-loaded:on.loaded",value:(_vm.imagesLoaded),expression:"imagesLoaded",arg:"on",modifiers:{"loaded":true}}],attrs:{"src":_vm.imageUrl,"alt":""}})])])])]):_c('div',{staticClass:"preloaderImage",style:(_vm.imagePaddingStyle(_vm.content))},[_c('div',{staticClass:"abswrapper"},[_c('linepreloader')],1)])]):_vm._e(),(_vm.content.msgtype === 'm.encrypted' && !_vm.textWithoutLinks && _vm.badenctypted)?_c('div',{staticClass:"maxcontent",class:{'my' : _vm.my }},[_c('div',{staticClass:"badenctyptedText"},[_c('span',[_vm._v(_vm._s(_vm.$t("caption.unabletoDecrypt")))]),_vm._v(" "),_c('i',{staticClass:"fas fa-undo decryptagain",on:{"click":_vm.decryptagain}})])]):_vm._e(),((_vm.content.msgtype === 'm.text' || _vm.content.msgtype === 'm.encrypted') && _vm.textWithoutLinks)?_c('div',{staticClass:"maxcontent",class:{'my' : _vm.my }},[_c('div',{staticClass:"messageText"},[(_vm.edited)?_c('div',{staticClass:"edited"},[_c('i',{staticClass:"fas fa-pen"}),_vm._v(" "+_vm._s(_vm.$t("caption.edited"))+" ")]):_vm._e(),_c('div',{staticClass:"msgtext"},[_c('IncomingMessage',{attrs:{"message":_vm.textWithoutLinks}})],1),((!_vm.content.from && !_vm.my && _vm.showmeta) || (_vm.showmyicon && !_vm.my))?_c('div',{staticClass:"sendername"},[_c('span',[_c('b',[_vm._v(_vm._s(_vm.userinfo.name))])]),_vm._v(" · "),_c('span',[_vm._v(" "+_vm._s(_vm.format_date(_vm.origin._localTimestamp) || "Now")+" ")])]):_vm._e(),(_vm.reference && !_vm.preview && !_vm.fromreference)?_c('div',{staticClass:"reference showreference",on:{"click":_vm.showreference}},[(!_vm.referenceshowed)?_c('eventsEvent',{attrs:{"event":_vm.reference,"chat":_vm.chat,"preview":true}}):_vm._e(),_c('div',{staticClass:"referenceCaption"},[(!_vm.referenceshowed)?_c('span',[_c('i',{staticClass:"fas fa-share"})]):_c('button',{staticClass:"button ghost small"},[_vm._v("Hide")])])],1):_vm._e(),(_vm.content.from)?_c('div',{staticClass:"from"},[_c('div',{staticClass:"fromCaption"},[_c('i',{staticClass:"fas fa-share-alt"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t("caption.messagefrom")))])])]):_vm._e()])]):_vm._e(),(_vm.file)?_c('div',{staticClass:"filePreview"},[_c('fileMessage',{attrs:{"encryptedData":_vm.encryptedData,"file":_vm.file,"downloaded":_vm.downloaded},on:{"download":_vm.download}}),(_vm.encryptedData)?_c('div',{staticClass:"encryptedDataIcon"},[_c('i',{staticClass:"fas fa-lock"})]):_vm._e(),(_vm.error)?_c('div',{staticClass:"badencrypted"},[_c('span',[_vm._v(_vm._s(_vm.$t("caption.unabletoDecrypt")))])]):_vm._e()],1):_vm._e(),(_vm.urlpreview)?_c('div',{staticClass:"linkPreview"},[(!_vm.sending)?_c('div',{staticClass:"pr"},[(!_vm.origin.localRedactionEvent() && !_vm.origin.getRedactionEvent())?_c('url',{attrs:{"url":_vm.urlpreview,"urllink":_vm.urlpreview,"preview":true},on:{"updatedSize":_vm.updatedSize}}):_vm._e()],1):_c('div',[_c('linepreloader')],1)]):_vm._e()]):_vm._e(),(_vm.preview)?_c('div',{staticClass:"messagePreview"},[_c('listPreview',{attrs:{"my":_vm.my,"event":_vm.origin,"decryptEvent":_vm.decryptEvent,"userinfo":_vm.userinfo,"chat":_vm.chat,"readed":_vm.readed}})],1):_vm._e(),(_vm.my && _vm.readed && !_vm.preview && !_vm.fromreference)?_c('div',{staticClass:"statusWrapper"},[_c('div',{staticClass:"my"},[_c('i',{staticClass:"fas fa-check-double"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t("caption.messageRead")))])])]):_vm._e()])}
-var messagevue_type_template_id_92e19c98_scoped_true_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"1b267c67-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/events/event/message/index.vue?vue&type=template&id=7dfa47fc&scoped=true&
+var messagevue_type_template_id_7dfa47fc_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"eventsMessage"},[(_vm.referenceshowed && _vm.reference && !_vm.preview && !_vm.fromreference)?_c('div',{staticClass:"reference referenceTop",class:{my: _vm.my}},[_c('eventsEvent',{attrs:{"event":_vm.reference,"chat":_vm.chat,"preview":false,"fromreference":true}})],1):_vm._e(),(!_vm.preview && _vm.content.msgtype !== 'm.notice')?_c('div',{directives:[{name:"touch",rawName:"v-touch:longtap",value:(_vm.dropDownMenuShow),expression:"dropDownMenuShow",arg:"longtap"}],class:{referenceshowed: _vm.referenceshowed, showmeta : _vm.showmeta, my: _vm.my,'messageRow': 'messageRow', urlpreview : _vm.urlpreview, allscreen : _vm.urlpreview || _vm.content.msgtype === 'm.image'|| _vm.file},attrs:{"my":_vm.my}},[((_vm.urlpreview || _vm.imageUrl || _vm.content.msgtype === 'm.image') || (_vm.showmeta && (_vm.my)) || _vm.file)?_c('div',{staticClass:"timeWrapper"},[(_vm.showburn)?_c('i',{class:'fas fa-fire burn ' + _vm.showburn,on:{"click":_vm.showwhenburn}}):_vm._e(),_c('span',[_vm._v(" "+_vm._s(_vm.format_date(_vm.origin._localTimestamp) || "Now")+" ")])]):_vm._e(),(_vm.content.msgtype !== 'm.file')?_c('div',{staticClass:"actionsWrapper",on:{"click":_vm.setmenu}},[_c('i',{staticClass:"fas fa-ellipsis-h"})]):_vm._e(),(!_vm.my || _vm.showmyicon)?_c('div',{staticClass:"iconWrapper",on:{"click":function($event){return _vm.core.mtrx.opencontact(_vm.userinfo)}}},[_c('userpic',{attrs:{"userinfo":_vm.userinfo}})],1):_vm._e(),((_vm.content.from || _vm.imageFrom) && (_vm.file || (_vm.content.msgtype === 'm.image' && _vm.imageUrl)))?_c('div',{staticClass:"fromimagesfiles"},[_c('div',{staticClass:"fromCaption"},[_c('i',{staticClass:"fas fa-share-alt"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t("caption.messagefrom")))])])]):_vm._e(),(_vm.content.msgtype === 'm.image')?_c('div',{staticClass:"messageImg"},[(_vm.imageUrl)?_c('div',{},[(_vm.encryptedData)?_c('div',{staticClass:"encryptedDataIcon"},[_c('i',{staticClass:"fas fa-lock"})]):_vm._e(),_c('div',{staticClass:"imgMsg"},[_c('div',{staticClass:"showImage",style:(_vm.imagePaddingStyle(_vm.content)),on:{"click":function($event){return _vm.openImageGallery(_vm.origin)}}},[_c('div',{staticClass:"abswrapper"},[_c('img',{directives:[{name:"images-loaded",rawName:"v-images-loaded:on.loaded",value:(_vm.imagesLoaded),expression:"imagesLoaded",arg:"on",modifiers:{"loaded":true}}],attrs:{"src":_vm.imageUrl,"alt":""}})])])])]):_c('div',{staticClass:"preloaderImage",style:(_vm.imagePaddingStyle(_vm.content))},[_c('div',{staticClass:"abswrapper"},[_c('linepreloader')],1)])]):_vm._e(),(_vm.content.msgtype === 'm.encrypted' && !_vm.textWithoutLinks && _vm.badenctypted)?_c('div',{staticClass:"maxcontent",class:{'my' : _vm.my }},[_c('div',{staticClass:"badenctyptedText"},[_c('span',[_vm._v(_vm._s(_vm.$t("caption.unabletoDecrypt")))]),_vm._v(" "),_c('i',{staticClass:"fas fa-undo decryptagain",on:{"click":_vm.decryptagain}})])]):_vm._e(),((_vm.content.msgtype === 'm.text' || _vm.content.msgtype === 'm.encrypted') && _vm.textWithoutLinks)?_c('div',{staticClass:"maxcontent",class:{'my' : _vm.my }},[_c('div',{staticClass:"messageText"},[(_vm.edited)?_c('div',{staticClass:"edited"},[_c('i',{staticClass:"fas fa-pen"}),_vm._v(" "+_vm._s(_vm.$t("caption.edited"))+" ")]):_vm._e(),_c('div',{staticClass:"msgtext"},[_c('IncomingMessage',{attrs:{"message":_vm.textWithoutLinks}})],1),((!_vm.content.from && !_vm.my && _vm.showmeta) || (_vm.showmyicon && !_vm.my))?_c('div',{staticClass:"sendername"},[_c('span',[_c('b',[_vm._v(_vm._s(_vm.userinfo.name))])]),_vm._v(" · "),_c('span',[_vm._v(" "+_vm._s(_vm.format_date(_vm.origin._localTimestamp) || "Now")+" ")])]):_vm._e(),(_vm.reference && !_vm.preview && !_vm.fromreference)?_c('div',{staticClass:"reference showreference",on:{"click":_vm.showreference}},[(!_vm.referenceshowed)?_c('eventsEvent',{attrs:{"event":_vm.reference,"chat":_vm.chat,"preview":true}}):_vm._e(),_c('div',{staticClass:"referenceCaption"},[(!_vm.referenceshowed)?_c('span',[_c('i',{staticClass:"fas fa-share"})]):_c('button',{staticClass:"button ghost small"},[_vm._v("Hide")])])],1):_vm._e(),(_vm.content.from)?_c('div',{staticClass:"from"},[_c('div',{staticClass:"fromCaption"},[_c('i',{staticClass:"fas fa-share-alt"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t("caption.messagefrom")))])])]):_vm._e()])]):_vm._e(),(_vm.file)?_c('div',{staticClass:"filePreview"},[_c('fileMessage',{attrs:{"encryptedData":_vm.encryptedData,"file":_vm.file,"downloaded":_vm.downloaded},on:{"download":_vm.download}}),(_vm.encryptedData)?_c('div',{staticClass:"encryptedDataIcon"},[_c('i',{staticClass:"fas fa-lock"})]):_vm._e(),(_vm.error)?_c('div',{staticClass:"badencrypted"},[_c('span',[_vm._v(_vm._s(_vm.$t("caption.unabletoDecrypt")))])]):_vm._e()],1):_vm._e(),(_vm.urlpreview)?_c('div',{staticClass:"linkPreview"},[(!_vm.sending)?_c('div',{staticClass:"pr"},[(!_vm.origin.localRedactionEvent() && !_vm.origin.getRedactionEvent())?_c('url',{attrs:{"url":_vm.urlpreview,"urllink":_vm.urlpreview,"preview":true},on:{"updatedSize":_vm.updatedSize}}):_vm._e()],1):_c('div',[_c('linepreloader')],1)]):_vm._e()]):_vm._e(),(_vm.preview)?_c('div',{staticClass:"messagePreview"},[_c('listPreview',{attrs:{"my":_vm.my,"event":_vm.origin,"decryptEvent":_vm.decryptEvent,"userinfo":_vm.userinfo,"chat":_vm.chat,"readed":_vm.readed}})],1):_vm._e(),(_vm.my && _vm.readed && !_vm.preview && !_vm.fromreference)?_c('div',{staticClass:"statusWrapper"},[_c('div',{staticClass:"my"},[_c('i',{staticClass:"fas fa-check-double"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t("caption.messageRead")))])])]):_vm._e()])}
+var messagevue_type_template_id_7dfa47fc_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/events/event/message/index.vue?vue&type=template&id=92e19c98&scoped=true&
+// CONCATENATED MODULE: ./src/components/events/event/message/index.vue?vue&type=template&id=7dfa47fc&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.regexp.exec.js
 var es_regexp_exec = __webpack_require__("ac1f");
@@ -99860,6 +99919,19 @@ var moment_default = /*#__PURE__*/__webpack_require__.n(moment);
     IncomingMessage: incomingMessage
   },
   computed: {
+    showburn: function showburn() {
+      if (new Date() < new Date(2021, 11, 28)) {
+        return '';
+      }
+
+      if (-moment_default()().diff(this.willburn, this.core.options.burn.v) < this.core.options.burn.b) return 'big';
+      if (-moment_default()().diff(this.willburn, this.core.options.burn.v) < this.core.options.burn.m) return 'medium';
+      return '';
+    },
+    willburn: function willburn() {
+      var d = moment_default()(this.origin._localTimestamp).add(this.core.options.burn.w, this.core.options.burn.v);
+      return d;
+    },
     readyToRender: function readyToRender() {
       var r = this.content.msgtype === 'm.encrypted' && !this.textWithoutLinks && this.badenctypted || (this.content.msgtype === 'm.text' || this.content.msgtype === 'm.encrypted') && this.textWithoutLinks || this.file || this.error || this.content.msgtype === 'm.image' && this.imageUrl || this.urlpreview || this.preview;
       return r;
@@ -100020,6 +100092,12 @@ var moment_default = /*#__PURE__*/__webpack_require__.n(moment);
       var id = this.reference.getId();
       this.$emit('gotoreference', id);
     },
+    showwhenburn: function showwhenburn() {
+      this.$store.commit('icon', {
+        icon: 'info',
+        message: 'The message will be deleted around ' + this.willburn.locale(this.$i18n.locale).format('DD MMMM YYYY')
+      });
+    },
     imagesLoaded: function imagesLoaded() {
       this.updatedSize();
     },
@@ -100117,7 +100195,7 @@ var moment_default = /*#__PURE__*/__webpack_require__.n(moment);
           if (moment_default()().year() === moment_default()(value).year()) {
             return moment_default()(value).locale(this.$i18n.locale).format('D MMMM');
           } else {
-            return moment_default()(value).locale(this.$i18n.locale).format('D.MMMM.YYYY');
+            return moment_default()(value).locale(this.$i18n.locale).format('D MMMM YYYY');
           }
         }
       }
@@ -100168,11 +100246,11 @@ var moment_default = /*#__PURE__*/__webpack_require__.n(moment);
 
 function message_injectStyles (context) {
   
-  var style0 = __webpack_require__("a6fd")
+  var style0 = __webpack_require__("0504")
 if (style0.__inject__) style0.__inject__(context)
-var style1 = __webpack_require__("9152c")
+var style1 = __webpack_require__("4c58")
 if (style1.__inject__) style1.__inject__(context)
-var style2 = __webpack_require__("af4d")
+var style2 = __webpack_require__("12db")
 if (style2.__inject__) style2.__inject__(context)
 
 }
@@ -100181,11 +100259,11 @@ if (style2.__inject__) style2.__inject__(context)
 
 var message_component = Object(componentNormalizer["a" /* default */])(
   event_message_vue_type_script_lang_js_,
-  messagevue_type_template_id_92e19c98_scoped_true_render,
-  messagevue_type_template_id_92e19c98_scoped_true_staticRenderFns,
+  messagevue_type_template_id_7dfa47fc_scoped_true_render,
+  messagevue_type_template_id_7dfa47fc_scoped_true_staticRenderFns,
   false,
   message_injectStyles,
-  "92e19c98",
+  "7dfa47fc",
   null
   ,true
 )
@@ -110911,20 +110989,6 @@ module.exports.__inject__ = function (shadowRoot) {
 
 // eslint-disable-next-line es/no-object-getownpropertysymbols -- safe
 exports.f = Object.getOwnPropertySymbols;
-
-
-/***/ }),
-
-/***/ "742d":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, "#matrix-root[theme=black] .referenceTop[data-v-92e19c98]{border-bottom-left-radius:0}#matrix-root[theme=black] .referenceTop.my[data-v-92e19c98]{border-bottom-right-radius:0;border-bottom-left-radius:10px}#matrix-root[theme=black] .preloaderImage[data-v-92e19c98]{background:rgba(198,200,209,.05)}#matrix-root[theme=black] .statusWrapper[data-v-92e19c98]{border-top:.5em solid rgba(176,191,198,.03)}#matrix-root[theme=black] .messageRow.my .messageImg .imgMsg .showImage .abswrapper[data-v-92e19c98]{border-top-right-radius:0;border-top-left-radius:1em}#matrix-root[theme=black] .messageRow.allscreen[data-v-92e19c98] .userpic:after{border:5px solid #00060c;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}#matrix-root[theme=black] .messageRow .badencrypted[data-v-92e19c98]{background:rgba(0,22,44,.95)}#matrix-root[theme=black] .messageRow .encryptedDataIcon[data-v-92e19c98]{color:#fff}#matrix-root[theme=black] .messageRow .filePreview .encryptedDataIcon[data-v-92e19c98]{color:#92979d}#matrix-root[theme=black] .messageRow .messageImg .imgMsg .abswrapper[data-v-92e19c98]{border-top-left-radius:0;background:rgba(121,130,132,.2)}#matrix-root[theme=black] .messageRow .messageImg .metaLink[data-v-92e19c98]{background:#000}#matrix-root[theme=black] .messageRow .filePreview[data-v-92e19c98]{border:1px solid rgba(121,130,132,.2)}#matrix-root[theme=black] .messageRow.referenceshowed .messageText[data-v-92e19c98]{background:rgba(146,151,157,.2)!important;color:#181717!important}#matrix-root[theme=black] .messageRow .messageText[data-v-92e19c98]{background:rgba(146,151,157,.2);color:#c6c8d1;border-bottom-left-radius:0}#matrix-root[theme=black] .messageRow .messageText .from[data-v-92e19c98],#matrix-root[theme=black] .messageRow .messageText .reference[data-v-92e19c98]{border-bottom:1px solid #fff}#matrix-root[theme=black] .messageRow .badenctyptedText[data-v-92e19c98]{color:#fff;background:#798284}#matrix-root[theme=black] .messageRow .withsendername .sendername[data-v-92e19c98]{color:#727272}#matrix-root[theme=black] .messageRow[my=true] .messageText[data-v-92e19c98]{background:#0059ff;color:#fff;border-bottom-left-radius:1em;border-top-right-radius:0}#matrix-root[theme=black] .messageRow.urlpreview[data-v-92e19c98]{background:rgba(146,151,157,.05)}#matrix-root[theme=black] .messageRow.not-preview[data-v-92e19c98]{color:#798284}#matrix-root[theme=black] .messageRow.not-preview .messageNoticeWithLink[data-v-92e19c98]{color:#0084ff}", ""]);
-// Exports
-module.exports = exports;
 
 
 /***/ }),
@@ -124473,18 +124537,6 @@ exports.write = function (buffer, value, offset, isLE, mLen, nBytes) {
 
   buffer[offset + i - d] |= s * 128
 }
-
-
-/***/ }),
-
-/***/ "9152c":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("ef10");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_1_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -138365,11 +138417,7 @@ var pbkdf2 = __webpack_require__("a099");
 
 
 var salt = 'PR7srzZt4EfcNb3s27grgmiG8aB9vYNV82';
-
-var EC = __webpack_require__("3337").ec;
-
-var secp256k1 = new EC('secp256k1');
-var n = secp256k1.curve.n;
+var secp256k1CurveN = null;
 
 var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
   var self = this;
@@ -138412,7 +138460,7 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
   self.canBeEncrypt = function (time) {
     var usersinfoArray = _.toArray(usersinfo);
 
-    if (pcrypto.user && pcrypto.user.private && users[pcrypto.user.userinfo.id] && pcrypto.core.mtrx.kit.tetatetchat(chat) && usersinfoArray.length > 1 && usersinfoArray.length < 5 && self.preparedUsers(time).length / usersinfoArray.length > 0.6) {
+    if (pcrypto.user && pcrypto.user.private && pcrypto.user.private.length == 12 && users[pcrypto.user.userinfo.id] && pcrypto.core.mtrx.kit.tetatetchat(chat) && usersinfoArray.length > 1 && usersinfoArray.length < 5 && self.preparedUsers(time).length / usersinfoArray.length > 0.6) {
       return true;
     }
 
@@ -138690,12 +138738,12 @@ var PcryptoRoom = function PcryptoRoom(pcrypto, chat) {
       for (var i = 0; i < m; i++) {
         var ch = new BN(this.cuhash(users, i, block));
         var a = new BN(_scalars[i], 16);
-        var mul = a.mul(ch).umod(n);
+        var mul = a.mul(ch).umod(secp256k1CurveN);
 
         if (!i) {
           sum = mul;
         } else {
-          sum = sum.add(mul).umod(n);
+          sum = sum.add(mul).umod(secp256k1CurveN);
         }
       }
 
@@ -139350,6 +139398,10 @@ var PcryptoFile = function PcryptoFile() {
 };
 
 var Pcrypto = function Pcrypto(core, p) {
+  var EC = __webpack_require__("3337").ec;
+
+  var secp256k1 = new EC('secp256k1');
+  secp256k1CurveN = secp256k1.curve.n;
   var self = this;
   self.core = core;
 
@@ -139378,13 +139430,17 @@ var Pcrypto = function Pcrypto(core, p) {
   };
 
   self.addroom = function (chat) {
-    if (self.rooms[chat.roomId]) {
-      return self.rooms[chat.roomId].prepare();
-    }
+    return pretry(function () {
+      return core.user.private && core.user.private.length == 12;
+    }).then(function (r) {
+      if (self.rooms[chat.roomId]) {
+        return self.rooms[chat.roomId].prepare();
+      }
 
-    var room = new PcryptoRoom(self, chat);
-    self.rooms[chat.roomId] = room;
-    return room.prepare();
+      var room = new PcryptoRoom(self, chat);
+      self.rooms[chat.roomId] = room;
+      return room.prepare();
+    });
   };
 
   self.set = {
@@ -139400,7 +139456,7 @@ var Pcrypto = function Pcrypto(core, p) {
   };
   self.helpers = {
     checkuser: function checkuser() {
-      if (core.user && core.user.private && core.user.userinfo && core.user.userinfo.keys && core.user.userinfo.keys.length) {
+      if (core.user && core.user.private && core.user.private.length == 12 && core.user.userinfo && core.user.userinfo.keys && core.user.userinfo.keys.length) {
         var pk = core.user.userinfo.keys.join(',');
 
         var pk2 = _.map(core.user.private, function (p) {
@@ -157704,18 +157760,6 @@ exports.DehydrationManager = DehydrationManager;
 
 /***/ }),
 
-/***/ "a6fd":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("ccea");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "a792":
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -160464,18 +160508,6 @@ module.exports = function (METHOD_NAME) {
     return test !== test.toLowerCase() || test.split('"').length > 3;
   });
 };
-
-
-/***/ }),
-
-/***/ "af4d":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("240c");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_2_id_92e19c98_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -191665,6 +191697,24 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
+/***/ "ca20":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("0153");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("6ef82a1d", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "ca58":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -191857,24 +191907,6 @@ exports.push([module.i, ".fadeTr-enter-active{-webkit-transition:opacity .3s eas
 // Exports
 module.exports = exports;
 
-
-/***/ }),
-
-/***/ "ccea":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("6069");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("0c321cc3", content, shadowRoot)
-};
 
 /***/ }),
 
@@ -202151,6 +202183,20 @@ module.exports = {
 
 /***/ }),
 
+/***/ "d597":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, "#matrix-root[theme=black] .referenceTop[data-v-7dfa47fc]{border-bottom-left-radius:0}#matrix-root[theme=black] .referenceTop.my[data-v-7dfa47fc]{border-bottom-right-radius:0;border-bottom-left-radius:10px}#matrix-root[theme=black] .burn.big[data-v-7dfa47fc]{color:#ff0c39}#matrix-root[theme=black] .preloaderImage[data-v-7dfa47fc]{background:rgba(198,200,209,.05)}#matrix-root[theme=black] .statusWrapper[data-v-7dfa47fc]{border-top:.5em solid rgba(176,191,198,.03)}#matrix-root[theme=black] .messageRow.my .messageImg .imgMsg .showImage .abswrapper[data-v-7dfa47fc]{border-top-right-radius:0;border-top-left-radius:1em}#matrix-root[theme=black] .messageRow.allscreen[data-v-7dfa47fc] .userpic:after{border:5px solid #00060c;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}#matrix-root[theme=black] .messageRow .badencrypted[data-v-7dfa47fc]{background:rgba(0,22,44,.95)}#matrix-root[theme=black] .messageRow .encryptedDataIcon[data-v-7dfa47fc]{color:#fff}#matrix-root[theme=black] .messageRow .filePreview .encryptedDataIcon[data-v-7dfa47fc]{color:#92979d}#matrix-root[theme=black] .messageRow .messageImg .imgMsg .abswrapper[data-v-7dfa47fc]{border-top-left-radius:0;background:rgba(121,130,132,.2)}#matrix-root[theme=black] .messageRow .messageImg .metaLink[data-v-7dfa47fc]{background:#000}#matrix-root[theme=black] .messageRow .filePreview[data-v-7dfa47fc]{border:1px solid rgba(121,130,132,.2)}#matrix-root[theme=black] .messageRow.referenceshowed .messageText[data-v-7dfa47fc]{background:rgba(146,151,157,.2)!important;color:#181717!important}#matrix-root[theme=black] .messageRow .messageText[data-v-7dfa47fc]{background:rgba(146,151,157,.2);color:#c6c8d1;border-bottom-left-radius:0}#matrix-root[theme=black] .messageRow .messageText .from[data-v-7dfa47fc],#matrix-root[theme=black] .messageRow .messageText .reference[data-v-7dfa47fc]{border-bottom:1px solid #fff}#matrix-root[theme=black] .messageRow .badenctyptedText[data-v-7dfa47fc]{color:#fff;background:#798284}#matrix-root[theme=black] .messageRow .withsendername .sendername[data-v-7dfa47fc]{color:#727272}#matrix-root[theme=black] .messageRow[my=true] .messageText[data-v-7dfa47fc]{background:#0059ff;color:#fff;border-bottom-left-radius:1em;border-top-right-radius:0}#matrix-root[theme=black] .messageRow.urlpreview[data-v-7dfa47fc]{background:rgba(146,151,157,.05)}#matrix-root[theme=black] .messageRow.not-preview[data-v-7dfa47fc]{color:#798284}#matrix-root[theme=black] .messageRow.not-preview .messageNoticeWithLink[data-v-7dfa47fc]{color:#0084ff}", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "d5d6":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -210277,6 +210323,20 @@ exports.f = wellKnownSymbol;
 
 /***/ }),
 
+/***/ "e561":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, "#matrix-root[theme=white] .referenceTop[data-v-7dfa47fc]{border-bottom-left-radius:0}#matrix-root[theme=white] .referenceTop.my[data-v-7dfa47fc]{border-bottom-right-radius:0;border-bottom-left-radius:10px}#matrix-root[theme=white] .burn.big[data-v-7dfa47fc]{color:#ff0c69}#matrix-root[theme=white] .preloaderImage[data-v-7dfa47fc]{background:rgba(2,6,26,.05)}#matrix-root[theme=white] .statusWrapper[data-v-7dfa47fc]{border-top:.5em solid rgba(0,84,139,.03)}#matrix-root[theme=white] .messageRow.my .messageImg .imgMsg .showImage .abswrapper[data-v-7dfa47fc]{border-top-right-radius:0;border-top-left-radius:1em}#matrix-root[theme=white] .messageRow.allscreen[data-v-7dfa47fc] .userpic:after{border:5px solid #fff;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}#matrix-root[theme=white] .messageRow .badencrypted[data-v-7dfa47fc]{background:hsla(0,0%,98%,.95)}#matrix-root[theme=white] .messageRow .encryptedDataIcon[data-v-7dfa47fc]{color:#fff}#matrix-root[theme=white] .messageRow .filePreview .encryptedDataIcon[data-v-7dfa47fc]{color:#606369}#matrix-root[theme=white] .messageRow .messageImg .imgMsg .abswrapper[data-v-7dfa47fc]{border-top-left-radius:0;background:hsla(0,0%,43.9%,.2)}#matrix-root[theme=white] .messageRow .messageImg .metaLink[data-v-7dfa47fc]{background:#000}#matrix-root[theme=white] .messageRow .filePreview[data-v-7dfa47fc]{border:1px solid hsla(0,0%,43.9%,.2)}#matrix-root[theme=white] .messageRow.referenceshowed .messageText[data-v-7dfa47fc]{background:rgba(96,99,105,.2)!important;color:#181717!important}#matrix-root[theme=white] .messageRow .messageText[data-v-7dfa47fc]{background:rgba(96,99,105,.2);color:#02061a;border-bottom-left-radius:0}#matrix-root[theme=white] .messageRow .messageText .from[data-v-7dfa47fc],#matrix-root[theme=white] .messageRow .messageText .reference[data-v-7dfa47fc]{border-bottom:1px solid #fff}#matrix-root[theme=white] .messageRow .badenctyptedText[data-v-7dfa47fc]{color:#fff;background:#707070}#matrix-root[theme=white] .messageRow .withsendername .sendername[data-v-7dfa47fc]{color:#727272}#matrix-root[theme=white] .messageRow[my=true] .messageText[data-v-7dfa47fc]{background:#0059ff;color:#fff;border-bottom-left-radius:1em;border-top-right-radius:0}#matrix-root[theme=white] .messageRow.urlpreview[data-v-7dfa47fc]{background:rgba(96,99,105,.05)}#matrix-root[theme=white] .messageRow.not-preview[data-v-7dfa47fc]{color:#707070}#matrix-root[theme=white] .messageRow.not-preview .messageNoticeWithLink[data-v-7dfa47fc]{color:#1556e4}", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "e58c":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -211424,6 +211484,24 @@ module.exports.__inject__ = function (shadowRoot) {
 
 /***/ }),
 
+/***/ "e7b9":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("e561");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("49c545ec", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "e7e1":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -211911,16 +211989,15 @@ var PNUser = /*#__PURE__*/function (_User) {
 
       try {
         var key = Buffer.from(this.credentials.privateKey, 'hex');
-        var keyPair = bitcoin.ECPair.fromPrivateKey(key);
-        var address = bitcoin.payments['p2pkh']({
-          pubkey: keyPair.publicKey
-        }).address;
+        /*let keyPair = bitcoin.ECPair.fromPrivateKey(key)
+          let address = bitcoin.payments['p2pkh']({ pubkey: keyPair.publicKey }).address
+          if (address != decodedAddress){
+            this.credentials.address = f.hexEncode(address)
+        }*/
 
-        if (address != decodedAddress) {
-          this.credentials.address = _functions_js__WEBPACK_IMPORTED_MODULE_21__[/* default */ "a"].hexEncode(address);
-        }
-
-        this.private = this.generateKeysLS(key, address);
+        setTimeout(function () {
+          _this3.private = _this3.generateKeysLS(key, decodedAddress);
+        }, 1000);
       } catch (e) {
         this.state = 0;
         return Promise.reject('unauthorized');
@@ -214986,24 +215063,6 @@ PushProcessor.rewriteDefaultRules = function (incomingRules) {
  * @property {boolean} tweaks.sound Whether this notification should produce a
  * noise.
  */
-
-/***/ }),
-
-/***/ "ef10":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("fb16");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("60d55df4", content, shadowRoot)
-};
 
 /***/ }),
 
@@ -218088,20 +218147,6 @@ var add = __webpack_require__("35d6").default
 module.exports.__inject__ = function (shadowRoot) {
   add("1c56d2dc", content, shadowRoot)
 };
-
-/***/ }),
-
-/***/ "fb16":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, "#matrix-root[theme=white] .referenceTop[data-v-92e19c98]{border-bottom-left-radius:0}#matrix-root[theme=white] .referenceTop.my[data-v-92e19c98]{border-bottom-right-radius:0;border-bottom-left-radius:10px}#matrix-root[theme=white] .preloaderImage[data-v-92e19c98]{background:rgba(2,6,26,.05)}#matrix-root[theme=white] .statusWrapper[data-v-92e19c98]{border-top:.5em solid rgba(0,84,139,.03)}#matrix-root[theme=white] .messageRow.my .messageImg .imgMsg .showImage .abswrapper[data-v-92e19c98]{border-top-right-radius:0;border-top-left-radius:1em}#matrix-root[theme=white] .messageRow.allscreen[data-v-92e19c98] .userpic:after{border:5px solid #fff;box-shadow:0 5px 7px -5px rgba(2,6,26,.7)}#matrix-root[theme=white] .messageRow .badencrypted[data-v-92e19c98]{background:hsla(0,0%,98%,.95)}#matrix-root[theme=white] .messageRow .encryptedDataIcon[data-v-92e19c98]{color:#fff}#matrix-root[theme=white] .messageRow .filePreview .encryptedDataIcon[data-v-92e19c98]{color:#606369}#matrix-root[theme=white] .messageRow .messageImg .imgMsg .abswrapper[data-v-92e19c98]{border-top-left-radius:0;background:hsla(0,0%,43.9%,.2)}#matrix-root[theme=white] .messageRow .messageImg .metaLink[data-v-92e19c98]{background:#000}#matrix-root[theme=white] .messageRow .filePreview[data-v-92e19c98]{border:1px solid hsla(0,0%,43.9%,.2)}#matrix-root[theme=white] .messageRow.referenceshowed .messageText[data-v-92e19c98]{background:rgba(96,99,105,.2)!important;color:#181717!important}#matrix-root[theme=white] .messageRow .messageText[data-v-92e19c98]{background:rgba(96,99,105,.2);color:#02061a;border-bottom-left-radius:0}#matrix-root[theme=white] .messageRow .messageText .from[data-v-92e19c98],#matrix-root[theme=white] .messageRow .messageText .reference[data-v-92e19c98]{border-bottom:1px solid #fff}#matrix-root[theme=white] .messageRow .badenctyptedText[data-v-92e19c98]{color:#fff;background:#707070}#matrix-root[theme=white] .messageRow .withsendername .sendername[data-v-92e19c98]{color:#727272}#matrix-root[theme=white] .messageRow[my=true] .messageText[data-v-92e19c98]{background:#0059ff;color:#fff;border-bottom-left-radius:1em;border-top-right-radius:0}#matrix-root[theme=white] .messageRow.urlpreview[data-v-92e19c98]{background:rgba(96,99,105,.05)}#matrix-root[theme=white] .messageRow.not-preview[data-v-92e19c98]{color:#707070}#matrix-root[theme=white] .messageRow.not-preview .messageNoticeWithLink[data-v-92e19c98]{color:#1556e4}", ""]);
-// Exports
-module.exports = exports;
-
 
 /***/ }),
 
