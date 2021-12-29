@@ -92228,8 +92228,8 @@ var application_Core = /*#__PURE__*/function () {
     p.mtrx.baseUrl = 'https://' + p.domain;
 
     if (p.mtrx.baseUrl == 'https://vamily.ru') {
-      p.mtrx.baseUrl = 'http://vamily.ru:5009';
-      p.domain = 'vamily.ru:5009';
+      /* p.mtrx.baseUrl = 'http://vamily.ru:5009'
+       p.domain = 'vamily.ru:5009'*/
       this.options.burn = {
         v: 'minutes',
         w: 120,
