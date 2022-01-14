@@ -75730,7 +75730,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       });
       this.client.on("Room.timeline", function (message, member) {
         if (!_this6.chatsready) return;
-        console.log("timeline");
         if (!message.event.content) return;
 
         if (message.event.content.msgtype === 'm.file') {
@@ -75748,8 +75747,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         _this6.core.store.dispatch('TYPING_EVENT', member);
       });
       this.client.on('sync', function (state, prevState, res) {
-        console.log("SYNC!!!");
-
         if (state === 'PREPARED') {
           _this6.setready();
         }
@@ -76398,7 +76395,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
 
       if (lastsounddate) {
         lastsounddate = new Date(lastsounddate);
-        console.log(functions["a" /* default */].date.addseconds(lastsounddate, 10) > new Date(), lastsounddate);
 
         if (functions["a" /* default */].date.addseconds(lastsounddate, 10) > new Date()) {
           return;
@@ -76465,8 +76461,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
         if (r) return;
 
         if (!_this2.core.mtrx.me(_event.getSender()) && _event.getSender() && _event.getSender() !== _this2.core.mtrx.client.credentials.userId) {
-          console.log("get usersInfo");
-
           _this2.core.user.usersInfo([functions["a" /* default */].getmatrixid(_event.getSender())]).then(function (info) {
             if (info && info[0]) {
               _this2.message(_event, info[0], chat);
@@ -76912,7 +76906,6 @@ var application_Core = /*#__PURE__*/function () {
         if (functions["a" /* default */].deep(_this.user, 'userinfo.name')) _this.mtrx.client.setDisplayName(functions["a" /* default */].deep(_this.user, 'userinfo.name'));
         return Promise.resolve();
       }).catch(function (e) {
-        console.error(e);
         _this.loading = false;
 
         if (e == 'unauthorized' || e == 'unknown') {
