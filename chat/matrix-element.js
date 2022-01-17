@@ -120641,85 +120641,97 @@ exports.f = DESCRIPTORS ? $defineProperty : function defineProperty(O, P, Attrib
 /* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__("e6cf");
 /* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__("4de4");
-/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("e260");
-/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("ddb0");
-/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__("d81d");
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__("7db0");
-/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8__);
-/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__("5cc6");
-/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_9__);
-/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__("9a8c");
-/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_10__);
-/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__("a975");
-/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_11__);
-/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__("735e");
-/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_12__);
-/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__("c1ac");
-/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_13__);
-/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__("d139");
-/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_14__);
-/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__("3a7b");
-/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_15__);
-/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__("d5d6");
-/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_16__);
-/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__("82f8");
-/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_17___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_17__);
-/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__("e91f");
-/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_18___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_18__);
-/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__("60bd");
-/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_19__);
-/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__("5f96");
-/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_20__);
-/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__("3280");
-/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_21___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_21__);
-/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__("3fcc");
-/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_22___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_22__);
-/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__("ca91");
-/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_23___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_23__);
-/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__("25a1");
-/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_24___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_24__);
-/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__("cd26");
-/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_25___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_25__);
-/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__("3c5d");
-/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_26___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_26__);
-/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__("2954");
-/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_27___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_27__);
-/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__("649e");
-/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_28___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_28__);
-/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__("219c");
-/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_29___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_29__);
-/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__("170b");
-/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_30___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_30__);
-/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__("b39a");
-/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_31___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_31__);
-/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__("72f7");
-/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_32___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_32__);
-/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__("99af");
-/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_33___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_33__);
-/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__("25f0");
-/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_34___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_34__);
-/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__("a15b");
-/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_35___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_35__);
-/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__("a79d");
-/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_36___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_36__);
-/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__("b0c0");
-/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_37___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_37__);
-/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__("ac1f");
-/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_38___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_38__);
-/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__("5319");
-/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_39___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_39__);
-/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__("fb2c");
-/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_40___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_40__);
-/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__("3ca3");
-/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_41___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_41__);
-/* harmony import */ var _application_functions__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__("3139");
-/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__("3db6");
-/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_43___default = /*#__PURE__*/__webpack_require__.n(miscreant__WEBPACK_IMPORTED_MODULE_43__);
+/* harmony import */ var core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__("b64b");
+/* harmony import */ var core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("4de4");
+/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("caad");
+/* harmony import */ var core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__("2532");
+/* harmony import */ var core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__("159b");
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__("99af");
+/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_9__);
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__("e260");
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_10__);
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__("ddb0");
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_11__);
+/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__("d81d");
+/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_12__);
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__("7db0");
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_13__);
+/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__("5cc6");
+/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_14__);
+/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__("9a8c");
+/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_15__);
+/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__("a975");
+/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_16__);
+/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__("735e");
+/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_17___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_17__);
+/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__("c1ac");
+/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_18___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_18__);
+/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__("d139");
+/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_19__);
+/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__("3a7b");
+/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_20__);
+/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__("d5d6");
+/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_21___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_21__);
+/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__("82f8");
+/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_22___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_22__);
+/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__("e91f");
+/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_23___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_23__);
+/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__("60bd");
+/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_24___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_24__);
+/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__("5f96");
+/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_25___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_25__);
+/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__("3280");
+/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_26___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_26__);
+/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__("3fcc");
+/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_27___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_27__);
+/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__("ca91");
+/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_28___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_28__);
+/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__("25a1");
+/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_29___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_29__);
+/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__("cd26");
+/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_30___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_30__);
+/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__("3c5d");
+/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_31___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_31__);
+/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__("2954");
+/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_32___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_32__);
+/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__("649e");
+/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_33___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_33__);
+/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__("219c");
+/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_34___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_34__);
+/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__("170b");
+/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_35___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_35__);
+/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__("b39a");
+/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_36___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_36__);
+/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__("72f7");
+/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_37___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_37__);
+/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__("25f0");
+/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_38___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_38__);
+/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__("a15b");
+/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_39___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_39__);
+/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__("a79d");
+/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_40___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_40__);
+/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__("b0c0");
+/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_41___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_41__);
+/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__("ac1f");
+/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_42___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_42__);
+/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__("5319");
+/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_43___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_43__);
+/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__("fb2c");
+/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_44___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_44__);
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__("3ca3");
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_45___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_45__);
+/* harmony import */ var _application_functions__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__("3139");
+/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__("3db6");
+/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_47___default = /*#__PURE__*/__webpack_require__.n(miscreant__WEBPACK_IMPORTED_MODULE_47__);
+
+
+
+
 
 
 
@@ -120789,10 +120801,9 @@ var secp256k1CurveN = null;
  */
 
 var PcryptoStorage = function PcryptoStorage(storageName, version) {
-  var db;
   /** Set this flag to TRUE if debug logs needed */
-
   var DebugFlag = false;
+  var DebugForceLocalStorage = false;
 
   var debugLog = function debugLog() {};
 
@@ -120805,34 +120816,6 @@ var PcryptoStorage = function PcryptoStorage(storageName, version) {
   var SecondsInHour = 60 * 60;
   var SecondsInDay = SecondsInHour * 24;
   var SecondsInMonth = SecondsInDay * 30;
-  var openRequest = indexedDB.open(storageName, version);
-
-  openRequest.onupgradeneeded = function (e) {
-    var db = openRequest.result;
-    var isVersionChanged = e.oldVersion !== e.newVersion;
-    var didExistBefore = e.oldVersion === 0;
-    /**
-     * If PCryptoStorage version is changed,
-     * then ObjectStore could be removed.
-     */
-
-    if (isVersionChanged && !didExistBefore) {
-      if (!db.objectStoreNames.contains('items')) {
-        db.deleteObjectStore('items');
-      }
-    }
-    /**
-     * Here PCryptoStorage creates ObjectStore
-     * needed to function correctly.
-     */
-
-
-    if (!db.objectStoreNames.contains('items')) {
-      db.createObjectStore('items', {
-        keyPath: 'id'
-      });
-    }
-  };
   /**
    * Function generates UNIX timestamp
    * floored to current hour.
@@ -120840,185 +120823,378 @@ var PcryptoStorage = function PcryptoStorage(storageName, version) {
    * @return {number}
    */
 
-
   function getHourUnixtime() {
     var dateNow = Math.floor(Date.now() / 1000);
     var hourUnix = dateNow - dateNow % SecondsInHour;
     return hourUnix;
   }
   /**
-   * Function removes items cached
-   * 30 days ago
+   * Using IndexedDB initializer
+   * if it is supported.
    */
 
 
-  function clearOldItems() {
-    var timeFromCurrent = getHourUnixtime() - SecondsInMonth;
-    var transaction = db.transaction('items', 'readwrite');
-    var items = transaction.objectStore('items');
-    var req = items.openCursor();
+  function initIndexedDb() {
+    var db;
+    var openRequest = indexedDB.open(storageName, version);
 
-    req.onsuccess = function (data) {
-      var cursor = data.target.result;
+    openRequest.onupgradeneeded = function (e) {
+      var db = openRequest.result;
+      var isVersionChanged = e.oldVersion !== e.newVersion;
+      var didExistBefore = e.oldVersion === 0;
+      /**
+       * If PCryptoStorage version is changed,
+       * then ObjectStore could be removed.
+       */
 
-      if (cursor) {
-        if (timeFromCurrent >= cursor.value.cachedAt) {
-          debugLog('PCryptoStorage CLEAR OUTDATED log', data);
-          cursor.delete();
+      if (isVersionChanged && !didExistBefore) {
+        if (!db.objectStoreNames.contains('items')) {
+          db.deleteObjectStore('items');
+        }
+      }
+      /**
+       * Here PCryptoStorage creates ObjectStore
+       * needed to function correctly.
+       */
+
+
+      if (!db.objectStoreNames.contains('items')) {
+        db.createObjectStore('items', {
+          keyPath: 'id'
+        });
+      }
+    };
+    /**
+     * Function removes items cached
+     * in IndexedDB 30 days ago
+     */
+
+
+    function clearOldItems() {
+      var timeFromCurrent = getHourUnixtime() - SecondsInMonth;
+      var transaction = db.transaction('items', 'readwrite');
+      var items = transaction.objectStore('items');
+      var req = items.openCursor();
+
+      req.onsuccess = function (data) {
+        var cursor = data.target.result;
+
+        if (cursor) {
+          if (timeFromCurrent >= cursor.value.cachedAt) {
+            debugLog('PCryptoStorage CLEAR OUTDATED log', data);
+            cursor.delete();
+          }
+
+          cursor.continue();
+        }
+      };
+
+      req.onerror = function (data) {
+        debugLog('PCryptoStorage CLEAR OUTDATED error', data);
+      };
+    }
+    /**
+     * Function opens IDBDatabase transaction.
+     *
+     * @param {string} name - Name of IDBDatabase store
+     * @param {boolean} writeMode - Enable write mode
+     *
+     * @return {IDBTransaction}
+     */
+
+
+    function openTransaction(name) {
+      var writeMode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+      var transaction = db.transaction('items', 'readwrite');
+
+      transaction.onsuccess = function (data) {
+        debugLog('PCryptoStorage TRANSACTION finished', data);
+      };
+
+      transaction.onabort = function (data) {
+        debugLog('PCryptoStorage TRANSACTION abort', data.target.error);
+      };
+
+      transaction.onerror = function (data) {
+        debugLog('PCryptoStorage TRANSACTION error', data.target.error);
+      };
+
+      return transaction;
+    }
+
+    var instanceFunctions = {
+      clear: function clear(itemId) {
+        debugLog('PCryptoStorage clearing', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items', true);
+          var items = transaction.objectStore('items');
+          var req = items.delete(itemId);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage CLEAR log', data);
+            resolve(true);
+          };
+
+          req.onerror = function (data) {
+            debugLog('PCryptoStorage CLEAR error', data.target.error);
+            reject(data.target.error);
+          };
         }
 
-        cursor.continue();
+        return new Promise(executor);
+      },
+      set: function set(itemId, message) {
+        debugLog('PCryptoStorage writing', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items', true);
+          var items = transaction.objectStore('items');
+          var unixtime = getHourUnixtime();
+          var item = {
+            id: itemId,
+            message: message,
+            cachedAt: unixtime
+          };
+          /**
+           * FIXME: It is not the best practice to use
+           *        here put() instead of add(), but it
+           *        solves vue.js repeating decryption
+           *        requests as it doesn't throw Error
+           *        on data update...
+           */
+
+          var req = items.put(item);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage SET log', data);
+            resolve(true);
+          };
+
+          req.onerror = function (data) {
+            debugLog('PCryptoStorage SET error', data.target.error);
+            reject(data.target.error);
+          };
+        }
+
+        return new Promise(executor);
+      },
+      get: function get(itemId) {
+        debugLog('PCryptoStorage reading', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items');
+          var items = transaction.objectStore('items');
+          var req = items.get(itemId);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage GET log', data, req.result);
+
+            if (!req.result) {
+              reject('Data does not exist');
+              return;
+            }
+
+            var foundMessage = ('message' in req.result);
+
+            if (!foundMessage) {
+              reject('Message property does not exist');
+              return;
+            }
+
+            resolve(req.result.message);
+          };
+
+          req.onerror = function (data) {
+            console.log('PCryptoStorage GET error', data);
+            reject(data.target.error);
+          };
+        }
+
+        return new Promise(executor);
       }
     };
 
-    req.onerror = function (data) {
-      debugLog('PCryptoStorage CLEAR OUTDATED error', data);
-    };
+    function executor(resolve, reject) {
+      openRequest.onerror = function (err) {
+        debugLog('PCryptoStorage error occurred:', err);
+        reject('PCryptoStorage error initiating IndexedDB');
+      };
+
+      openRequest.onsuccess = function () {
+        db = openRequest.result;
+        clearOldItems();
+        resolve(instanceFunctions);
+      };
+    }
+
+    return new Promise(executor);
   }
   /**
-   * Function opens IDBDatabase transaction.
-   *
-   * @param {string} name - Name of IDBDatabase store
-   * @param {boolean} writeMode - Enable write mode
-   *
-   * @return {IDBTransaction}
+   * Using LocalStorage initializer
+   * if IndexedDB is not supported.
    */
 
 
-  function openTransaction(name) {
-    var writeMode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
-    var transaction = db.transaction('items', 'readwrite');
+  function initLocalStorage() {
+    /**
+     * Function removes items cached
+     * in LocalStorage 7 days ago
+     */
+    function clearOldItems() {
+      var timeFromCurrent = getHourUnixtime() - SecondsInDay * 7;
+      var k = Object.keys(localStorage);
+      var msgItems = k.filter(function (item) {
+        return item.includes(storageName);
+      });
+      msgItems.forEach(function (msgItem) {
+        var msg = JSON.parse(localStorage[msgItem]);
+        console.log(msg);
 
-    transaction.onsuccess = function (data) {
-      debugLog('PCryptoStorage TRANSACTION finished', data);
-    };
-
-    transaction.onabort = function (data) {
-      debugLog('PCryptoStorage TRANSACTION abort', data.target.error);
-    };
-
-    transaction.onerror = function (data) {
-      debugLog('PCryptoStorage TRANSACTION error', data.target.error);
-    };
-
-    return transaction;
-  }
-
-  var instanceFunctions = {
-    clear: function clear(itemId) {
-      debugLog('PCryptoStorage clearing', itemId);
-
-      function executor(resolve, reject) {
-        var transaction = openTransaction('items', true);
-        var items = transaction.objectStore('items');
-        var req = items.delete(itemId);
-
-        req.onsuccess = function (data) {
-          debugLog('PCryptoStorage CLEAR log', data);
-          resolve(true);
-        };
-
-        req.onerror = function (data) {
-          debugLog('PCryptoStorage CLEAR error', data.target.error);
-          reject(data.target.error);
-        };
-      }
-
-      return new Promise(executor);
-    },
-    set: function set(itemId, message) {
-      debugLog('PCryptoStorage writing', itemId);
-
-      function executor(resolve, reject) {
-        var transaction = openTransaction('items', true);
-        var items = transaction.objectStore('items');
-        var unixtime = getHourUnixtime();
-        var item = {
-          id: itemId,
-          message: message,
-          cachedAt: unixtime
-        };
-        /**
-         * FIXME: It is not the best practice to use
-         *        here put() instead of add(), but it
-         *        solves vue.js repeating decryption
-         *        requests as it doesn't throw Error
-         *        on data update...
-         */
-
-        var req = items.put(item);
-
-        req.onsuccess = function (data) {
-          debugLog('PCryptoStorage SET log', data);
-          resolve(true);
-        };
-
-        req.onerror = function (data) {
-          debugLog('PCryptoStorage SET error', data.target.error);
-          reject(data.target.error);
-        };
-      }
-
-      return new Promise(executor);
-    },
-    get: function get(itemId) {
-      debugLog('PCryptoStorage reading', itemId);
-
-      function executor(resolve, reject) {
-        var transaction = openTransaction('items');
-        var items = transaction.objectStore('items');
-        var req = items.get(itemId);
-
-        req.onsuccess = function (data) {
-          debugLog('PCryptoStorage GET log', data, req.result);
-
-          if (!req.result) {
-            reject('Data does not exist');
-            return;
-          }
-
-          var foundMessage = ('message' in req.result);
-
-          if (!foundMessage) {
-            reject('Message property does not exist');
-            return;
-          }
-
-          resolve(req.result.message);
-        };
-
-        req.onerror = function (data) {
-          console.log('PCryptoStorage GET error', data);
-          reject(data.target.error);
-        };
-      }
-
-      return new Promise(executor);
+        if (timeFromCurrent >= msg.cachedAt) {
+          console.log('PCryptoStorage CLEAR OUTDATED log', msg);
+          delete localStorage[msgItem];
+        }
+      });
     }
-  };
 
-  function executor(resolve, reject) {
-    openRequest.onerror = function (err) {
-      debugLog('PCryptoStorage error occurred:', err);
-      reject('PCryptoStorage error initiating IndexedDB');
-    };
+    var instanceFunctions = {
+      clear: function () {
+        var _clear = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee(itemId) {
+          var itemName, isItemSet, foundMessage;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee$(_context) {
+            while (1) {
+              switch (_context.prev = _context.next) {
+                case 0:
+                  debugLog('PCryptoStorage clearing localstorage', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  isItemSet = itemName in localStorage;
 
-    openRequest.onsuccess = function () {
-      db = openRequest.result;
-      clearOldItems();
-      resolve(instanceFunctions);
+                  if (isItemSet) {
+                    _context.next = 5;
+                    break;
+                  }
+
+                  throw Error('Data does not exist');
+
+                case 5:
+                  foundMessage = 'message' in localStorage[itemName];
+
+                  if (foundMessage) {
+                    _context.next = 8;
+                    break;
+                  }
+
+                  throw Error('Message property does not exist');
+
+                case 8:
+                  delete localStorage[itemName];
+                  return _context.abrupt("return", new Promise(executor));
+
+                case 10:
+                case "end":
+                  return _context.stop();
+              }
+            }
+          }, _callee);
+        }));
+
+        function clear(_x) {
+          return _clear.apply(this, arguments);
+        }
+
+        return clear;
+      }(),
+      set: function () {
+        var _set = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee2(itemId, message) {
+          var itemName, unixtime, item;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee2$(_context2) {
+            while (1) {
+              switch (_context2.prev = _context2.next) {
+                case 0:
+                  debugLog('PCryptoStorage writing localstorage', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  unixtime = getHourUnixtime();
+                  item = {
+                    message: message,
+                    cachedAt: unixtime
+                  };
+                  localStorage[itemName] = JSON.stringify(item);
+
+                case 5:
+                case "end":
+                  return _context2.stop();
+              }
+            }
+          }, _callee2);
+        }));
+
+        function set(_x2, _x3) {
+          return _set.apply(this, arguments);
+        }
+
+        return set;
+      }(),
+      get: function () {
+        var _get = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee3(itemId) {
+          var itemName, isItemSet;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee3$(_context3) {
+            while (1) {
+              switch (_context3.prev = _context3.next) {
+                case 0:
+                  debugLog('PCryptoStorage reading', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  isItemSet = itemName in localStorage;
+
+                  if (isItemSet) {
+                    _context3.next = 5;
+                    break;
+                  }
+
+                  throw Error('Data does not exist');
+
+                case 5:
+                  return _context3.abrupt("return", localStorage[itemName]);
+
+                case 6:
+                case "end":
+                  return _context3.stop();
+              }
+            }
+          }, _callee3);
+        }));
+
+        function get(_x4) {
+          return _get.apply(this, arguments);
+        }
+
+        return get;
+      }()
     };
+    /** Clearing old items on init */
+
+    clearOldItems();
+    return instanceFunctions;
+  }
+  /**
+   * Is IndexedDB supported?
+   */
+
+
+  if (!window.indexedDB || DebugForceLocalStorage) {
+    debugLog('PCryptoStorage LOCALSTORAGE_FALLBACK');
+    return initLocalStorage();
   }
 
-  return new Promise(executor);
+  return initIndexedDb();
 };
 
 var PcryptoRoom = /*#__PURE__*/function () {
-  var _ref = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee13(pcrypto, chat, _ref2) {
+  var _ref = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee16(pcrypto, chat, _ref2) {
     var ls, lse, self, hashes, users, m, usersinfo, usershistory, pcryptoFile, lcachekey, ecachekey, cache, getusersinfo, getuserseventshistory, period, getusershistory, getusersinfobytime, getusersbytime, convert, eaac, eaa, decrypt, encrypt;
-    return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee13$(_context13) {
+    return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee16$(_context16) {
       while (1) {
-        switch (_context13.prev = _context13.next) {
+        switch (_context16.prev = _context16.next) {
           case 0:
             ls = _ref2.ls, lse = _ref2.lse;
             self = this;
@@ -121105,7 +121281,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                   return {
                     time: event.origin_server_ts || 1,
                     membership: membership,
-                    id: membership == 'invite' ? _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.state_key) : _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.sender)
+                    id: membership == 'invite' ? _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.state_key) : _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.sender)
                   };
                 }
 
@@ -121200,7 +121376,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                   var kr = {};
 
                   _.each(k, function (v, i) {
-                    kr[i] = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._arrayBufferToBase64(v);
+                    kr[i] = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._arrayBufferToBase64(v);
                   });
 
                   return kr;
@@ -121209,7 +121385,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                   var kr = {};
 
                   _.each(k, function (v, i) {
-                    kr[i] = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._base64ToArrayBuffer(v));
+                    kr[i] = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._base64ToArrayBuffer(v));
                   });
 
                   return kr;
@@ -121227,37 +121403,37 @@ var PcryptoRoom = /*#__PURE__*/function () {
                     keys: keysPrepared,
                     k: k
                   };
-                }).catch( /*#__PURE__*/Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee() {
+                }).catch( /*#__PURE__*/Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee4() {
                   var keysPrepared, itemId;
-                  return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee$(_context) {
+                  return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee4$(_context4) {
                     while (1) {
-                      switch (_context.prev = _context.next) {
+                      switch (_context4.prev = _context4.next) {
                         case 0:
                           keysPrepared = eaac.aeskeys(time, block);
 
                           if (!(self.preparedUsers(time).length > 1)) {
-                            _context.next = 5;
+                            _context4.next = 5;
                             break;
                           }
 
                           itemId = "".concat(lcachekey + pcrypto.user.userinfo.id, "-").concat(k);
-                          _context.next = 5;
+                          _context4.next = 5;
                           return ls.set(itemId, convert.aeskeys.inp(keysPrepared)).catch(function () {
                             console.error('Error writing item on LS.SET');
                           });
 
                         case 5:
-                          return _context.abrupt("return", {
+                          return _context4.abrupt("return", {
                             keys: keysPrepared,
                             k: k
                           });
 
                         case 6:
                         case "end":
-                          return _context.stop();
+                          return _context4.stop();
                       }
                     }
-                  }, _callee);
+                  }, _callee4);
                 })));
               },
               aeskeys: function aeskeys(time, block) {
@@ -121277,7 +121453,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
             };
             eaa = {
               cuhash: function cuhash(users, num, block) {
-                return pbkdf2.pbkdf2Sync(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].sha224(_.map(users, function (u) {
+                return pbkdf2.pbkdf2Sync(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].sha224(_.map(users, function (u) {
                   return u.keys[num];
                 }).join('') + (block || pcrypto.currentblock.height)).toString('hex'), salt, 1, 32, 'sha256');
               },
@@ -121361,52 +121537,52 @@ var PcryptoRoom = /*#__PURE__*/function () {
             };
 
             self.decrypt = /*#__PURE__*/function () {
-              var _ref4 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee2(userid, _ref5, time, block) {
+              var _ref4 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee5(userid, _ref5, time, block) {
                 var encrypted, nonce, _yield$eaac$aeskeysls, keys, k, error;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee2$(_context2) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee5$(_context5) {
                   while (1) {
-                    switch (_context2.prev = _context2.next) {
+                    switch (_context5.prev = _context5.next) {
                       case 0:
                         encrypted = _ref5.encrypted, nonce = _ref5.nonce;
-                        _context2.next = 3;
+                        _context5.next = 3;
                         return eaac.aeskeysls(time, block);
 
                       case 3:
-                        _yield$eaac$aeskeysls = _context2.sent;
+                        _yield$eaac$aeskeysls = _context5.sent;
                         keys = _yield$eaac$aeskeysls.keys;
                         k = _yield$eaac$aeskeysls.k;
                         error = null;
 
                         if (!keys[userid]) {
-                          _context2.next = 19;
+                          _context5.next = 19;
                           break;
                         }
 
-                        _context2.prev = 8;
-                        _context2.next = 11;
+                        _context5.prev = 8;
+                        _context5.next = 11;
                         return decrypt(keys[userid], {
                           encrypted: encrypted,
                           nonce: nonce
                         });
 
                       case 11:
-                        return _context2.abrupt("return", _context2.sent);
+                        return _context5.abrupt("return", _context5.sent);
 
                       case 14:
-                        _context2.prev = 14;
-                        _context2.t0 = _context2["catch"](8);
-                        error = _context2.t0;
+                        _context5.prev = 14;
+                        _context5.t0 = _context5["catch"](8);
+                        error = _context5.t0;
 
                       case 17:
-                        _context2.next = 20;
+                        _context5.next = 20;
                         break;
 
                       case 19:
                         error = 'emptykey';
 
                       case 20:
-                        _context2.next = 22;
+                        _context5.next = 22;
                         return ls.clear("".concat(lcachekey + pcrypto.user.userinfo.id, "-").concat(k)).catch(function (err) {
                           console.error('Error clearing item on LS.CLEAR');
                         });
@@ -121416,68 +121592,68 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 23:
                       case "end":
-                        return _context2.stop();
+                        return _context5.stop();
                     }
                   }
-                }, _callee2, null, [[8, 14]]);
+                }, _callee5, null, [[8, 14]]);
               }));
 
-              return function (_x4, _x5, _x6, _x7) {
+              return function (_x8, _x9, _x10, _x11) {
                 return _ref4.apply(this, arguments);
               };
             }();
 
             self.encrypt = /*#__PURE__*/function () {
-              var _ref6 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee3(userid, text) {
+              var _ref6 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee6(userid, text) {
                 var _yield$eaac$aeskeysls2, keys;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee3$(_context3) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee6$(_context6) {
                   while (1) {
-                    switch (_context3.prev = _context3.next) {
+                    switch (_context6.prev = _context6.next) {
                       case 0:
-                        _context3.next = 2;
+                        _context6.next = 2;
                         return eaac.aeskeysls();
 
                       case 2:
-                        _yield$eaac$aeskeysls2 = _context3.sent;
+                        _yield$eaac$aeskeysls2 = _context6.sent;
                         keys = _yield$eaac$aeskeysls2.keys;
 
                         if (!keys[userid]) {
-                          _context3.next = 8;
+                          _context6.next = 8;
                           break;
                         }
 
-                        _context3.next = 7;
+                        _context6.next = 7;
                         return encrypt(text, keys[userid]);
 
                       case 7:
-                        return _context3.abrupt("return", _context3.sent);
+                        return _context6.abrupt("return", _context6.sent);
 
                       case 8:
                         throw new Error('emptykey');
 
                       case 9:
                       case "end":
-                        return _context3.stop();
+                        return _context6.stop();
                     }
                   }
-                }, _callee3);
+                }, _callee6);
               }));
 
-              return function (_x8, _x9) {
+              return function (_x12, _x13) {
                 return _ref6.apply(this, arguments);
               };
             }();
 
             self.decryptEvent = /*#__PURE__*/function () {
-              var _ref7 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee5(event) {
+              var _ref7 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee8(event) {
                 var dpromise;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee5$(_context5) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee8$(_context8) {
                   while (1) {
-                    switch (_context5.prev = _context5.next) {
+                    switch (_context8.prev = _context8.next) {
                       case 0:
                         if (pcrypto.user.userinfo) {
-                          _context5.next = 2;
+                          _context8.next = 2;
                           break;
                         }
 
@@ -121485,25 +121661,25 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 2:
                         if (!event.decrypting) {
-                          _context5.next = 4;
+                          _context8.next = 4;
                           break;
                         }
 
-                        return _context5.abrupt("return", event.decrypting);
+                        return _context8.abrupt("return", event.decrypting);
 
                       case 4:
                         dpromise = lse.get("".concat(ecachekey + pcrypto.user.userinfo.id, "-").concat(event.event_id)).then(function (stored) {
                           return stored;
                         }).catch( /*#__PURE__*/function () {
-                          var _ref8 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee4(err) {
+                          var _ref8 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee7(err) {
                             var sender, me, keyindex, bodyindex, body, time, block;
-                            return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee4$(_context4) {
+                            return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee7$(_context7) {
                               while (1) {
-                                switch (_context4.prev = _context4.next) {
+                                switch (_context7.prev = _context7.next) {
                                   case 0:
-                                    sender = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.sender);
+                                    sender = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.sender);
                                     me = pcrypto.user.userinfo.id;
-                                    body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.decode(event.content.body));
+                                    body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.decode(event.content.body));
                                     time = event.origin_server_ts || 1;
                                     block = event.content.block;
 
@@ -121521,24 +121697,24 @@ var PcryptoRoom = /*#__PURE__*/function () {
                                     }
 
                                     if (body[bodyindex]) {
-                                      _context4.next = 8;
+                                      _context7.next = 8;
                                       break;
                                     }
 
                                     throw new Error('emptyforme');
 
                                   case 8:
-                                    return _context4.abrupt("return", self.decrypt(keyindex, body[bodyindex], time, block));
+                                    return _context7.abrupt("return", self.decrypt(keyindex, body[bodyindex], time, block));
 
                                   case 9:
                                   case "end":
-                                    return _context4.stop();
+                                    return _context7.stop();
                                 }
                               }
-                            }, _callee4);
+                            }, _callee7);
                           }));
 
-                          return function (_x11) {
+                          return function (_x15) {
                             return _ref8.apply(this, arguments);
                           };
                         }()).then(function (decrypted) {
@@ -121550,43 +121726,43 @@ var PcryptoRoom = /*#__PURE__*/function () {
                           delete event.decrypting;
                         });
                         event.decrypting = dpromise;
-                        return _context5.abrupt("return", dpromise);
+                        return _context8.abrupt("return", dpromise);
 
                       case 7:
                       case "end":
-                        return _context5.stop();
+                        return _context8.stop();
                     }
                   }
-                }, _callee5);
+                }, _callee8);
               }));
 
-              return function (_x10) {
+              return function (_x14) {
                 return _ref7.apply(this, arguments);
               };
             }();
 
             self.encryptFile = /*#__PURE__*/function () {
-              var _ref9 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee6(file, p) {
+              var _ref9 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee9(file, p) {
                 var secret, secrets, result;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee6$(_context6) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee9$(_context9) {
                   while (1) {
-                    switch (_context6.prev = _context6.next) {
+                    switch (_context9.prev = _context9.next) {
                       case 0:
-                        _context6.next = 2;
+                        _context9.next = 2;
                         return pcryptoFile.randomkey();
 
                       case 2:
-                        secret = _context6.sent;
-                        _context6.next = 5;
+                        secret = _context9.sent;
+                        _context9.next = 5;
                         return self.encryptKey(secret);
 
                       case 5:
-                        secrets = _context6.sent;
+                        secrets = _context9.sent;
                         result = {
                           file: null,
                           secrets: secrets
                         };
-                        return _context6.abrupt("return", pcryptoFile.encryptFile(file, secret, p).then(function (file) {
+                        return _context9.abrupt("return", pcryptoFile.encryptFile(file, secret, p).then(function (file) {
                           result.file = file;
                           return Promise.resolve(result);
                         }).catch(function (e) {
@@ -121596,46 +121772,46 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 8:
                       case "end":
-                        return _context6.stop();
+                        return _context9.stop();
                     }
                   }
-                }, _callee6);
+                }, _callee9);
               }));
 
-              return function (_x12, _x13) {
+              return function (_x16, _x17) {
                 return _ref9.apply(this, arguments);
               };
             }();
 
             self.decryptFile = /*#__PURE__*/function () {
-              var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee7(file, secret, p) {
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee7$(_context7) {
+              var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee10(file, secret, p) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee10$(_context10) {
                   while (1) {
-                    switch (_context7.prev = _context7.next) {
+                    switch (_context10.prev = _context10.next) {
                       case 0:
-                        return _context7.abrupt("return", pcryptoFile.decryptFile(file, secret, p).then(function (file) {
+                        return _context10.abrupt("return", pcryptoFile.decryptFile(file, secret, p).then(function (file) {
                           return Promise.resolve(file);
                         }));
 
                       case 1:
                       case "end":
-                        return _context7.stop();
+                        return _context10.stop();
                     }
                   }
-                }, _callee7);
+                }, _callee10);
               }));
 
-              return function (_x14, _x15, _x16) {
+              return function (_x18, _x19, _x20) {
                 return _ref10.apply(this, arguments);
               };
             }();
 
             self.encryptKey = /*#__PURE__*/function () {
-              var _ref11 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee8(key) {
+              var _ref11 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee11(key) {
                 var users, encrypted, i, user;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee8$(_context8) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee11$(_context11) {
                   while (1) {
-                    switch (_context8.prev = _context8.next) {
+                    switch (_context11.prev = _context11.next) {
                       case 0:
                         users = self.preparedUsers();
                         encrypted = {
@@ -121646,65 +121822,65 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 3:
                         if (!(i < users.length)) {
-                          _context8.next = 12;
+                          _context11.next = 12;
                           break;
                         }
 
                         user = users[i];
 
                         if (!(user.id != pcrypto.user.userinfo.id || users.length <= 1)) {
-                          _context8.next = 9;
+                          _context11.next = 9;
                           break;
                         }
 
-                        _context8.next = 8;
+                        _context11.next = 8;
                         return self.encrypt(user.id, key);
 
                       case 8:
-                        encrypted.keys[user.id] = _context8.sent;
+                        encrypted.keys[user.id] = _context11.sent;
 
                       case 9:
                         i++;
-                        _context8.next = 3;
+                        _context11.next = 3;
                         break;
 
                       case 12:
-                        encrypted.keys = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.encode(JSON.stringify(encrypted.keys));
-                        return _context8.abrupt("return", encrypted);
+                        encrypted.keys = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.encode(JSON.stringify(encrypted.keys));
+                        return _context11.abrupt("return", encrypted);
 
                       case 14:
                       case "end":
-                        return _context8.stop();
+                        return _context11.stop();
                     }
                   }
-                }, _callee8);
+                }, _callee11);
               }));
 
-              return function (_x17) {
+              return function (_x21) {
                 return _ref11.apply(this, arguments);
               };
             }();
 
             self.decryptKey = /*#__PURE__*/function () {
-              var _ref12 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee9(event) {
+              var _ref12 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee12(event) {
                 var secrets, block, sender, me, keyindex, bodyindex, body, time, decryptedKey;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee9$(_context9) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee12$(_context12) {
                   while (1) {
-                    switch (_context9.prev = _context9.next) {
+                    switch (_context12.prev = _context12.next) {
                       case 0:
                         if (pcrypto.user.userinfo) {
-                          _context9.next = 2;
+                          _context12.next = 2;
                           break;
                         }
 
                         throw new Error('userinfo');
 
                       case 2:
-                        secrets = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.info.secrets.keys') || _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.pbody.secrets.keys');
-                        block = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.info.secrets.block') || _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.pbody.secrets.block');
+                        secrets = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.info.secrets.keys') || _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.pbody.secrets.keys');
+                        block = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.info.secrets.block') || _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.pbody.secrets.block');
 
                         if (secrets) {
-                          _context9.next = 6;
+                          _context12.next = 6;
                           break;
                         }
 
@@ -121712,17 +121888,17 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 6:
                         if (block) {
-                          _context9.next = 8;
+                          _context12.next = 8;
                           break;
                         }
 
                         throw new Error('block');
 
                       case 8:
-                        sender = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.sender);
+                        sender = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.sender);
                         me = pcrypto.user.userinfo.id;
                         keyindex = null, bodyindex = null;
-                        body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.decode(secrets));
+                        body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.decode(secrets));
                         time = event.origin_server_ts || 1;
 
                         if (sender == me) {
@@ -121739,39 +121915,39 @@ var PcryptoRoom = /*#__PURE__*/function () {
                         }
 
                         if (body[bodyindex]) {
-                          _context9.next = 16;
+                          _context12.next = 16;
                           break;
                         }
 
                         throw new Error('emptyforme');
 
                       case 16:
-                        _context9.next = 18;
+                        _context12.next = 18;
                         return self.decrypt(keyindex, body[bodyindex], time, block);
 
                       case 18:
-                        decryptedKey = _context9.sent;
-                        return _context9.abrupt("return", decryptedKey);
+                        decryptedKey = _context12.sent;
+                        return _context12.abrupt("return", decryptedKey);
 
                       case 20:
                       case "end":
-                        return _context9.stop();
+                        return _context12.stop();
                     }
                   }
-                }, _callee9);
+                }, _callee12);
               }));
 
-              return function (_x18) {
+              return function (_x22) {
                 return _ref12.apply(this, arguments);
               };
             }();
 
             self.encryptEvent = /*#__PURE__*/function () {
-              var _ref13 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee10(text) {
+              var _ref13 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee13(text) {
                 var users, encryptedEvent, i, user;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee10$(_context10) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee13$(_context13) {
                   while (1) {
-                    switch (_context10.prev = _context10.next) {
+                    switch (_context13.prev = _context13.next) {
                       case 0:
                         users = self.preparedUsers();
                         encryptedEvent = {
@@ -121784,136 +121960,136 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 3:
                         if (!(i < users.length)) {
-                          _context10.next = 12;
+                          _context13.next = 12;
                           break;
                         }
 
                         user = users[i];
 
                         if (!(user.id != pcrypto.user.userinfo.id || users.length <= 1)) {
-                          _context10.next = 9;
+                          _context13.next = 9;
                           break;
                         }
 
-                        _context10.next = 8;
+                        _context13.next = 8;
                         return self.encrypt(user.id, text);
 
                       case 8:
-                        encryptedEvent.body[user.id] = _context10.sent;
+                        encryptedEvent.body[user.id] = _context13.sent;
 
                       case 9:
                         i++;
-                        _context10.next = 3;
+                        _context13.next = 3;
                         break;
 
                       case 12:
-                        encryptedEvent.body = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.encode(JSON.stringify(encryptedEvent.body));
-                        return _context10.abrupt("return", encryptedEvent);
+                        encryptedEvent.body = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.encode(JSON.stringify(encryptedEvent.body));
+                        return _context13.abrupt("return", encryptedEvent);
 
                       case 14:
                       case "end":
-                        return _context10.stop();
+                        return _context13.stop();
                     }
                   }
-                }, _callee10);
+                }, _callee13);
               }));
 
-              return function (_x19) {
+              return function (_x23) {
                 return _ref13.apply(this, arguments);
               };
             }();
 
             decrypt = /*#__PURE__*/function () {
-              var _ref14 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee11(keyData, _ref15) {
+              var _ref14 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee14(keyData, _ref15) {
                 var encrypted, nonce, key, _encrypted, _nonce, k, decrypted;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee11$(_context11) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee14$(_context14) {
                   while (1) {
-                    switch (_context11.prev = _context11.next) {
+                    switch (_context14.prev = _context14.next) {
                       case 0:
                         encrypted = _ref15.encrypted, nonce = _ref15.nonce;
-                        _context11.next = 3;
-                        return miscreant__WEBPACK_IMPORTED_MODULE_43__["SIV"].importKey(keyData, "AES-SIV");
+                        _context14.next = 3;
+                        return miscreant__WEBPACK_IMPORTED_MODULE_47__["SIV"].importKey(keyData, "AES-SIV");
 
                       case 3:
-                        key = _context11.sent;
-                        _encrypted = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._base64ToArrayBuffer(encrypted));
-                        _nonce = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._base64ToArrayBuffer(nonce));
-                        _context11.next = 8;
+                        key = _context14.sent;
+                        _encrypted = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._base64ToArrayBuffer(encrypted));
+                        _nonce = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._base64ToArrayBuffer(nonce));
+                        _context14.next = 8;
                         return key.open(_encrypted, _nonce);
 
                       case 8:
-                        k = _context11.sent;
-                        _context11.next = 11;
+                        k = _context14.sent;
+                        _context14.next = 11;
                         return new TextDecoder().decode(k);
 
                       case 11:
-                        decrypted = _context11.sent;
-                        return _context11.abrupt("return", decrypted);
+                        decrypted = _context14.sent;
+                        return _context14.abrupt("return", decrypted);
 
                       case 13:
                       case "end":
-                        return _context11.stop();
+                        return _context14.stop();
                     }
                   }
-                }, _callee11);
+                }, _callee14);
               }));
 
-              return function decrypt(_x20, _x21) {
+              return function decrypt(_x24, _x25) {
                 return _ref14.apply(this, arguments);
               };
             }();
 
             encrypt = /*#__PURE__*/function () {
-              var _ref16 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee12(text, keyData) {
+              var _ref16 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee15(text, keyData) {
                 var key, plaintext, nonce, ciphertext, encrypted;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee12$(_context12) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee15$(_context15) {
                   while (1) {
-                    switch (_context12.prev = _context12.next) {
+                    switch (_context15.prev = _context15.next) {
                       case 0:
-                        _context12.next = 2;
-                        return miscreant__WEBPACK_IMPORTED_MODULE_43__["SIV"].importKey(keyData, "AES-SIV");
+                        _context15.next = 2;
+                        return miscreant__WEBPACK_IMPORTED_MODULE_47__["SIV"].importKey(keyData, "AES-SIV");
 
                       case 2:
-                        key = _context12.sent;
+                        key = _context15.sent;
                         plaintext = new Uint8Array(new TextEncoder().encode(text));
                         nonce = new Uint8Array(32);
                         window.crypto.getRandomValues(nonce);
-                        _context12.next = 8;
+                        _context15.next = 8;
                         return key.seal(plaintext, nonce);
 
                       case 8:
-                        ciphertext = _context12.sent;
+                        ciphertext = _context15.sent;
                         encrypted = {
-                          encrypted: _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._arrayBufferToBase64(ciphertext.buffer),
-                          nonce: _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._arrayBufferToBase64(nonce.buffer)
+                          encrypted: _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._arrayBufferToBase64(ciphertext.buffer),
+                          nonce: _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._arrayBufferToBase64(nonce.buffer)
                         };
-                        return _context12.abrupt("return", encrypted);
+                        return _context15.abrupt("return", encrypted);
 
                       case 11:
                       case "end":
-                        return _context12.stop();
+                        return _context15.stop();
                     }
                   }
-                }, _callee12);
+                }, _callee15);
               }));
 
-              return function encrypt(_x22, _x23) {
+              return function encrypt(_x26, _x27) {
                 return _ref16.apply(this, arguments);
               };
             }();
 
-            return _context13.abrupt("return", self);
+            return _context16.abrupt("return", self);
 
           case 40:
           case "end":
-            return _context13.stop();
+            return _context16.stop();
         }
       }
-    }, _callee13, this);
+    }, _callee16, this);
   }));
 
-  return function PcryptoRoom(_x, _x2, _x3) {
+  return function PcryptoRoom(_x5, _x6, _x7) {
     return _ref.apply(this, arguments);
   };
 }();
@@ -122075,40 +122251,40 @@ var Pcrypto = function Pcrypto(core, p) {
     return pretry(function () {
       return core.user.private && core.user.private.length == 12;
     }).then( /*#__PURE__*/function () {
-      var _ref17 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee14(r) {
+      var _ref17 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee17(r) {
         var room;
-        return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee14$(_context14) {
+        return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee17$(_context17) {
           while (1) {
-            switch (_context14.prev = _context14.next) {
+            switch (_context17.prev = _context17.next) {
               case 0:
                 if (!self.rooms[chat.roomId]) {
-                  _context14.next = 2;
+                  _context17.next = 2;
                   break;
                 }
 
-                return _context14.abrupt("return", self.rooms[chat.roomId].prepare());
+                return _context17.abrupt("return", self.rooms[chat.roomId].prepare());
 
               case 2:
-                _context14.next = 4;
+                _context17.next = 4;
                 return new PcryptoRoom(self, chat, {
                   ls: ls,
                   lse: lse
                 });
 
               case 4:
-                room = _context14.sent;
+                room = _context17.sent;
                 self.rooms[chat.roomId] = room;
-                return _context14.abrupt("return", room.prepare());
+                return _context17.abrupt("return", room.prepare());
 
               case 7:
               case "end":
-                return _context14.stop();
+                return _context17.stop();
             }
           }
-        }, _callee14);
+        }, _callee17);
       }));
 
-      return function (_x24) {
+      return function (_x28) {
         return _ref17.apply(this, arguments);
       };
     }());
