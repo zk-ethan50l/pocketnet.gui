@@ -1057,24 +1057,6 @@ module.exports = function GetIntrinsic(name, allowMissing) {
 
 /***/ }),
 
-/***/ "00d7":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("6c68");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("12089293", content, shadowRoot)
-};
-
-/***/ }),
-
 /***/ "00ee":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -21147,6 +21129,24 @@ module.exports.__inject__ = function (shadowRoot) {
 
 /***/ }),
 
+/***/ "1b6a":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("6e5e");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("0965b383", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "1b71":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -26108,24 +26108,6 @@ if(content.locals) module.exports = content.locals;
 var add = __webpack_require__("35d6").default
 module.exports.__inject__ = function (shadowRoot) {
   add("8df78c60", content, shadowRoot)
-};
-
-/***/ }),
-
-/***/ "1f7e":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("ae08");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("64642746", content, shadowRoot)
 };
 
 /***/ }),
@@ -43382,6 +43364,18 @@ module.exports = {
 
 /***/ }),
 
+/***/ "35f2":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("932e");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "36c6":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -59704,24 +59698,6 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ "4c6b":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("6852");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("ab393b62", content, shadowRoot)
-};
-
-/***/ }),
-
 /***/ "4c88":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -63400,18 +63376,6 @@ module.exports = exports;
 
 /***/ }),
 
-/***/ "5604":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("4c6b");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "5609":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -64860,7 +64824,9 @@ var store_store = new vuex_esm["a" /* default */].Store({
     joinroom: null,
     chatusers: {},
     force: {},
+    wasunhidden: false,
     hiddenInParent: false,
+    hideOptimization: false,
     modalShowed: null,
     menu: null,
     pinchat: false,
@@ -64944,8 +64910,16 @@ var store_store = new vuex_esm["a" /* default */].Store({
         mv.small();
       }
     },
+    wasunhidden: function wasunhidden(state, value) {
+      state.wasunhidden = true;
+      console.log('wasunhidden optimization');
+    },
     hiddenInParent: function hiddenInParent(state, value) {
       state.hiddenInParent = value;
+    },
+    hideOptimization: function hideOptimization(state, value) {
+      state.hideOptimization = value;
+      console.log('enable optimization', value);
     },
     pinchat: function pinchat(state, value) {
       state.pinchat = value;
@@ -75730,7 +75704,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       });
       this.client.on("Room.timeline", function (message, member) {
         if (!_this6.chatsready) return;
-        console.log("timeline");
         if (!message.event.content) return;
 
         if (message.event.content.msgtype === 'm.file') {
@@ -75748,8 +75721,6 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         _this6.core.store.dispatch('TYPING_EVENT', member);
       });
       this.client.on('sync', function (state, prevState, res) {
-        console.log("SYNC!!!");
-
         if (state === 'PREPARED') {
           _this6.setready();
         }
@@ -76398,7 +76369,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
 
       if (lastsounddate) {
         lastsounddate = new Date(lastsounddate);
-        console.log(functions["a" /* default */].date.addseconds(lastsounddate, 10) > new Date(), lastsounddate);
 
         if (functions["a" /* default */].date.addseconds(lastsounddate, 10) > new Date()) {
           return;
@@ -76465,8 +76435,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
         if (r) return;
 
         if (!_this2.core.mtrx.me(_event.getSender()) && _event.getSender() && _event.getSender() !== _this2.core.mtrx.client.credentials.userId) {
-          console.log("get usersInfo");
-
           _this2.core.user.usersInfo([functions["a" /* default */].getmatrixid(_event.getSender())]).then(function (info) {
             if (info && info[0]) {
               _this2.message(_event, info[0], chat);
@@ -76844,9 +76812,15 @@ var application_Core = /*#__PURE__*/function () {
   function Core(vm, p) {
     Object(classCallCheck["a" /* default */])(this, Core);
 
+    Object(defineProperty["a" /* default */])(this, "hideOptimization", function (v) {
+      this.hideOptimization = v;
+      this.store.commit('hideOptimization', v);
+    });
+
     Object(defineProperty["a" /* default */])(this, "hideInParent", function (v) {
       this.hiddenInParent = v;
       this.store.commit('hiddenInParent', v);
+      if (!v) this.store.commit('wasunhidden', true);
     });
 
     Object(defineProperty["a" /* default */])(this, "canback", function () {
@@ -76912,7 +76886,6 @@ var application_Core = /*#__PURE__*/function () {
         if (functions["a" /* default */].deep(_this.user, 'userinfo.name')) _this.mtrx.client.setDisplayName(functions["a" /* default */].deep(_this.user, 'userinfo.name'));
         return Promise.resolve();
       }).catch(function (e) {
-        console.error(e);
         _this.loading = false;
 
         if (e == 'unauthorized' || e == 'unknown') {
@@ -89698,20 +89671,6 @@ module.exports = exports;
 
 /***/ }),
 
-/***/ "6852":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, ".removeRoom[data-v-0e963fec]{width:62px;height:100%;background:#ff0c69;border-radius:3px}.removeRoom i[data-v-0e963fec]{color:#fff}.generatekeys[data-v-0e963fec],.inviteUserDiv[data-v-0e963fec]{margin-top:.5em;margin-bottom:1em}.generatekeys .generatekeysButton[data-v-0e963fec],.generatekeys .inviteButton[data-v-0e963fec],.inviteUserDiv .generatekeysButton[data-v-0e963fec],.inviteUserDiv .inviteButton[data-v-0e963fec]{background-color:#ff4800;color:#fff;width:100%;height:34px;font-size:.9em;border-radius:30px;position:relative;cursor:pointer}.generatekeys .generatekeysButton i[data-v-0e963fec],.generatekeys .inviteButton i[data-v-0e963fec],.inviteUserDiv .generatekeysButton i[data-v-0e963fec],.inviteUserDiv .inviteButton i[data-v-0e963fec]{position:absolute;right:0;top:0;line-height:34px;width:50px;text-align:center}[data-v-0e963fec] .statusIcon{font-size:.8em}.desktopList .card-content[data-v-0e963fec]{position:absolute;width:100%;left:0;right:0;height:60px;overflow:hidden}.bout .desktopList .card-content[data-v-0e963fec]{height:70px}.selectedForShare[data-v-0e963fec]{background:rgba(0,0,0,.8)!important}.selectedForShare .paddingwrapper[data-v-0e963fec]{position:absolute;left:50px;top:100px;bottom:100px;right:50px;overflow:hidden;border-radius:50%}.selectedForShare .paddingwrapper .chatwrapper[data-v-0e963fec]{position:absolute;background:#fff;left:-50px;top:-100px;bottom:-100px;right:-50px}.selectedForShare[data-v-0e963fec] .chatInputWrapper{display:none}.previewWrapper[data-v-0e963fec]:last-child{border-bottom:0}.swipeout-list[data-v-0e963fec]{display:flex;flex-direction:column}.swipeout-action[data-v-0e963fec]{display:flex}.swipeout-action>div[data-v-0e963fec]{display:flex;align-items:center;padding:0 3rem;cursor:pointer}.swipeout-action>div.action-panel-right>div[data-v-0e963fec]{background-color:#1e90ff;color:#fff}.swipeout-action>div.action-panel-right>div[data-v-0e963fec]:hover{background-color:#0583ff}.swipeout-action.action-panel-left>div[data-v-0e963fec]:nth-of-type(2n){background-color:#9932cc;color:#fff}.swipeout-action.action-panel-left>div[data-v-0e963fec]:nth-of-type(2n):hover{background-color:#8a2db8}.swipeout-action.action-panel-left>div[data-v-0e963fec]:nth-of-type(odd){background-color:#1e90ff;color:#fff}.swipeout-action.action-panel-left>div[data-v-0e963fec]:nth-of-type(odd):hover{background-color:#0583ff}.swipeout-list-item[data-v-0e963fec]{flex:1}.swipeout-list-item[data-v-0e963fec]:last-of-type{border-bottom:none}.swipeout-left[data-v-0e963fec]{transform:translateX(-100%)}[data-v-0e963fec] .swipeout .swipeout-right{right:-1px}.startnewchat[data-v-0e963fec],.unauthorized[data-v-0e963fec]{padding:2em 0;text-align:center}.startnewchat .buttonWrapper[data-v-0e963fec],.unauthorized .buttonWrapper[data-v-0e963fec]{padding:1em}.startnewchat .captionWrapper[data-v-0e963fec],.unauthorized .captionWrapper[data-v-0e963fec]{padding:1em;text-align:center}.startnewchat .captionWrapper span[data-v-0e963fec],.unauthorized .captionWrapper span[data-v-0e963fec]{font-size:1.5em;font-weight:100}.card[data-v-0e963fec]{width:100%;border-radius:3px}.inviteUserDivWrapper[data-v-0e963fec]{transition:.3s}.chats-list.minimized:not(.active) .inviteUserDivWrapper[data-v-0e963fec],.chats-list.minimized:not(.active) .startnewchat[data-v-0e963fec],.chats-list.minimized:not(.active) .unauthorized[data-v-0e963fec],.unauthorized.minimized[data-v-0e963fec]:not(.active){display:none}", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "6887":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -91744,20 +91703,6 @@ module.exports = exports;
 
 /***/ }),
 
-/***/ "6c68":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, "#matrix-root[theme=white] .removeRoom[data-v-0e963fec]{background:#ff0c69}#matrix-root[theme=white] .removeRoom i[data-v-0e963fec]{color:#fff}#matrix-root[theme=white] .generatekeys .generatekeysButton[data-v-0e963fec],#matrix-root[theme=white] .generatekeys .inviteButton[data-v-0e963fec],#matrix-root[theme=white] .inviteUserDiv .generatekeysButton[data-v-0e963fec],#matrix-root[theme=white] .inviteUserDiv .inviteButton[data-v-0e963fec]{background-color:#ff4800;color:#fff}#matrix-root[theme=white] .selectedForShare[data-v-0e963fec]{background:rgba(0,0,0,.8)!important}#matrix-root[theme=white] .selectedForShare .paddingwrapper .chatwrapper[data-v-0e963fec]{background:#fff}#matrix-root[theme=white] .previewWrapper[data-v-0e963fec]:last-child{border-bottom:0}#matrix-root[theme=white] .swipeout-action>div.action-panel-right>div[data-v-0e963fec]{background-color:#1e90ff;color:#fff}#matrix-root[theme=white] .swipeout-action>div.action-panel-right>div[data-v-0e963fec]:hover{background-color:#0583ff}#matrix-root[theme=white] .swipeout-action.action-panel-left[data-v-0e963fec]{background-color:#9932cc;background-color:#1e90ff;color:#fff}#matrix-root[theme=white] .swipeout-action.action-panel-left[data-v-0e963fec]:hover{background-color:#8a2db8;background-color:#0583ff}#matrix-root[theme=white] .swipeout-list-item[data-v-0e963fec]:last-of-type{border-bottom:none}#matrix-root[theme=white] .inviteUserDivWrapper[data-v-0e963fec]{transition:.3s}", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "6cb2":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -92175,6 +92120,20 @@ module.exports = exports;
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"0\":\"O\",\"1\":\"l\",\"֭\":\"֖\",\"֮\":\"֘\",\"֨\":\"֙\",\"֤\":\"֚\",\"᪴\":\"ۛ\",\"⃛\":\"ۛ\",\"ؙ\":\"̓\",\"ࣳ\":\"̓\",\"̓\":\"̓\",\"̕\":\"̓\",\"ُ\":\"̓\",\"ٝ\":\"̔\",\"֜\":\"́\",\"֝\":\"́\",\"ؘ\":\"́\",\"݇\":\"́\",\"́\":\"́\",\"॔\":\"́\",\"َ\":\"́\",\"̀\":\"̀\",\"॓\":\"̀\",\"̌\":\"̆\",\"꙼\":\"̆\",\"٘\":\"̆\",\"ٚ\":\"̆\",\"ͮ\":\"̆\",\"ۨ\":\"̆̇\",\"̐\":\"̆̇\",\"ँ\":\"̆̇\",\"ঁ\":\"̆̇\",\"ઁ\":\"̆̇\",\"ଁ\":\"̆̇\",\"ఀ\":\"̆̇\",\"ಁ\":\"̆̇\",\"ഁ\":\"̆̇\",\"𑒿\":\"̆̇\",\"᳐\":\"̂\",\"̑\":\"̂\",\"ٛ\":\"̂\",\"߮\":\"̂\",\"꛰\":\"̂\",\"֯\":\"̊\",\"۟\":\"̊\",\"៓\":\"̊\",\"゚\":\"̊\",\"ْ\":\"̊\",\"ஂ\":\"̊\",\"ံ\":\"̊\",\"ំ\":\"̊\",\"𑌀\":\"̊\",\"ํ\":\"̊\",\"ໍ\":\"̊\",\"ͦ\":\"̊\",\"ⷪ\":\"̊\",\"࣫\":\"̈\",\"߳\":\"̈\",\"ً\":\"̋\",\"ࣰ\":\"̋\",\"͂\":\"̃\",\"ٓ\":\"̃\",\"ׄ\":\"̇\",\"۬\":\"̇\",\"݀\":\"̇\",\"࣪\":\"̇\",\"݁\":\"̇\",\"͘\":\"̇\",\"ֹ\":\"̇\",\"ֺ\":\"̇\",\"ׂ\":\"̇\",\"ׁ\":\"̇\",\"߭\":\"̇\",\"ं\":\"̇\",\"ਂ\":\"̇\",\"ં\":\"̇\",\"்\":\"̇\",\"̷\":\"̸\",\"᪷\":\"̨\",\"̢\":\"̨\",\"ͅ\":\"̨\",\"᳒\":\"̄\",\"̅\":\"̄\",\"ٙ\":\"̄\",\"߫\":\"̄\",\"꛱\":\"̄\",\"᳚\":\"̎\",\"ٗ\":\"̒\",\"͗\":\"͐\",\"ࣿ\":\"͐\",\"ࣸ\":\"͐\",\"ऀ\":\"͒\",\"᳭\":\"̖\",\"᳜\":\"̩\",\"ٖ\":\"̩\",\"᳕\":\"̫\",\"͇\":\"̳\",\"ࣹ\":\"͔\",\"ࣺ\":\"͕\",\"゛\":\"ﾞ\",\"゜\":\"ﾟ\",\"̶\":\"̵\",\"〬\":\"̉\",\"ׅ\":\"̣\",\"࣭\":\"̣\",\"᳝\":\"̣\",\"ִ\":\"̣\",\"ٜ\":\"̣\",\"़\":\"̣\",\"়\":\"̣\",\"਼\":\"̣\",\"઼\":\"̣\",\"଼\":\"̣\",\"𑇊\":\"̣\",\"𑓃\":\"̣\",\"𐨺\":\"̣\",\"࣮\":\"̤\",\"᳞\":\"̤\",\"༷\":\"̥\",\"〭\":\"̥\",\"̧\":\"̦\",\"̡\":\"̦\",\"̹\":\"̦\",\"᳙\":\"̭\",\"᳘\":\"̮\",\"॒\":\"̱\",\"̠\":\"̱\",\"ࣱ\":\"ٌ\",\"ࣨ\":\"ٌ\",\"ࣥ\":\"ٌ\",\"ﱞ\":\"ﹲّ\",\"ࣲ\":\"ٍ\",\"ﱟ\":\"ﹴّ\",\"ﳲ\":\"ﹷّ\",\"ﱠ\":\"ﹶّ\",\"ﳳ\":\"ﹹّ\",\"ﱡ\":\"ﹸّ\",\"ؚ\":\"ِ\",\"̗\":\"ِ\",\"ﳴ\":\"ﹻّ\",\"ﱢ\":\"ﹺّ\",\"ﱣ\":\"ﹼٰ\",\"ٟ\":\"ٕ\",\"̍\":\"ٰ\",\"݂\":\"ܼ\",\"ਃ\":\"ঃ\",\"ః\":\"ঃ\",\"ಃ\":\"ঃ\",\"ഃ\":\"ঃ\",\"ඃ\":\"ঃ\",\"း\":\"ঃ\",\"𑓁\":\"ঃ\",\"់\":\"่\",\"່\":\"่\",\"້\":\"้\",\"໊\":\"๊\",\"໋\":\"๋\",\"꙯\":\"⃩\",\"\\u2028\":\" \",\"\\u2029\":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\" \":\" \",\"ߺ\":\"_\",\"﹍\":\"_\",\"﹎\":\"_\",\"﹏\":\"_\",\"‐\":\"-\",\"‑\":\"-\",\"‒\":\"-\",\"–\":\"-\",\"﹘\":\"-\",\"۔\":\"-\",\"⁃\":\"-\",\"˗\":\"-\",\"−\":\"-\",\"➖\":\"-\",\"Ⲻ\":\"-\",\"⨩\":\"-̓\",\"⸚\":\"-̈\",\"﬩\":\"-̇\",\"∸\":\"-̇\",\"⨪\":\"-̣\",\"꓾\":\"-.\",\"～\":\"〜\",\"؍\":\",\",\"٫\":\",\",\"‚\":\",\",\"¸\":\",\",\"ꓹ\":\",\",\"⸲\":\"،\",\"٬\":\"،\",\";\":\";\",\"⸵\":\"؛\",\"ः\":\":\",\"ઃ\":\":\",\"：\":\":\",\"։\":\":\",\"܃\":\":\",\"܄\":\":\",\"᛬\":\":\",\"︰\":\":\",\"᠃\":\":\",\"᠉\":\":\",\"⁚\":\":\",\"׃\":\":\",\"˸\":\":\",\"꞉\":\":\",\"∶\":\":\",\"ː\":\":\",\"ꓽ\":\":\",\"⩴\":\"::=\",\"⧴\":\":→\",\"！\":\"!\",\"ǃ\":\"!\",\"ⵑ\":\"!\",\"‼\":\"!!\",\"⁉\":\"!?\",\"ʔ\":\"?\",\"Ɂ\":\"?\",\"ॽ\":\"?\",\"Ꭾ\":\"?\",\"ꛫ\":\"?\",\"⁈\":\"?!\",\"⁇\":\"??\",\"⸮\":\"؟\",\"𝅭\":\".\",\"․\":\".\",\"܁\":\".\",\"܂\":\".\",\"꘎\":\".\",\"𐩐\":\".\",\"٠\":\".\",\"۰\":\".\",\"ꓸ\":\".\",\"ꓻ\":\".,\",\"‥\":\"..\",\"ꓺ\":\"..\",\"…\":\"...\",\"꛴\":\"꛳꛳\",\"・\":\"·\",\"･\":\"·\",\"᛫\":\"·\",\"·\":\"·\",\"⸱\":\"·\",\"𐄁\":\"·\",\"•\":\"·\",\"‧\":\"·\",\"∙\":\"·\",\"⋅\":\"·\",\"ꞏ\":\"·\",\"ᐧ\":\"·\",\"⋯\":\"···\",\"ⵈ\":\"···\",\"ᑄ\":\"·<\",\"⋗\":\"·>\",\"ᐷ\":\"·>\",\"ᑀ\":\"·>\",\"ᔯ\":\"·4\",\"ᑾ\":\"·b\",\"ᒀ\":\"·ḃ\",\"ᑺ\":\"·d\",\"ᒘ\":\"·J\",\"ᒶ\":\"·L\",\"ᑶ\":\"·P\",\"ᑗ\":\"·U\",\"ᐺ\":\"·V\",\"ᐼ\":\"·Ʌ\",\"ᒮ\":\"·Γ\",\"ᐎ\":\"·Δ\",\"ᑙ\":\"·Ո\",\"ᐌ\":\"·ᐁ\",\"ᐐ\":\"·ᐄ\",\"ᐒ\":\"·ᐅ\",\"ᐔ\":\"·ᐆ\",\"ᐗ\":\"·ᐊ\",\"ᐙ\":\"·ᐋ\",\"ᐾ\":\"·ᐲ\",\"ᑂ\":\"·ᐴ\",\"ᑆ\":\"·ᐹ\",\"ᑛ\":\"·ᑏ\",\"ᑔ\":\"·ᑐ\",\"ᑝ\":\"·ᑐ\",\"ᑟ\":\"·ᑑ\",\"ᑡ\":\"·ᑕ\",\"ᑣ\":\"·ᑖ\",\"ᑴ\":\"·ᑫ\",\"ᑸ\":\"·ᑮ\",\"ᑼ\":\"·ᑰ\",\"ᒒ\":\"·ᒉ\",\"ᒔ\":\"·ᒋ\",\"ᒖ\":\"·ᒌ\",\"ᒚ\":\"·ᒎ\",\"ᒜ\":\"·ᒐ\",\"ᒞ\":\"·ᒑ\",\"ᒬ\":\"·ᒣ\",\"ᒰ\":\"·ᒦ\",\"ᒲ\":\"·ᒧ\",\"ᒴ\":\"·ᒨ\",\"ᒸ\":\"·ᒫ\",\"ᓉ\":\"·ᓀ\",\"ᣆ\":\"·ᓂ\",\"ᣈ\":\"·ᓃ\",\"ᣊ\":\"·ᓄ\",\"ᣌ\":\"·ᓅ\",\"ᓋ\":\"·ᓇ\",\"ᓍ\":\"·ᓈ\",\"ᓜ\":\"·ᓓ\",\"ᓞ\":\"·ᓕ\",\"ᓠ\":\"·ᓖ\",\"ᓢ\":\"·ᓗ\",\"ᓤ\":\"·ᓘ\",\"ᓦ\":\"·ᓚ\",\"ᓨ\":\"·ᓛ\",\"ᓶ\":\"·ᓭ\",\"ᓸ\":\"·ᓯ\",\"ᓺ\":\"·ᓰ\",\"ᓼ\":\"·ᓱ\",\"ᓾ\":\"·ᓲ\",\"ᔀ\":\"·ᓴ\",\"ᔂ\":\"·ᓵ\",\"ᔗ\":\"·ᔐ\",\"ᔙ\":\"·ᔑ\",\"ᔛ\":\"·ᔒ\",\"ᔝ\":\"·ᔓ\",\"ᔟ\":\"·ᔔ\",\"ᔡ\":\"·ᔕ\",\"ᔣ\":\"·ᔖ\",\"ᔱ\":\"·ᔨ\",\"ᔳ\":\"·ᔩ\",\"ᔵ\":\"·ᔪ\",\"ᔷ\":\"·ᔫ\",\"ᔹ\":\"·ᔭ\",\"ᔻ\":\"·ᔮ\",\"ᣎ\":\"·ᕃ\",\"ᣏ\":\"·ᕆ\",\"ᣐ\":\"·ᕇ\",\"ᣑ\":\"·ᕈ\",\"ᣒ\":\"·ᕉ\",\"ᣓ\":\"·ᕋ\",\"ᕎ\":\"·ᕌ\",\"ᕛ\":\"·ᕚ\",\"ᕨ\":\"·ᕧ\",\"ᢳ\":\"·ᢱ\",\"ᢶ\":\"·ᢴ\",\"ᢹ\":\"·ᢸ\",\"ᣂ\":\"·ᣀ\",\"꠰\":\"।\",\"॥\":\"।।\",\"᰼\":\"᰻᰻\",\"။\":\"၊၊\",\"᪩\":\"᪨᪨\",\"᪫\":\"᪪᪨\",\"᭟\":\"᭞᭞\",\"𐩗\":\"𐩖𐩖\",\"𑑌\":\"𑑋𑑋\",\"𑙂\":\"𑙁𑙁\",\"𑱂\":\"𑱁𑱁\",\"᱿\":\"᱾᱾\",\"՝\":\"'\",\"＇\":\"'\",\"‘\":\"'\",\"’\":\"'\",\"‛\":\"'\",\"′\":\"'\",\"‵\":\"'\",\"՚\":\"'\",\"׳\":\"'\",\"`\":\"'\",\"`\":\"'\",\"｀\":\"'\",\"´\":\"'\",\"΄\":\"'\",\"´\":\"'\",\"᾽\":\"'\",\"᾿\":\"'\",\"῾\":\"'\",\"ʹ\":\"'\",\"ʹ\":\"'\",\"ˈ\":\"'\",\"ˊ\":\"'\",\"ˋ\":\"'\",\"˴\":\"'\",\"ʻ\":\"'\",\"ʽ\":\"'\",\"ʼ\":\"'\",\"ʾ\":\"'\",\"ꞌ\":\"'\",\"י\":\"'\",\"ߴ\":\"'\",\"ߵ\":\"'\",\"ᑊ\":\"'\",\"ᛌ\":\"'\",\"𖽑\":\"'\",\"𖽒\":\"'\",\"᳓\":\"''\",\"\\\"\":\"''\",\"＂\":\"''\",\"“\":\"''\",\"”\":\"''\",\"‟\":\"''\",\"″\":\"''\",\"‶\":\"''\",\"〃\":\"''\",\"״\":\"''\",\"˝\":\"''\",\"ʺ\":\"''\",\"˶\":\"''\",\"ˮ\":\"''\",\"ײ\":\"''\",\"‴\":\"'''\",\"‷\":\"'''\",\"⁗\":\"''''\",\"Ɓ\":\"'B\",\"Ɗ\":\"'D\",\"ŉ\":\"'n\",\"Ƥ\":\"'P\",\"Ƭ\":\"'T\",\"Ƴ\":\"'Y\",\"［\":\"(\",\"❨\":\"(\",\"❲\":\"(\",\"〔\":\"(\",\"﴾\":\"(\",\"⸨\":\"((\",\"㈠\":\"(ー)\",\"⑵\":\"(2)\",\"⒇\":\"(2O)\",\"⑶\":\"(3)\",\"⑷\":\"(4)\",\"⑸\":\"(5)\",\"⑹\":\"(6)\",\"⑺\":\"(7)\",\"⑻\":\"(8)\",\"⑼\":\"(9)\",\"⒜\":\"(a)\",\"🄐\":\"(A)\",\"⒝\":\"(b)\",\"🄑\":\"(B)\",\"⒞\":\"(c)\",\"🄒\":\"(C)\",\"⒟\":\"(d)\",\"🄓\":\"(D)\",\"⒠\":\"(e)\",\"🄔\":\"(E)\",\"⒡\":\"(f)\",\"🄕\":\"(F)\",\"⒢\":\"(g)\",\"🄖\":\"(G)\",\"⒣\":\"(h)\",\"🄗\":\"(H)\",\"⒤\":\"(i)\",\"⒥\":\"(j)\",\"🄙\":\"(J)\",\"⒦\":\"(k)\",\"🄚\":\"(K)\",\"⑴\":\"(l)\",\"🄘\":\"(l)\",\"⒧\":\"(l)\",\"🄛\":\"(L)\",\"⑿\":\"(l2)\",\"⒀\":\"(l3)\",\"⒁\":\"(l4)\",\"⒂\":\"(l5)\",\"⒃\":\"(l6)\",\"⒄\":\"(l7)\",\"⒅\":\"(l8)\",\"⒆\":\"(l9)\",\"⑾\":\"(ll)\",\"⑽\":\"(lO)\",\"🄜\":\"(M)\",\"⒩\":\"(n)\",\"🄝\":\"(N)\",\"⒪\":\"(o)\",\"🄞\":\"(O)\",\"⒫\":\"(p)\",\"🄟\":\"(P)\",\"⒬\":\"(q)\",\"🄠\":\"(Q)\",\"⒭\":\"(r)\",\"🄡\":\"(R)\",\"⒨\":\"(rn)\",\"⒮\":\"(s)\",\"🄢\":\"(S)\",\"🄪\":\"(S)\",\"⒯\":\"(t)\",\"🄣\":\"(T)\",\"⒰\":\"(u)\",\"🄤\":\"(U)\",\"⒱\":\"(v)\",\"🄥\":\"(V)\",\"⒲\":\"(w)\",\"🄦\":\"(W)\",\"⒳\":\"(x)\",\"🄧\":\"(X)\",\"⒴\":\"(y)\",\"🄨\":\"(Y)\",\"⒵\":\"(z)\",\"🄩\":\"(Z)\",\"㈀\":\"(ᄀ)\",\"㈎\":\"(가)\",\"㈁\":\"(ᄂ)\",\"㈏\":\"(나)\",\"㈂\":\"(ᄃ)\",\"㈐\":\"(다)\",\"㈃\":\"(ᄅ)\",\"㈑\":\"(라)\",\"㈄\":\"(ᄆ)\",\"㈒\":\"(마)\",\"㈅\":\"(ᄇ)\",\"㈓\":\"(바)\",\"㈆\":\"(ᄉ)\",\"㈔\":\"(사)\",\"㈇\":\"(ᄋ)\",\"㈕\":\"(아)\",\"㈝\":\"(오전)\",\"㈞\":\"(오후)\",\"㈈\":\"(ᄌ)\",\"㈖\":\"(자)\",\"㈜\":\"(주)\",\"㈉\":\"(ᄎ)\",\"㈗\":\"(차)\",\"㈊\":\"(ᄏ)\",\"㈘\":\"(카)\",\"㈋\":\"(ᄐ)\",\"㈙\":\"(타)\",\"㈌\":\"(ᄑ)\",\"㈚\":\"(파)\",\"㈍\":\"(ᄒ)\",\"㈛\":\"(하)\",\"㈦\":\"(七)\",\"㈢\":\"(三)\",\"🉁\":\"(三)\",\"㈨\":\"(九)\",\"㈡\":\"(二)\",\"🉂\":\"(二)\",\"㈤\":\"(五)\",\"㈹\":\"(代)\",\"㈽\":\"(企)\",\"㉁\":\"(休)\",\"㈧\":\"(八)\",\"㈥\":\"(六)\",\"㈸\":\"(労)\",\"🉇\":\"(勝)\",\"㈩\":\"(十)\",\"㈿\":\"(協)\",\"㈴\":\"(名)\",\"㈺\":\"(呼)\",\"㈣\":\"(四)\",\"㈯\":\"(土)\",\"㈻\":\"(学)\",\"🉃\":\"(安)\",\"🉅\":\"(打)\",\"🉈\":\"(敗)\",\"㈰\":\"(日)\",\"㈪\":\"(月)\",\"㈲\":\"(有)\",\"㈭\":\"(木)\",\"🉀\":\"(本)\",\"㈱\":\"(株)\",\"㈬\":\"(水)\",\"㈫\":\"(火)\",\"🉄\":\"(点)\",\"㈵\":\"(特)\",\"🉆\":\"(盗)\",\"㈼\":\"(監)\",\"㈳\":\"(社)\",\"㈷\":\"(祝)\",\"㉀\":\"(祭)\",\"㉂\":\"(自)\",\"㉃\":\"(至)\",\"㈶\":\"(財)\",\"㈾\":\"(資)\",\"㈮\":\"(金)\",\"］\":\")\",\"❩\":\")\",\"❳\":\")\",\"〕\":\")\",\"﴿\":\")\",\"⸩\":\"))\",\"❴\":\"{\",\"𝄔\":\"{\",\"❵\":\"}\",\"〚\":\"⟦\",\"〛\":\"⟧\",\"⟨\":\"❬\",\"〈\":\"❬\",\"〈\":\"❬\",\"㇛\":\"❬\",\"く\":\"❬\",\"𡿨\":\"❬\",\"⟩\":\"❭\",\"〉\":\"❭\",\"〉\":\"❭\",\"＾\":\"︿\",\"⸿\":\"¶\",\"⁎\":\"*\",\"٭\":\"*\",\"∗\":\"*\",\"𐌟\":\"*\",\"᜵\":\"/\",\"⁁\":\"/\",\"∕\":\"/\",\"⁄\":\"/\",\"╱\":\"/\",\"⟋\":\"/\",\"⧸\":\"/\",\"𝈺\":\"/\",\"㇓\":\"/\",\"〳\":\"/\",\"Ⳇ\":\"/\",\"ノ\":\"/\",\"丿\":\"/\",\"⼃\":\"/\",\"⧶\":\"/̄\",\"⫽\":\"//\",\"⫻\":\"///\",\"＼\":\"\\\\\",\"﹨\":\"\\\\\",\"∖\":\"\\\\\",\"⟍\":\"\\\\\",\"⧵\":\"\\\\\",\"⧹\":\"\\\\\",\"𝈏\":\"\\\\\",\"𝈻\":\"\\\\\",\"㇔\":\"\\\\\",\"丶\":\"\\\\\",\"⼂\":\"\\\\\",\"⳹\":\"\\\\\\\\\",\"⑊\":\"\\\\\\\\\",\"⟈\":\"\\\\ᑕ\",\"ꝸ\":\"&\",\"૰\":\"॰\",\"𑂻\":\"॰\",\"𑇇\":\"॰\",\"⚬\":\"॰\",\"𑇛\":\"꣼\",\"៙\":\"๏\",\"៕\":\"๚\",\"៚\":\"๛\",\"༌\":\"་\",\"༎\":\"།།\",\"˄\":\"^\",\"ˆ\":\"^\",\"꙾\":\"ˇ\",\"˘\":\"ˇ\",\"‾\":\"ˉ\",\"﹉\":\"ˉ\",\"﹊\":\"ˉ\",\"﹋\":\"ˉ\",\"﹌\":\"ˉ\",\"¯\":\"ˉ\",\"￣\":\"ˉ\",\"▔\":\"ˉ\",\"ъ\":\"ˉb\",\"ꙑ\":\"ˉbi\",\"͵\":\"ˏ\",\"˻\":\"˪\",\"꜖\":\"˪\",\"꜔\":\"˫\",\"。\":\"˳\",\"⸰\":\"°\",\"˚\":\"°\",\"∘\":\"°\",\"○\":\"°\",\"◦\":\"°\",\"⍜\":\"°̲\",\"⍤\":\"°̈\",\"℃\":\"°C\",\"℉\":\"°F\",\"௵\":\"௳\",\"༛\":\"༚༚\",\"༟\":\"༚༝\",\"࿎\":\"༝༚\",\"༞\":\"༝༝\",\"Ⓒ\":\"©\",\"Ⓡ\":\"®\",\"Ⓟ\":\"℗\",\"𝈛\":\"⅄\",\"⯬\":\"↞\",\"⯭\":\"↟\",\"⯮\":\"↠\",\"⯯\":\"↡\",\"↵\":\"↲\",\"⥥\":\"⇃⇂\",\"⥯\":\"⇃ᛚ\",\"𝛛\":\"∂\",\"𝜕\":\"∂\",\"𝝏\":\"∂\",\"𝞉\":\"∂\",\"𝟃\":\"∂\",\"𞣌\":\"∂\",\"𞣍\":\"∂̵\",\"ð\":\"∂̵\",\"⌀\":\"∅\",\"𝛁\":\"∇\",\"𝛻\":\"∇\",\"𝜵\":\"∇\",\"𝝯\":\"∇\",\"𝞩\":\"∇\",\"𑢨\":\"∇\",\"⍢\":\"∇̈\",\"⍫\":\"∇̴\",\"█\":\"∎\",\"■\":\"∎\",\"⨿\":\"∐\",\"᛭\":\"+\",\"➕\":\"+\",\"𐊛\":\"+\",\"⨣\":\"+̂\",\"⨢\":\"+̊\",\"⨤\":\"+̃\",\"∔\":\"+̇\",\"⨥\":\"+̣\",\"⨦\":\"+̰\",\"⨧\":\"+₂\",\"➗\":\"÷\",\"‹\":\"<\",\"❮\":\"<\",\"˂\":\"<\",\"𝈶\":\"<\",\"ᐸ\":\"<\",\"ᚲ\":\"<\",\"⋖\":\"<·\",\"Ⲵ\":\"<·\",\"ᑅ\":\"<·\",\"≪\":\"<<\",\"⋘\":\"<<<\",\"᐀\":\"=\",\"⹀\":\"=\",\"゠\":\"=\",\"꓿\":\"=\",\"≚\":\"=̆\",\"≙\":\"=̂\",\"≗\":\"=̊\",\"≐\":\"=̇\",\"≑\":\"=̣̇\",\"⩮\":\"=⃰\",\"⩵\":\"==\",\"⩶\":\"===\",\"≞\":\"=ͫ\",\"›\":\">\",\"❯\":\">\",\"˃\":\">\",\"𝈷\":\">\",\"ᐳ\":\">\",\"𖼿\":\">\",\"ᑁ\":\">·\",\"⪥\":\"><\",\"≫\":\">>\",\"⨠\":\">>\",\"⋙\":\">>>\",\"⁓\":\"~\",\"˜\":\"~\",\"῀\":\"~\",\"∼\":\"~\",\"⍨\":\"~̈\",\"⸞\":\"~̇\",\"⩪\":\"~̇\",\"⸟\":\"~̣\",\"𞣈\":\"∠\",\"⋀\":\"∧\",\"∯\":\"∮∮\",\"∰\":\"∮∮∮\",\"⸫\":\"∴\",\"⸪\":\"∵\",\"⸬\":\"∷\",\"𑇞\":\"≈\",\"♎\":\"≏\",\"🝞\":\"≏\",\"≣\":\"≡\",\"⨃\":\"⊍\",\"⨄\":\"⊎\",\"𝈸\":\"⊏\",\"𝈹\":\"⊐\",\"⨅\":\"⊓\",\"⨆\":\"⊔\",\"⨂\":\"⊗\",\"⍟\":\"⊛\",\"🝱\":\"⊠\",\"🝕\":\"⊡\",\"◁\":\"⊲\",\"▷\":\"⊳\",\"⍣\":\"⋆̈\",\"︴\":\"⌇\",\"◠\":\"⌒\",\"⨽\":\"⌙\",\"⌥\":\"⌤\",\"⧇\":\"⌻\",\"◎\":\"⌾\",\"⦾\":\"⌾\",\"⧅\":\"⍂\",\"⦰\":\"⍉\",\"⏃\":\"⍋\",\"⏂\":\"⍎\",\"⏁\":\"⍕\",\"⏆\":\"⍭\",\"☸\":\"⎈\",\"︵\":\"⏜\",\"︶\":\"⏝\",\"︷\":\"⏞\",\"︸\":\"⏟\",\"︹\":\"⏠\",\"︺\":\"⏡\",\"▱\":\"⏥\",\"⏼\":\"⏻\",\"︱\":\"│\",\"｜\":\"│\",\"┃\":\"│\",\"┏\":\"┌\",\"┣\":\"├\",\"▐\":\"▌\",\"▗\":\"▖\",\"▝\":\"▘\",\"☐\":\"□\",\"￭\":\"▪\",\"▸\":\"▶\",\"►\":\"▶\",\"⳩\":\"☧\",\"🜊\":\"☩\",\"🌒\":\"☽\",\"🌙\":\"☽\",\"⏾\":\"☾\",\"🌘\":\"☾\",\"⧙\":\"⦚\",\"🜺\":\"⧟\",\"⨾\":\"⨟\",\"𐆠\":\"⳨\",\"♩\":\"𝅘𝅥\",\"♪\":\"𝅘𝅥𝅮\",\"⓪\":\"🄍\",\"↺\":\"🄎\",\"˙\":\"ॱ\",\"ൎ\":\"ॱ\",\"－\":\"ー\",\"—\":\"ー\",\"―\":\"ー\",\"─\":\"ー\",\"━\":\"ー\",\"㇐\":\"ー\",\"ꟷ\":\"ー\",\"ᅳ\":\"ー\",\"ㅡ\":\"ー\",\"一\":\"ー\",\"⼀\":\"ー\",\"ᆖ\":\"ーー\",\"ힹ\":\"ーᅡ\",\"ힺ\":\"ーᅥ\",\"ힻ\":\"ーᅥ丨\",\"ힼ\":\"ーᅩ\",\"ᆕ\":\"ーᅮ\",\"ᅴ\":\"ー丨\",\"ㅢ\":\"ー丨\",\"ᆗ\":\"ー丨ᅮ\",\"🄏\":\"$⃠\",\"₤\":\"£\",\"〒\":\"₸\",\"〶\":\"₸\",\"᭜\":\"᭐\",\"꧆\":\"꧐\",\"𑓑\":\"১\",\"೧\":\"౧\",\"ၥ\":\"၁\",\"①\":\"➀\",\"⑩\":\"➉\",\"⏨\":\"₁₀\",\"𝟐\":\"2\",\"𝟚\":\"2\",\"𝟤\":\"2\",\"𝟮\":\"2\",\"𝟸\":\"2\",\"🯲\":\"2\",\"Ꝛ\":\"2\",\"Ƨ\":\"2\",\"Ϩ\":\"2\",\"Ꙅ\":\"2\",\"ᒿ\":\"2\",\"ꛯ\":\"2\",\"ꧏ\":\"٢\",\"۲\":\"٢\",\"૨\":\"२\",\"𑓒\":\"২\",\"೨\":\"౨\",\"②\":\"➁\",\"ƻ\":\"2̵\",\"🄃\":\"2,\",\"⒉\":\"2.\",\"㏵\":\"22日\",\"㍮\":\"22点\",\"㏶\":\"23日\",\"㍯\":\"23点\",\"㏷\":\"24日\",\"㍰\":\"24点\",\"㏸\":\"25日\",\"㏹\":\"26日\",\"㏺\":\"27日\",\"㏻\":\"28日\",\"㏼\":\"29日\",\"㏴\":\"2l日\",\"㍭\":\"2l点\",\"⒛\":\"2O.\",\"㏳\":\"2O日\",\"㍬\":\"2O点\",\"෩\":\"෨ා\",\"෯\":\"෨ී\",\"㏡\":\"2日\",\"㋁\":\"2月\",\"㍚\":\"2点\",\"𝈆\":\"3\",\"𝟑\":\"3\",\"𝟛\":\"3\",\"𝟥\":\"3\",\"𝟯\":\"3\",\"𝟹\":\"3\",\"🯳\":\"3\",\"Ɜ\":\"3\",\"Ȝ\":\"3\",\"Ʒ\":\"3\",\"Ꝫ\":\"3\",\"Ⳍ\":\"3\",\"З\":\"3\",\"Ӡ\":\"3\",\"𖼻\":\"3\",\"𑣊\":\"3\",\"۳\":\"٣\",\"𞣉\":\"٣\",\"૩\":\"३\",\"③\":\"➂\",\"Ҙ\":\"3̦\",\"🄄\":\"3,\",\"⒊\":\"3.\",\"㏾\":\"3l日\",\"㏽\":\"3O日\",\"㏢\":\"3日\",\"㋂\":\"3月\",\"㍛\":\"3点\",\"𝟒\":\"4\",\"𝟜\":\"4\",\"𝟦\":\"4\",\"𝟰\":\"4\",\"𝟺\":\"4\",\"🯴\":\"4\",\"Ꮞ\":\"4\",\"𑢯\":\"4\",\"۴\":\"٤\",\"૪\":\"४\",\"④\":\"➃\",\"🄅\":\"4,\",\"⒋\":\"4.\",\"ᔰ\":\"4·\",\"㏣\":\"4日\",\"㋃\":\"4月\",\"㍜\":\"4点\",\"𝟓\":\"5\",\"𝟝\":\"5\",\"𝟧\":\"5\",\"𝟱\":\"5\",\"𝟻\":\"5\",\"🯵\":\"5\",\"Ƽ\":\"5\",\"𑢻\":\"5\",\"⑤\":\"➄\",\"🄆\":\"5,\",\"⒌\":\"5.\",\"㏤\":\"5日\",\"㋄\":\"5月\",\"㍝\":\"5点\",\"𝟔\":\"6\",\"𝟞\":\"6\",\"𝟨\":\"6\",\"𝟲\":\"6\",\"𝟼\":\"6\",\"🯶\":\"6\",\"Ⳓ\":\"6\",\"б\":\"6\",\"Ꮾ\":\"6\",\"𑣕\":\"6\",\"۶\":\"٦\",\"𑓖\":\"৬\",\"⑥\":\"➅\",\"🄇\":\"6,\",\"⒍\":\"6.\",\"㏥\":\"6日\",\"㋅\":\"6月\",\"㍞\":\"6点\",\"𝈒\":\"7\",\"𝟕\":\"7\",\"𝟟\":\"7\",\"𝟩\":\"7\",\"𝟳\":\"7\",\"𝟽\":\"7\",\"🯷\":\"7\",\"𐓒\":\"7\",\"𑣆\":\"7\",\"⑦\":\"➆\",\"🄈\":\"7,\",\"⒎\":\"7.\",\"㏦\":\"7日\",\"㋆\":\"7月\",\"㍟\":\"7点\",\"ଃ\":\"8\",\"৪\":\"8\",\"੪\":\"8\",\"𞣋\":\"8\",\"𝟖\":\"8\",\"𝟠\":\"8\",\"𝟪\":\"8\",\"𝟴\":\"8\",\"𝟾\":\"8\",\"🯸\":\"8\",\"ȣ\":\"8\",\"Ȣ\":\"8\",\"𐌚\":\"8\",\"૮\":\"८\",\"⑧\":\"➇\",\"🄉\":\"8,\",\"⒏\":\"8.\",\"㏧\":\"8日\",\"㋇\":\"8月\",\"㍠\":\"8点\",\"੧\":\"9\",\"୨\":\"9\",\"৭\":\"9\",\"൭\":\"9\",\"𝟗\":\"9\",\"𝟡\":\"9\",\"𝟫\":\"9\",\"𝟵\":\"9\",\"𝟿\":\"9\",\"🯹\":\"9\",\"Ꝯ\":\"9\",\"Ⳋ\":\"9\",\"𑣌\":\"9\",\"𑢬\":\"9\",\"𑣖\":\"9\",\"१\":\"٩\",\"𑣤\":\"٩\",\"۹\":\"٩\",\"೯\":\"౯\",\"⑨\":\"➈\",\"🄊\":\"9,\",\"⒐\":\"9.\",\"㏨\":\"9日\",\"㋈\":\"9月\",\"㍡\":\"9点\",\"⍺\":\"a\",\"ａ\":\"a\",\"𝐚\":\"a\",\"𝑎\":\"a\",\"𝒂\":\"a\",\"𝒶\":\"a\",\"𝓪\":\"a\",\"𝔞\":\"a\",\"𝕒\":\"a\",\"𝖆\":\"a\",\"𝖺\":\"a\",\"𝗮\":\"a\",\"𝘢\":\"a\",\"𝙖\":\"a\",\"𝚊\":\"a\",\"ɑ\":\"a\",\"α\":\"a\",\"𝛂\":\"a\",\"𝛼\":\"a\",\"𝜶\":\"a\",\"𝝰\":\"a\",\"𝞪\":\"a\",\"а\":\"a\",\"ⷶ\":\"ͣ\",\"Ａ\":\"A\",\"𝐀\":\"A\",\"𝐴\":\"A\",\"𝑨\":\"A\",\"𝒜\":\"A\",\"𝓐\":\"A\",\"𝔄\":\"A\",\"𝔸\":\"A\",\"𝕬\":\"A\",\"𝖠\":\"A\",\"𝗔\":\"A\",\"𝘈\":\"A\",\"𝘼\":\"A\",\"𝙰\":\"A\",\"Α\":\"A\",\"𝚨\":\"A\",\"𝛢\":\"A\",\"𝜜\":\"A\",\"𝝖\":\"A\",\"𝞐\":\"A\",\"А\":\"A\",\"Ꭺ\":\"A\",\"ᗅ\":\"A\",\"ꓮ\":\"A\",\"𖽀\":\"A\",\"𐊠\":\"A\",\"⍶\":\"a̲\",\"ǎ\":\"ă\",\"Ǎ\":\"Ă\",\"ȧ\":\"å\",\"Ȧ\":\"Å\",\"ẚ\":\"ả\",\"℀\":\"a/c\",\"℁\":\"a/s\",\"ꜳ\":\"aa\",\"Ꜳ\":\"AA\",\"æ\":\"ae\",\"ӕ\":\"ae\",\"Æ\":\"AE\",\"Ӕ\":\"AE\",\"ꜵ\":\"ao\",\"Ꜵ\":\"AO\",\"🜇\":\"AR\",\"ꜷ\":\"au\",\"Ꜷ\":\"AU\",\"ꜹ\":\"av\",\"ꜻ\":\"av\",\"Ꜹ\":\"AV\",\"Ꜻ\":\"AV\",\"ꜽ\":\"ay\",\"Ꜽ\":\"AY\",\"ꭺ\":\"ᴀ\",\"∀\":\"Ɐ\",\"𝈗\":\"Ɐ\",\"ᗄ\":\"Ɐ\",\"ꓯ\":\"Ɐ\",\"𐐟\":\"Ɒ\",\"𝐛\":\"b\",\"𝑏\":\"b\",\"𝒃\":\"b\",\"𝒷\":\"b\",\"𝓫\":\"b\",\"𝔟\":\"b\",\"𝕓\":\"b\",\"𝖇\":\"b\",\"𝖻\":\"b\",\"𝗯\":\"b\",\"𝘣\":\"b\",\"𝙗\":\"b\",\"𝚋\":\"b\",\"Ƅ\":\"b\",\"Ь\":\"b\",\"Ꮟ\":\"b\",\"ᑲ\":\"b\",\"ᖯ\":\"b\",\"Ｂ\":\"B\",\"ℬ\":\"B\",\"𝐁\":\"B\",\"𝐵\":\"B\",\"𝑩\":\"B\",\"𝓑\":\"B\",\"𝔅\":\"B\",\"𝔹\":\"B\",\"𝕭\":\"B\",\"𝖡\":\"B\",\"𝗕\":\"B\",\"𝘉\":\"B\",\"𝘽\":\"B\",\"𝙱\":\"B\",\"Ꞵ\":\"B\",\"Β\":\"B\",\"𝚩\":\"B\",\"𝛣\":\"B\",\"𝜝\":\"B\",\"𝝗\":\"B\",\"𝞑\":\"B\",\"В\":\"B\",\"Ᏼ\":\"B\",\"ᗷ\":\"B\",\"ꓐ\":\"B\",\"𐊂\":\"B\",\"𐊡\":\"B\",\"𐌁\":\"B\",\"ɓ\":\"b̔\",\"ᑳ\":\"ḃ\",\"ƃ\":\"b̄\",\"Ƃ\":\"b̄\",\"Б\":\"b̄\",\"ƀ\":\"b̵\",\"ҍ\":\"b̵\",\"Ҍ\":\"b̵\",\"ѣ\":\"b̵\",\"Ѣ\":\"b̵\",\"ᑿ\":\"b·\",\"ᒁ\":\"ḃ·\",\"ᒈ\":\"b'\",\"Ы\":\"bl\",\"в\":\"ʙ\",\"ᏼ\":\"ʙ\",\"ｃ\":\"c\",\"ⅽ\":\"c\",\"𝐜\":\"c\",\"𝑐\":\"c\",\"𝒄\":\"c\",\"𝒸\":\"c\",\"𝓬\":\"c\",\"𝔠\":\"c\",\"𝕔\":\"c\",\"𝖈\":\"c\",\"𝖼\":\"c\",\"𝗰\":\"c\",\"𝘤\":\"c\",\"𝙘\":\"c\",\"𝚌\":\"c\",\"ᴄ\":\"c\",\"ϲ\":\"c\",\"ⲥ\":\"c\",\"с\":\"c\",\"ꮯ\":\"c\",\"𐐽\":\"c\",\"ⷭ\":\"ͨ\",\"🝌\":\"C\",\"𑣲\":\"C\",\"𑣩\":\"C\",\"Ｃ\":\"C\",\"Ⅽ\":\"C\",\"ℂ\":\"C\",\"ℭ\":\"C\",\"𝐂\":\"C\",\"𝐶\":\"C\",\"𝑪\":\"C\",\"𝒞\":\"C\",\"𝓒\":\"C\",\"𝕮\":\"C\",\"𝖢\":\"C\",\"𝗖\":\"C\",\"𝘊\":\"C\",\"𝘾\":\"C\",\"𝙲\":\"C\",\"Ϲ\":\"C\",\"Ⲥ\":\"C\",\"С\":\"C\",\"Ꮯ\":\"C\",\"ꓚ\":\"C\",\"𐊢\":\"C\",\"𐌂\":\"C\",\"𐐕\":\"C\",\"𐔜\":\"C\",\"¢\":\"c̸\",\"ȼ\":\"c̸\",\"₡\":\"C⃫\",\"🅮\":\"C⃠\",\"ç\":\"c̦\",\"ҫ\":\"c̦\",\"Ç\":\"C̦\",\"Ҫ\":\"C̦\",\"Ƈ\":\"C'\",\"℅\":\"c/o\",\"℆\":\"c/u\",\"🅭\":\"㏄\\t⃝\",\"⋴\":\"ꞓ\",\"ɛ\":\"ꞓ\",\"ε\":\"ꞓ\",\"ϵ\":\"ꞓ\",\"𝛆\":\"ꞓ\",\"𝛜\":\"ꞓ\",\"𝜀\":\"ꞓ\",\"𝜖\":\"ꞓ\",\"𝜺\":\"ꞓ\",\"𝝐\":\"ꞓ\",\"𝝴\":\"ꞓ\",\"𝞊\":\"ꞓ\",\"𝞮\":\"ꞓ\",\"𝟄\":\"ꞓ\",\"ⲉ\":\"ꞓ\",\"є\":\"ꞓ\",\"ԑ\":\"ꞓ\",\"ꮛ\":\"ꞓ\",\"𑣎\":\"ꞓ\",\"𐐩\":\"ꞓ\",\"€\":\"Ꞓ\",\"Ⲉ\":\"Ꞓ\",\"Є\":\"Ꞓ\",\"⍷\":\"ꞓ̲\",\"ͽ\":\"ꜿ\",\"Ͽ\":\"Ꜿ\",\"ⅾ\":\"d\",\"ⅆ\":\"d\",\"𝐝\":\"d\",\"𝑑\":\"d\",\"𝒅\":\"d\",\"𝒹\":\"d\",\"𝓭\":\"d\",\"𝔡\":\"d\",\"𝕕\":\"d\",\"𝖉\":\"d\",\"𝖽\":\"d\",\"𝗱\":\"d\",\"𝘥\":\"d\",\"𝙙\":\"d\",\"𝚍\":\"d\",\"ԁ\":\"d\",\"Ꮷ\":\"d\",\"ᑯ\":\"d\",\"ꓒ\":\"d\",\"Ⅾ\":\"D\",\"ⅅ\":\"D\",\"𝐃\":\"D\",\"𝐷\":\"D\",\"𝑫\":\"D\",\"𝒟\":\"D\",\"𝓓\":\"D\",\"𝔇\":\"D\",\"𝔻\":\"D\",\"𝕯\":\"D\",\"𝖣\":\"D\",\"𝗗\":\"D\",\"𝘋\":\"D\",\"𝘿\":\"D\",\"𝙳\":\"D\",\"Ꭰ\":\"D\",\"ᗞ\":\"D\",\"ᗪ\":\"D\",\"ꓓ\":\"D\",\"ɗ\":\"d̔\",\"ɖ\":\"d̨\",\"ƌ\":\"d̄\",\"đ\":\"d̵\",\"Đ\":\"D̵\",\"Ð\":\"D̵\",\"Ɖ\":\"D̵\",\"₫\":\"ḏ̵\",\"ꝺ\":\"Ꝺ\",\"ᑻ\":\"d·\",\"ᒇ\":\"d'\",\"ʤ\":\"dȝ\",\"ǳ\":\"dz\",\"ʣ\":\"dz\",\"ǲ\":\"Dz\",\"Ǳ\":\"DZ\",\"ǆ\":\"dž\",\"ǅ\":\"Dž\",\"Ǆ\":\"DŽ\",\"ʥ\":\"dʑ\",\"ꭰ\":\"ᴅ\",\"⸹\":\"ẟ\",\"δ\":\"ẟ\",\"𝛅\":\"ẟ\",\"𝛿\":\"ẟ\",\"𝜹\":\"ẟ\",\"𝝳\":\"ẟ\",\"𝞭\":\"ẟ\",\"ծ\":\"ẟ\",\"ᕷ\":\"ẟ\",\"℮\":\"e\",\"ｅ\":\"e\",\"ℯ\":\"e\",\"ⅇ\":\"e\",\"𝐞\":\"e\",\"𝑒\":\"e\",\"𝒆\":\"e\",\"𝓮\":\"e\",\"𝔢\":\"e\",\"𝕖\":\"e\",\"𝖊\":\"e\",\"𝖾\":\"e\",\"𝗲\":\"e\",\"𝘦\":\"e\",\"𝙚\":\"e\",\"𝚎\":\"e\",\"ꬲ\":\"e\",\"е\":\"e\",\"ҽ\":\"e\",\"ⷷ\":\"ͤ\",\"⋿\":\"E\",\"Ｅ\":\"E\",\"ℰ\":\"E\",\"𝐄\":\"E\",\"𝐸\":\"E\",\"𝑬\":\"E\",\"𝓔\":\"E\",\"𝔈\":\"E\",\"𝔼\":\"E\",\"𝕰\":\"E\",\"𝖤\":\"E\",\"𝗘\":\"E\",\"𝘌\":\"E\",\"𝙀\":\"E\",\"𝙴\":\"E\",\"Ε\":\"E\",\"𝚬\":\"E\",\"𝛦\":\"E\",\"𝜠\":\"E\",\"𝝚\":\"E\",\"𝞔\":\"E\",\"Е\":\"E\",\"ⴹ\":\"E\",\"Ꭼ\":\"E\",\"ꓰ\":\"E\",\"𑢦\":\"E\",\"𑢮\":\"E\",\"𐊆\":\"E\",\"ě\":\"ĕ\",\"Ě\":\"Ĕ\",\"ɇ\":\"e̸\",\"Ɇ\":\"E̸\",\"ҿ\":\"ę\",\"ꭼ\":\"ᴇ\",\"ə\":\"ǝ\",\"ә\":\"ǝ\",\"∃\":\"Ǝ\",\"ⴺ\":\"Ǝ\",\"ꓱ\":\"Ǝ\",\"ɚ\":\"ǝ˞\",\"ᴔ\":\"ǝo\",\"ꭁ\":\"ǝo̸\",\"ꭂ\":\"ǝo̵\",\"Ә\":\"Ə\",\"𝈡\":\"Ɛ\",\"ℇ\":\"Ɛ\",\"Ԑ\":\"Ɛ\",\"Ꮛ\":\"Ɛ\",\"𖼭\":\"Ɛ\",\"𐐁\":\"Ɛ\",\"ᶟ\":\"ᵋ\",\"ᴈ\":\"ɜ\",\"з\":\"ɜ\",\"ҙ\":\"ɜ̦\",\"𐑂\":\"ɞ\",\"ꞝ\":\"ʚ\",\"𐐪\":\"ʚ\",\"𝐟\":\"f\",\"𝑓\":\"f\",\"𝒇\":\"f\",\"𝒻\":\"f\",\"𝓯\":\"f\",\"𝔣\":\"f\",\"𝕗\":\"f\",\"𝖋\":\"f\",\"𝖿\":\"f\",\"𝗳\":\"f\",\"𝘧\":\"f\",\"𝙛\":\"f\",\"𝚏\":\"f\",\"ꬵ\":\"f\",\"ꞙ\":\"f\",\"ſ\":\"f\",\"ẝ\":\"f\",\"ք\":\"f\",\"𝈓\":\"F\",\"ℱ\":\"F\",\"𝐅\":\"F\",\"𝐹\":\"F\",\"𝑭\":\"F\",\"𝓕\":\"F\",\"𝔉\":\"F\",\"𝔽\":\"F\",\"𝕱\":\"F\",\"𝖥\":\"F\",\"𝗙\":\"F\",\"𝘍\":\"F\",\"𝙁\":\"F\",\"𝙵\":\"F\",\"Ꞙ\":\"F\",\"Ϝ\":\"F\",\"𝟊\":\"F\",\"ᖴ\":\"F\",\"ꓝ\":\"F\",\"𑣂\":\"F\",\"𑢢\":\"F\",\"𐊇\":\"F\",\"𐊥\":\"F\",\"𐔥\":\"F\",\"ƒ\":\"f̦\",\"Ƒ\":\"F̦\",\"ᵮ\":\"f̴\",\"℻\":\"FAX\",\"ﬀ\":\"ff\",\"ﬃ\":\"ffi\",\"ﬄ\":\"ffl\",\"ﬁ\":\"fi\",\"ﬂ\":\"fl\",\"ʩ\":\"fŋ\",\"ᖵ\":\"Ⅎ\",\"ꓞ\":\"Ⅎ\",\"𝈰\":\"ꟻ\",\"ᖷ\":\"ꟻ\",\"ｇ\":\"g\",\"ℊ\":\"g\",\"𝐠\":\"g\",\"𝑔\":\"g\",\"𝒈\":\"g\",\"𝓰\":\"g\",\"𝔤\":\"g\",\"𝕘\":\"g\",\"𝖌\":\"g\",\"𝗀\":\"g\",\"𝗴\":\"g\",\"𝘨\":\"g\",\"𝙜\":\"g\",\"𝚐\":\"g\",\"ɡ\":\"g\",\"ᶃ\":\"g\",\"ƍ\":\"g\",\"ց\":\"g\",\"𝐆\":\"G\",\"𝐺\":\"G\",\"𝑮\":\"G\",\"𝒢\":\"G\",\"𝓖\":\"G\",\"𝔊\":\"G\",\"𝔾\":\"G\",\"𝕲\":\"G\",\"𝖦\":\"G\",\"𝗚\":\"G\",\"𝘎\":\"G\",\"𝙂\":\"G\",\"𝙶\":\"G\",\"Ԍ\":\"G\",\"Ꮐ\":\"G\",\"Ᏻ\":\"G\",\"ꓖ\":\"G\",\"ᶢ\":\"ᵍ\",\"ɠ\":\"g̔\",\"ǧ\":\"ğ\",\"Ǧ\":\"Ğ\",\"ǵ\":\"ģ\",\"ǥ\":\"g̵\",\"Ǥ\":\"G̵\",\"Ɠ\":\"G'\",\"ԍ\":\"ɢ\",\"ꮐ\":\"ɢ\",\"ᏻ\":\"ɢ\",\"ｈ\":\"h\",\"ℎ\":\"h\",\"𝐡\":\"h\",\"𝒉\":\"h\",\"𝒽\":\"h\",\"𝓱\":\"h\",\"𝔥\":\"h\",\"𝕙\":\"h\",\"𝖍\":\"h\",\"𝗁\":\"h\",\"𝗵\":\"h\",\"𝘩\":\"h\",\"𝙝\":\"h\",\"𝚑\":\"h\",\"һ\":\"h\",\"հ\":\"h\",\"Ꮒ\":\"h\",\"Ｈ\":\"H\",\"ℋ\":\"H\",\"ℌ\":\"H\",\"ℍ\":\"H\",\"𝐇\":\"H\",\"𝐻\":\"H\",\"𝑯\":\"H\",\"𝓗\":\"H\",\"𝕳\":\"H\",\"𝖧\":\"H\",\"𝗛\":\"H\",\"𝘏\":\"H\",\"𝙃\":\"H\",\"𝙷\":\"H\",\"Η\":\"H\",\"𝚮\":\"H\",\"𝛨\":\"H\",\"𝜢\":\"H\",\"𝝜\":\"H\",\"𝞖\":\"H\",\"Ⲏ\":\"H\",\"Н\":\"H\",\"Ꮋ\":\"H\",\"ᕼ\":\"H\",\"ꓧ\":\"H\",\"𐋏\":\"H\",\"ᵸ\":\"ᴴ\",\"ɦ\":\"h̔\",\"ꚕ\":\"h̔\",\"Ᏺ\":\"h̔\",\"Ⱨ\":\"H̩\",\"Ң\":\"H̩\",\"ħ\":\"h̵\",\"ℏ\":\"h̵\",\"ћ\":\"h̵\",\"Ħ\":\"H̵\",\"Ӊ\":\"H̦\",\"Ӈ\":\"H̦\",\"н\":\"ʜ\",\"ꮋ\":\"ʜ\",\"ң\":\"ʜ̩\",\"ӊ\":\"ʜ̦\",\"ӈ\":\"ʜ̦\",\"Ԋ\":\"Ƕ\",\"ꮀ\":\"ⱶ\",\"Ͱ\":\"Ⱶ\",\"Ꭸ\":\"Ⱶ\",\"Ꮀ\":\"Ⱶ\",\"ꚱ\":\"Ⱶ\",\"ꞕ\":\"ꜧ\",\"˛\":\"i\",\"⍳\":\"i\",\"ｉ\":\"i\",\"ⅰ\":\"i\",\"ℹ\":\"i\",\"ⅈ\":\"i\",\"𝐢\":\"i\",\"𝑖\":\"i\",\"𝒊\":\"i\",\"𝒾\":\"i\",\"𝓲\":\"i\",\"𝔦\":\"i\",\"𝕚\":\"i\",\"𝖎\":\"i\",\"𝗂\":\"i\",\"𝗶\":\"i\",\"𝘪\":\"i\",\"𝙞\":\"i\",\"𝚒\":\"i\",\"ı\":\"i\",\"𝚤\":\"i\",\"ɪ\":\"i\",\"ɩ\":\"i\",\"ι\":\"i\",\"ι\":\"i\",\"ͺ\":\"i\",\"𝛊\":\"i\",\"𝜄\":\"i\",\"𝜾\":\"i\",\"𝝸\":\"i\",\"𝞲\":\"i\",\"і\":\"i\",\"ꙇ\":\"i\",\"ӏ\":\"i\",\"ꭵ\":\"i\",\"Ꭵ\":\"i\",\"𑣃\":\"i\",\"ⓛ\":\"Ⓘ\",\"⍸\":\"i̲\",\"ǐ\":\"ĭ\",\"Ǐ\":\"Ĭ\",\"ɨ\":\"i̵\",\"ᵻ\":\"i̵\",\"ᵼ\":\"i̵\",\"ⅱ\":\"ii\",\"ⅲ\":\"iii\",\"ĳ\":\"ij\",\"ⅳ\":\"iv\",\"ⅸ\":\"ix\",\"ｊ\":\"j\",\"ⅉ\":\"j\",\"𝐣\":\"j\",\"𝑗\":\"j\",\"𝒋\":\"j\",\"𝒿\":\"j\",\"𝓳\":\"j\",\"𝔧\":\"j\",\"𝕛\":\"j\",\"𝖏\":\"j\",\"𝗃\":\"j\",\"𝗷\":\"j\",\"𝘫\":\"j\",\"𝙟\":\"j\",\"𝚓\":\"j\",\"ϳ\":\"j\",\"ј\":\"j\",\"Ｊ\":\"J\",\"𝐉\":\"J\",\"𝐽\":\"J\",\"𝑱\":\"J\",\"𝒥\":\"J\",\"𝓙\":\"J\",\"𝔍\":\"J\",\"𝕁\":\"J\",\"𝕵\":\"J\",\"𝖩\":\"J\",\"𝗝\":\"J\",\"𝘑\":\"J\",\"𝙅\":\"J\",\"𝙹\":\"J\",\"Ʝ\":\"J\",\"Ϳ\":\"J\",\"Ј\":\"J\",\"Ꭻ\":\"J\",\"ᒍ\":\"J\",\"ꓙ\":\"J\",\"ɉ\":\"j̵\",\"Ɉ\":\"J̵\",\"ᒙ\":\"J·\",\"𝚥\":\"ȷ\",\"յ\":\"ȷ\",\"ꭻ\":\"ᴊ\",\"𝐤\":\"k\",\"𝑘\":\"k\",\"𝒌\":\"k\",\"𝓀\":\"k\",\"𝓴\":\"k\",\"𝔨\":\"k\",\"𝕜\":\"k\",\"𝖐\":\"k\",\"𝗄\":\"k\",\"𝗸\":\"k\",\"𝘬\":\"k\",\"𝙠\":\"k\",\"𝚔\":\"k\",\"K\":\"K\",\"Ｋ\":\"K\",\"𝐊\":\"K\",\"𝐾\":\"K\",\"𝑲\":\"K\",\"𝒦\":\"K\",\"𝓚\":\"K\",\"𝔎\":\"K\",\"𝕂\":\"K\",\"𝕶\":\"K\",\"𝖪\":\"K\",\"𝗞\":\"K\",\"𝘒\":\"K\",\"𝙆\":\"K\",\"𝙺\":\"K\",\"Κ\":\"K\",\"𝚱\":\"K\",\"𝛫\":\"K\",\"𝜥\":\"K\",\"𝝟\":\"K\",\"𝞙\":\"K\",\"Ⲕ\":\"K\",\"К\":\"K\",\"Ꮶ\":\"K\",\"ᛕ\":\"K\",\"ꓗ\":\"K\",\"𐔘\":\"K\",\"ƙ\":\"k̔\",\"Ⱪ\":\"K̩\",\"Қ\":\"K̩\",\"₭\":\"K̵\",\"Ꝁ\":\"K̵\",\"Ҟ\":\"K̵\",\"Ƙ\":\"K'\",\"׀\":\"l\",\"|\":\"l\",\"∣\":\"l\",\"⏽\":\"l\",\"￨\":\"l\",\"١\":\"l\",\"۱\":\"l\",\"𐌠\":\"l\",\"𞣇\":\"l\",\"𝟏\":\"l\",\"𝟙\":\"l\",\"𝟣\":\"l\",\"𝟭\":\"l\",\"𝟷\":\"l\",\"🯱\":\"l\",\"I\":\"l\",\"Ｉ\":\"l\",\"Ⅰ\":\"l\",\"ℐ\":\"l\",\"ℑ\":\"l\",\"𝐈\":\"l\",\"𝐼\":\"l\",\"𝑰\":\"l\",\"𝓘\":\"l\",\"𝕀\":\"l\",\"𝕴\":\"l\",\"𝖨\":\"l\",\"𝗜\":\"l\",\"𝘐\":\"l\",\"𝙄\":\"l\",\"𝙸\":\"l\",\"Ɩ\":\"l\",\"ｌ\":\"l\",\"ⅼ\":\"l\",\"ℓ\":\"l\",\"𝐥\":\"l\",\"𝑙\":\"l\",\"𝒍\":\"l\",\"𝓁\":\"l\",\"𝓵\":\"l\",\"𝔩\":\"l\",\"𝕝\":\"l\",\"𝖑\":\"l\",\"𝗅\":\"l\",\"𝗹\":\"l\",\"𝘭\":\"l\",\"𝙡\":\"l\",\"𝚕\":\"l\",\"ǀ\":\"l\",\"Ι\":\"l\",\"𝚰\":\"l\",\"𝛪\":\"l\",\"𝜤\":\"l\",\"𝝞\":\"l\",\"𝞘\":\"l\",\"Ⲓ\":\"l\",\"І\":\"l\",\"Ӏ\":\"l\",\"ו\":\"l\",\"ן\":\"l\",\"ا\":\"l\",\"𞸀\":\"l\",\"𞺀\":\"l\",\"ﺎ\":\"l\",\"ﺍ\":\"l\",\"ߊ\":\"l\",\"ⵏ\":\"l\",\"ᛁ\":\"l\",\"ꓲ\":\"l\",\"𖼨\":\"l\",\"𐊊\":\"l\",\"𐌉\":\"l\",\"𝈪\":\"L\",\"Ⅼ\":\"L\",\"ℒ\":\"L\",\"𝐋\":\"L\",\"𝐿\":\"L\",\"𝑳\":\"L\",\"𝓛\":\"L\",\"𝔏\":\"L\",\"𝕃\":\"L\",\"𝕷\":\"L\",\"𝖫\":\"L\",\"𝗟\":\"L\",\"𝘓\":\"L\",\"𝙇\":\"L\",\"𝙻\":\"L\",\"Ⳑ\":\"L\",\"Ꮮ\":\"L\",\"ᒪ\":\"L\",\"ꓡ\":\"L\",\"𖼖\":\"L\",\"𑢣\":\"L\",\"𑢲\":\"L\",\"𐐛\":\"L\",\"𐔦\":\"L\",\"ﴼ\":\"l̋\",\"ﴽ\":\"l̋\",\"ł\":\"l̸\",\"Ł\":\"L̸\",\"ɭ\":\"l̨\",\"Ɨ\":\"l̵\",\"ƚ\":\"l̵\",\"ɫ\":\"l̴\",\"إ\":\"lٕ\",\"ﺈ\":\"lٕ\",\"ﺇ\":\"lٕ\",\"ٳ\":\"lٕ\",\"ŀ\":\"l·\",\"Ŀ\":\"l·\",\"ᒷ\":\"l·\",\"🄂\":\"l,\",\"⒈\":\"l.\",\"ױ\":\"l'\",\"⒓\":\"l2.\",\"㏫\":\"l2日\",\"㋋\":\"l2月\",\"㍤\":\"l2点\",\"⒔\":\"l3.\",\"㏬\":\"l3日\",\"㍥\":\"l3点\",\"⒕\":\"l4.\",\"㏭\":\"l4日\",\"㍦\":\"l4点\",\"⒖\":\"l5.\",\"㏮\":\"l5日\",\"㍧\":\"l5点\",\"⒗\":\"l6.\",\"㏯\":\"l6日\",\"㍨\":\"l6点\",\"⒘\":\"l7.\",\"㏰\":\"l7日\",\"㍩\":\"l7点\",\"⒙\":\"l8.\",\"㏱\":\"l8日\",\"㍪\":\"l8点\",\"⒚\":\"l9.\",\"㏲\":\"l9日\",\"㍫\":\"l9点\",\"ǉ\":\"lj\",\"Ĳ\":\"lJ\",\"ǈ\":\"Lj\",\"Ǉ\":\"LJ\",\"‖\":\"ll\",\"∥\":\"ll\",\"Ⅱ\":\"ll\",\"ǁ\":\"ll\",\"װ\":\"ll\",\"𐆙\":\"l̵l̵\",\"⒒\":\"ll.\",\"Ⅲ\":\"lll\",\"𐆘\":\"l̵l̵S̵\",\"㏪\":\"ll日\",\"㋊\":\"ll月\",\"㍣\":\"ll点\",\"Ю\":\"lO\",\"⒑\":\"lO.\",\"㏩\":\"lO日\",\"㋉\":\"lO月\",\"㍢\":\"lO点\",\"ʪ\":\"ls\",\"₶\":\"lt\",\"Ⅳ\":\"lV\",\"Ⅸ\":\"lX\",\"ɮ\":\"lȝ\",\"ʫ\":\"lz\",\"أ\":\"lٴ\",\"ﺄ\":\"lٴ\",\"ﺃ\":\"lٴ\",\"ٲ\":\"lٴ\",\"ٵ\":\"lٴ\",\"ﷳ\":\"lكبر\",\"ﷲ\":\"lللّٰo\",\"㏠\":\"l日\",\"㋀\":\"l月\",\"㍙\":\"l点\",\"ⳑ\":\"ʟ\",\"ꮮ\":\"ʟ\",\"𐑃\":\"ʟ\",\"Ｍ\":\"M\",\"Ⅿ\":\"M\",\"ℳ\":\"M\",\"𝐌\":\"M\",\"𝑀\":\"M\",\"𝑴\":\"M\",\"𝓜\":\"M\",\"𝔐\":\"M\",\"𝕄\":\"M\",\"𝕸\":\"M\",\"𝖬\":\"M\",\"𝗠\":\"M\",\"𝘔\":\"M\",\"𝙈\":\"M\",\"𝙼\":\"M\",\"Μ\":\"M\",\"𝚳\":\"M\",\"𝛭\":\"M\",\"𝜧\":\"M\",\"𝝡\":\"M\",\"𝞛\":\"M\",\"Ϻ\":\"M\",\"Ⲙ\":\"M\",\"М\":\"M\",\"Ꮇ\":\"M\",\"ᗰ\":\"M\",\"ᛖ\":\"M\",\"ꓟ\":\"M\",\"𐊰\":\"M\",\"𐌑\":\"M\",\"Ӎ\":\"M̦\",\"🝫\":\"MB\",\"ⷨ\":\"ᷟ\",\"𝐧\":\"n\",\"𝑛\":\"n\",\"𝒏\":\"n\",\"𝓃\":\"n\",\"𝓷\":\"n\",\"𝔫\":\"n\",\"𝕟\":\"n\",\"𝖓\":\"n\",\"𝗇\":\"n\",\"𝗻\":\"n\",\"𝘯\":\"n\",\"𝙣\":\"n\",\"𝚗\":\"n\",\"ո\":\"n\",\"ռ\":\"n\",\"Ｎ\":\"N\",\"ℕ\":\"N\",\"𝐍\":\"N\",\"𝑁\":\"N\",\"𝑵\":\"N\",\"𝒩\":\"N\",\"𝓝\":\"N\",\"𝔑\":\"N\",\"𝕹\":\"N\",\"𝖭\":\"N\",\"𝗡\":\"N\",\"𝘕\":\"N\",\"𝙉\":\"N\",\"𝙽\":\"N\",\"Ν\":\"N\",\"𝚴\":\"N\",\"𝛮\":\"N\",\"𝜨\":\"N\",\"𝝢\":\"N\",\"𝞜\":\"N\",\"Ⲛ\":\"N\",\"ꓠ\":\"N\",\"𐔓\":\"N\",\"𐆎\":\"N̊\",\"ɳ\":\"n̨\",\"ƞ\":\"n̩\",\"η\":\"n̩\",\"𝛈\":\"n̩\",\"𝜂\":\"n̩\",\"𝜼\":\"n̩\",\"𝝶\":\"n̩\",\"𝞰\":\"n̩\",\"Ɲ\":\"N̦\",\"ᵰ\":\"n̴\",\"ǌ\":\"nj\",\"ǋ\":\"Nj\",\"Ǌ\":\"NJ\",\"№\":\"No\",\"ͷ\":\"ᴎ\",\"и\":\"ᴎ\",\"𐑍\":\"ᴎ\",\"ņ\":\"ɲ\",\"ం\":\"o\",\"ಂ\":\"o\",\"ം\":\"o\",\"ං\":\"o\",\"०\":\"o\",\"੦\":\"o\",\"૦\":\"o\",\"௦\":\"o\",\"౦\":\"o\",\"೦\":\"o\",\"൦\":\"o\",\"๐\":\"o\",\"໐\":\"o\",\"၀\":\"o\",\"٥\":\"o\",\"۵\":\"o\",\"ｏ\":\"o\",\"ℴ\":\"o\",\"𝐨\":\"o\",\"𝑜\":\"o\",\"𝒐\":\"o\",\"𝓸\":\"o\",\"𝔬\":\"o\",\"𝕠\":\"o\",\"𝖔\":\"o\",\"𝗈\":\"o\",\"𝗼\":\"o\",\"𝘰\":\"o\",\"𝙤\":\"o\",\"𝚘\":\"o\",\"ᴏ\":\"o\",\"ᴑ\":\"o\",\"ꬽ\":\"o\",\"ο\":\"o\",\"𝛐\":\"o\",\"𝜊\":\"o\",\"𝝄\":\"o\",\"𝝾\":\"o\",\"𝞸\":\"o\",\"σ\":\"o\",\"𝛔\":\"o\",\"𝜎\":\"o\",\"𝝈\":\"o\",\"𝞂\":\"o\",\"𝞼\":\"o\",\"ⲟ\":\"o\",\"о\":\"o\",\"ჿ\":\"o\",\"օ\":\"o\",\"ס\":\"o\",\"ه\":\"o\",\"𞸤\":\"o\",\"𞹤\":\"o\",\"𞺄\":\"o\",\"ﻫ\":\"o\",\"ﻬ\":\"o\",\"ﻪ\":\"o\",\"ﻩ\":\"o\",\"ھ\":\"o\",\"ﮬ\":\"o\",\"ﮭ\":\"o\",\"ﮫ\":\"o\",\"ﮪ\":\"o\",\"ہ\":\"o\",\"ﮨ\":\"o\",\"ﮩ\":\"o\",\"ﮧ\":\"o\",\"ﮦ\":\"o\",\"ە\":\"o\",\"ഠ\":\"o\",\"ဝ\":\"o\",\"𐓪\":\"o\",\"𑣈\":\"o\",\"𑣗\":\"o\",\"𐐬\":\"o\",\"߀\":\"O\",\"০\":\"O\",\"୦\":\"O\",\"〇\":\"O\",\"𑓐\":\"O\",\"𑣠\":\"O\",\"𝟎\":\"O\",\"𝟘\":\"O\",\"𝟢\":\"O\",\"𝟬\":\"O\",\"𝟶\":\"O\",\"🯰\":\"O\",\"Ｏ\":\"O\",\"𝐎\":\"O\",\"𝑂\":\"O\",\"𝑶\":\"O\",\"𝒪\":\"O\",\"𝓞\":\"O\",\"𝔒\":\"O\",\"𝕆\":\"O\",\"𝕺\":\"O\",\"𝖮\":\"O\",\"𝗢\":\"O\",\"𝘖\":\"O\",\"𝙊\":\"O\",\"𝙾\":\"O\",\"Ο\":\"O\",\"𝚶\":\"O\",\"𝛰\":\"O\",\"𝜪\":\"O\",\"𝝤\":\"O\",\"𝞞\":\"O\",\"Ⲟ\":\"O\",\"О\":\"O\",\"Օ\":\"O\",\"ⵔ\":\"O\",\"ዐ\":\"O\",\"ଠ\":\"O\",\"𐓂\":\"O\",\"ꓳ\":\"O\",\"𑢵\":\"O\",\"𐊒\":\"O\",\"𐊫\":\"O\",\"𐐄\":\"O\",\"𐔖\":\"O\",\"⁰\":\"º\",\"ᵒ\":\"º\",\"ǒ\":\"ŏ\",\"Ǒ\":\"Ŏ\",\"ۿ\":\"ô\",\"Ő\":\"Ö\",\"ø\":\"o̸\",\"ꬾ\":\"o̸\",\"Ø\":\"O̸\",\"ⵁ\":\"O̸\",\"Ǿ\":\"Ó̸\",\"ɵ\":\"o̵\",\"ꝋ\":\"o̵\",\"ө\":\"o̵\",\"ѳ\":\"o̵\",\"ꮎ\":\"o̵\",\"ꮻ\":\"o̵\",\"⊖\":\"O̵\",\"⊝\":\"O̵\",\"⍬\":\"O̵\",\"𝈚\":\"O̵\",\"🜔\":\"O̵\",\"Ɵ\":\"O̵\",\"Ꝋ\":\"O̵\",\"θ\":\"O̵\",\"ϑ\":\"O̵\",\"𝛉\":\"O̵\",\"𝛝\":\"O̵\",\"𝜃\":\"O̵\",\"𝜗\":\"O̵\",\"𝜽\":\"O̵\",\"𝝑\":\"O̵\",\"𝝷\":\"O̵\",\"𝞋\":\"O̵\",\"𝞱\":\"O̵\",\"𝟅\":\"O̵\",\"Θ\":\"O̵\",\"ϴ\":\"O̵\",\"𝚯\":\"O̵\",\"𝚹\":\"O̵\",\"𝛩\":\"O̵\",\"𝛳\":\"O̵\",\"𝜣\":\"O̵\",\"𝜭\":\"O̵\",\"𝝝\":\"O̵\",\"𝝧\":\"O̵\",\"𝞗\":\"O̵\",\"𝞡\":\"O̵\",\"Ө\":\"O̵\",\"Ѳ\":\"O̵\",\"ⴱ\":\"O̵\",\"Ꮎ\":\"O̵\",\"Ꮻ\":\"O̵\",\"ꭴ\":\"ơ\",\"ﳙ\":\"oٰ\",\"🄁\":\"O,\",\"🄀\":\"O.\",\"ơ\":\"o'\",\"Ơ\":\"O'\",\"Ꭴ\":\"O'\",\"%\":\"º/₀\",\"٪\":\"º/₀\",\"⁒\":\"º/₀\",\"‰\":\"º/₀₀\",\"؉\":\"º/₀₀\",\"‱\":\"º/₀₀₀\",\"؊\":\"º/₀₀₀\",\"œ\":\"oe\",\"Œ\":\"OE\",\"ɶ\":\"oᴇ\",\"∞\":\"oo\",\"ꝏ\":\"oo\",\"ꚙ\":\"oo\",\"Ꝏ\":\"OO\",\"Ꚙ\":\"OO\",\"ﳗ\":\"oج\",\"ﱑ\":\"oج\",\"ﳘ\":\"oم\",\"ﱒ\":\"oم\",\"ﶓ\":\"oمج\",\"ﶔ\":\"oمم\",\"ﱓ\":\"oى\",\"ﱔ\":\"oى\",\"ൟ\":\"oരo\",\"တ\":\"oာ\",\"㍘\":\"O点\",\"ↄ\":\"ɔ\",\"ᴐ\":\"ɔ\",\"ͻ\":\"ɔ\",\"𐑋\":\"ɔ\",\"Ↄ\":\"Ɔ\",\"Ͻ\":\"Ɔ\",\"ꓛ\":\"Ɔ\",\"𐐣\":\"Ɔ\",\"ꬿ\":\"ɔ̸\",\"ꭢ\":\"ɔe\",\"𐐿\":\"ɷ\",\"⍴\":\"p\",\"ｐ\":\"p\",\"𝐩\":\"p\",\"𝑝\":\"p\",\"𝒑\":\"p\",\"𝓅\":\"p\",\"𝓹\":\"p\",\"𝔭\":\"p\",\"𝕡\":\"p\",\"𝖕\":\"p\",\"𝗉\":\"p\",\"𝗽\":\"p\",\"𝘱\":\"p\",\"𝙥\":\"p\",\"𝚙\":\"p\",\"ρ\":\"p\",\"ϱ\":\"p\",\"𝛒\":\"p\",\"𝛠\":\"p\",\"𝜌\":\"p\",\"𝜚\":\"p\",\"𝝆\":\"p\",\"𝝔\":\"p\",\"𝞀\":\"p\",\"𝞎\":\"p\",\"𝞺\":\"p\",\"𝟈\":\"p\",\"ⲣ\":\"p\",\"р\":\"p\",\"Ｐ\":\"P\",\"ℙ\":\"P\",\"𝐏\":\"P\",\"𝑃\":\"P\",\"𝑷\":\"P\",\"𝒫\":\"P\",\"𝓟\":\"P\",\"𝔓\":\"P\",\"𝕻\":\"P\",\"𝖯\":\"P\",\"𝗣\":\"P\",\"𝘗\":\"P\",\"𝙋\":\"P\",\"𝙿\":\"P\",\"Ρ\":\"P\",\"𝚸\":\"P\",\"𝛲\":\"P\",\"𝜬\":\"P\",\"𝝦\":\"P\",\"𝞠\":\"P\",\"Ⲣ\":\"P\",\"Р\":\"P\",\"Ꮲ\":\"P\",\"ᑭ\":\"P\",\"ꓑ\":\"P\",\"𐊕\":\"P\",\"ƥ\":\"p̔\",\"ᵽ\":\"p̵\",\"ᑷ\":\"p·\",\"ᒆ\":\"P'\",\"ᴩ\":\"ᴘ\",\"ꮲ\":\"ᴘ\",\"φ\":\"ɸ\",\"ϕ\":\"ɸ\",\"𝛗\":\"ɸ\",\"𝛟\":\"ɸ\",\"𝜑\":\"ɸ\",\"𝜙\":\"ɸ\",\"𝝋\":\"ɸ\",\"𝝓\":\"ɸ\",\"𝞅\":\"ɸ\",\"𝞍\":\"ɸ\",\"𝞿\":\"ɸ\",\"𝟇\":\"ɸ\",\"ⲫ\":\"ɸ\",\"ф\":\"ɸ\",\"𝐪\":\"q\",\"𝑞\":\"q\",\"𝒒\":\"q\",\"𝓆\":\"q\",\"𝓺\":\"q\",\"𝔮\":\"q\",\"𝕢\":\"q\",\"𝖖\":\"q\",\"𝗊\":\"q\",\"𝗾\":\"q\",\"𝘲\":\"q\",\"𝙦\":\"q\",\"𝚚\":\"q\",\"ԛ\":\"q\",\"գ\":\"q\",\"զ\":\"q\",\"ℚ\":\"Q\",\"𝐐\":\"Q\",\"𝑄\":\"Q\",\"𝑸\":\"Q\",\"𝒬\":\"Q\",\"𝓠\":\"Q\",\"𝔔\":\"Q\",\"𝕼\":\"Q\",\"𝖰\":\"Q\",\"𝗤\":\"Q\",\"𝘘\":\"Q\",\"𝙌\":\"Q\",\"𝚀\":\"Q\",\"ⵕ\":\"Q\",\"ʠ\":\"q̔\",\"🜀\":\"QE\",\"ᶐ\":\"ɋ\",\"ᴋ\":\"ĸ\",\"κ\":\"ĸ\",\"ϰ\":\"ĸ\",\"𝛋\":\"ĸ\",\"𝛞\":\"ĸ\",\"𝜅\":\"ĸ\",\"𝜘\":\"ĸ\",\"𝜿\":\"ĸ\",\"𝝒\":\"ĸ\",\"𝝹\":\"ĸ\",\"𝞌\":\"ĸ\",\"𝞳\":\"ĸ\",\"𝟆\":\"ĸ\",\"ⲕ\":\"ĸ\",\"к\":\"ĸ\",\"ꮶ\":\"ĸ\",\"қ\":\"ĸ̩\",\"ҟ\":\"ĸ̵\",\"𝐫\":\"r\",\"𝑟\":\"r\",\"𝒓\":\"r\",\"𝓇\":\"r\",\"𝓻\":\"r\",\"𝔯\":\"r\",\"𝕣\":\"r\",\"𝖗\":\"r\",\"𝗋\":\"r\",\"𝗿\":\"r\",\"𝘳\":\"r\",\"𝙧\":\"r\",\"𝚛\":\"r\",\"ꭇ\":\"r\",\"ꭈ\":\"r\",\"ᴦ\":\"r\",\"ⲅ\":\"r\",\"г\":\"r\",\"ꮁ\":\"r\",\"𝈖\":\"R\",\"ℛ\":\"R\",\"ℜ\":\"R\",\"ℝ\":\"R\",\"𝐑\":\"R\",\"𝑅\":\"R\",\"𝑹\":\"R\",\"𝓡\":\"R\",\"𝕽\":\"R\",\"𝖱\":\"R\",\"𝗥\":\"R\",\"𝘙\":\"R\",\"𝙍\":\"R\",\"𝚁\":\"R\",\"Ʀ\":\"R\",\"Ꭱ\":\"R\",\"Ꮢ\":\"R\",\"𐒴\":\"R\",\"ᖇ\":\"R\",\"ꓣ\":\"R\",\"𖼵\":\"R\",\"ɽ\":\"r̨\",\"ɼ\":\"r̩\",\"ɍ\":\"r̵\",\"ғ\":\"r̵\",\"ᵲ\":\"r̴\",\"ґ\":\"r'\",\"𑣣\":\"rn\",\"m\":\"rn\",\"ⅿ\":\"rn\",\"𝐦\":\"rn\",\"𝑚\":\"rn\",\"𝒎\":\"rn\",\"𝓂\":\"rn\",\"𝓶\":\"rn\",\"𝔪\":\"rn\",\"𝕞\":\"rn\",\"𝖒\":\"rn\",\"𝗆\":\"rn\",\"𝗺\":\"rn\",\"𝘮\":\"rn\",\"𝙢\":\"rn\",\"𝚖\":\"rn\",\"𑜀\":\"rn\",\"₥\":\"rn̸\",\"ɱ\":\"rn̦\",\"ᵯ\":\"rn̴\",\"₨\":\"Rs\",\"ꭱ\":\"ʀ\",\"ꮢ\":\"ʀ\",\"я\":\"ᴙ\",\"ᵳ\":\"ɾ̴\",\"℩\":\"ɿ\",\"ｓ\":\"s\",\"𝐬\":\"s\",\"𝑠\":\"s\",\"𝒔\":\"s\",\"𝓈\":\"s\",\"𝓼\":\"s\",\"𝔰\":\"s\",\"𝕤\":\"s\",\"𝖘\":\"s\",\"𝗌\":\"s\",\"𝘀\":\"s\",\"𝘴\":\"s\",\"𝙨\":\"s\",\"𝚜\":\"s\",\"ꜱ\":\"s\",\"ƽ\":\"s\",\"ѕ\":\"s\",\"ꮪ\":\"s\",\"𑣁\":\"s\",\"𐑈\":\"s\",\"Ｓ\":\"S\",\"𝐒\":\"S\",\"𝑆\":\"S\",\"𝑺\":\"S\",\"𝒮\":\"S\",\"𝓢\":\"S\",\"𝔖\":\"S\",\"𝕊\":\"S\",\"𝕾\":\"S\",\"𝖲\":\"S\",\"𝗦\":\"S\",\"𝘚\":\"S\",\"𝙎\":\"S\",\"𝚂\":\"S\",\"Ѕ\":\"S\",\"Տ\":\"S\",\"Ꮥ\":\"S\",\"Ꮪ\":\"S\",\"ꓢ\":\"S\",\"𖼺\":\"S\",\"𐊖\":\"S\",\"𐐠\":\"S\",\"ʂ\":\"s̨\",\"ᵴ\":\"s̴\",\"ꞵ\":\"ß\",\"β\":\"ß\",\"ϐ\":\"ß\",\"𝛃\":\"ß\",\"𝛽\":\"ß\",\"𝜷\":\"ß\",\"𝝱\":\"ß\",\"𝞫\":\"ß\",\"Ᏸ\":\"ß\",\"🝜\":\"sss\",\"ﬆ\":\"st\",\"∫\":\"ʃ\",\"ꭍ\":\"ʃ\",\"∑\":\"Ʃ\",\"⅀\":\"Ʃ\",\"Σ\":\"Ʃ\",\"𝚺\":\"Ʃ\",\"𝛴\":\"Ʃ\",\"𝜮\":\"Ʃ\",\"𝝨\":\"Ʃ\",\"𝞢\":\"Ʃ\",\"ⵉ\":\"Ʃ\",\"∬\":\"ʃʃ\",\"∭\":\"ʃʃʃ\",\"⨌\":\"ʃʃʃʃ\",\"𝐭\":\"t\",\"𝑡\":\"t\",\"𝒕\":\"t\",\"𝓉\":\"t\",\"𝓽\":\"t\",\"𝔱\":\"t\",\"𝕥\":\"t\",\"𝖙\":\"t\",\"𝗍\":\"t\",\"𝘁\":\"t\",\"𝘵\":\"t\",\"𝙩\":\"t\",\"𝚝\":\"t\",\"⊤\":\"T\",\"⟙\":\"T\",\"🝨\":\"T\",\"Ｔ\":\"T\",\"𝐓\":\"T\",\"𝑇\":\"T\",\"𝑻\":\"T\",\"𝒯\":\"T\",\"𝓣\":\"T\",\"𝔗\":\"T\",\"𝕋\":\"T\",\"𝕿\":\"T\",\"𝖳\":\"T\",\"𝗧\":\"T\",\"𝘛\":\"T\",\"𝙏\":\"T\",\"𝚃\":\"T\",\"Τ\":\"T\",\"𝚻\":\"T\",\"𝛵\":\"T\",\"𝜯\":\"T\",\"𝝩\":\"T\",\"𝞣\":\"T\",\"Ⲧ\":\"T\",\"Т\":\"T\",\"Ꭲ\":\"T\",\"ꓔ\":\"T\",\"𖼊\":\"T\",\"𑢼\":\"T\",\"𐊗\":\"T\",\"𐊱\":\"T\",\"𐌕\":\"T\",\"ƭ\":\"t̔\",\"⍡\":\"T̈\",\"Ⱦ\":\"T̸\",\"Ț\":\"Ţ\",\"Ʈ\":\"T̨\",\"Ҭ\":\"T̩\",\"₮\":\"T⃫\",\"ŧ\":\"t̵\",\"Ŧ\":\"T̵\",\"ᵵ\":\"t̴\",\"Ⴀ\":\"Ꞇ\",\"Ꜩ\":\"T3\",\"ʨ\":\"tɕ\",\"℡\":\"TEL\",\"ꝷ\":\"tf\",\"ʦ\":\"ts\",\"ʧ\":\"tʃ\",\"ꜩ\":\"tȝ\",\"τ\":\"ᴛ\",\"𝛕\":\"ᴛ\",\"𝜏\":\"ᴛ\",\"𝝉\":\"ᴛ\",\"𝞃\":\"ᴛ\",\"𝞽\":\"ᴛ\",\"т\":\"ᴛ\",\"ꭲ\":\"ᴛ\",\"ҭ\":\"ᴛ̩\",\"ţ\":\"ƫ\",\"ț\":\"ƫ\",\"Ꮏ\":\"ƫ\",\"𝐮\":\"u\",\"𝑢\":\"u\",\"𝒖\":\"u\",\"𝓊\":\"u\",\"𝓾\":\"u\",\"𝔲\":\"u\",\"𝕦\":\"u\",\"𝖚\":\"u\",\"𝗎\":\"u\",\"𝘂\":\"u\",\"𝘶\":\"u\",\"𝙪\":\"u\",\"𝚞\":\"u\",\"ꞟ\":\"u\",\"ᴜ\":\"u\",\"ꭎ\":\"u\",\"ꭒ\":\"u\",\"ʋ\":\"u\",\"υ\":\"u\",\"𝛖\":\"u\",\"𝜐\":\"u\",\"𝝊\":\"u\",\"𝞄\":\"u\",\"𝞾\":\"u\",\"ս\":\"u\",\"𐓶\":\"u\",\"𑣘\":\"u\",\"∪\":\"U\",\"⋃\":\"U\",\"𝐔\":\"U\",\"𝑈\":\"U\",\"𝑼\":\"U\",\"𝒰\":\"U\",\"𝓤\":\"U\",\"𝔘\":\"U\",\"𝕌\":\"U\",\"𝖀\":\"U\",\"𝖴\":\"U\",\"𝗨\":\"U\",\"𝘜\":\"U\",\"𝙐\":\"U\",\"𝚄\":\"U\",\"Ս\":\"U\",\"ሀ\":\"U\",\"𐓎\":\"U\",\"ᑌ\":\"U\",\"ꓴ\":\"U\",\"𖽂\":\"U\",\"𑢸\":\"U\",\"ǔ\":\"ŭ\",\"Ǔ\":\"Ŭ\",\"ᵾ\":\"u̵\",\"ꮜ\":\"u̵\",\"Ʉ\":\"U̵\",\"Ꮜ\":\"U̵\",\"ᑘ\":\"U·\",\"ᑧ\":\"U'\",\"ᵫ\":\"ue\",\"ꭣ\":\"uo\",\"ṃ\":\"ꭑ\",\"պ\":\"ɰ\",\"ሣ\":\"ɰ\",\"℧\":\"Ʊ\",\"ᘮ\":\"Ʊ\",\"ᘴ\":\"Ʊ\",\"ᵿ\":\"ʊ̵\",\"∨\":\"v\",\"⋁\":\"v\",\"ｖ\":\"v\",\"ⅴ\":\"v\",\"𝐯\":\"v\",\"𝑣\":\"v\",\"𝒗\":\"v\",\"𝓋\":\"v\",\"𝓿\":\"v\",\"𝔳\":\"v\",\"𝕧\":\"v\",\"𝖛\":\"v\",\"𝗏\":\"v\",\"𝘃\":\"v\",\"𝘷\":\"v\",\"𝙫\":\"v\",\"𝚟\":\"v\",\"ᴠ\":\"v\",\"ν\":\"v\",\"𝛎\":\"v\",\"𝜈\":\"v\",\"𝝂\":\"v\",\"𝝼\":\"v\",\"𝞶\":\"v\",\"ѵ\":\"v\",\"ט\":\"v\",\"𑜆\":\"v\",\"ꮩ\":\"v\",\"𑣀\":\"v\",\"𝈍\":\"V\",\"٧\":\"V\",\"۷\":\"V\",\"Ⅴ\":\"V\",\"𝐕\":\"V\",\"𝑉\":\"V\",\"𝑽\":\"V\",\"𝒱\":\"V\",\"𝓥\":\"V\",\"𝔙\":\"V\",\"𝕍\":\"V\",\"𝖁\":\"V\",\"𝖵\":\"V\",\"𝗩\":\"V\",\"𝘝\":\"V\",\"𝙑\":\"V\",\"𝚅\":\"V\",\"Ѵ\":\"V\",\"ⴸ\":\"V\",\"Ꮩ\":\"V\",\"ᐯ\":\"V\",\"ꛟ\":\"V\",\"ꓦ\":\"V\",\"𖼈\":\"V\",\"𑢠\":\"V\",\"𐔝\":\"V\",\"𐆗\":\"V̵\",\"ᐻ\":\"V·\",\"🝬\":\"VB\",\"ⅵ\":\"vi\",\"ⅶ\":\"vii\",\"ⅷ\":\"viii\",\"Ⅵ\":\"Vl\",\"Ⅶ\":\"Vll\",\"Ⅷ\":\"Vlll\",\"🜈\":\"Vᷤ\",\"ᴧ\":\"ʌ\",\"𐓘\":\"ʌ\",\"٨\":\"Ʌ\",\"۸\":\"Ʌ\",\"Λ\":\"Ʌ\",\"𝚲\":\"Ʌ\",\"𝛬\":\"Ʌ\",\"𝜦\":\"Ʌ\",\"𝝠\":\"Ʌ\",\"𝞚\":\"Ʌ\",\"Л\":\"Ʌ\",\"ⴷ\":\"Ʌ\",\"𐒰\":\"Ʌ\",\"ᐱ\":\"Ʌ\",\"ꛎ\":\"Ʌ\",\"ꓥ\":\"Ʌ\",\"𖼽\":\"Ʌ\",\"𐊍\":\"Ʌ\",\"Ӆ\":\"Ʌ̦\",\"ᐽ\":\"Ʌ·\",\"ɯ\":\"w\",\"𝐰\":\"w\",\"𝑤\":\"w\",\"𝒘\":\"w\",\"𝓌\":\"w\",\"𝔀\":\"w\",\"𝔴\":\"w\",\"𝕨\":\"w\",\"𝖜\":\"w\",\"𝗐\":\"w\",\"𝘄\":\"w\",\"𝘸\":\"w\",\"𝙬\":\"w\",\"𝚠\":\"w\",\"ᴡ\":\"w\",\"ѡ\":\"w\",\"ԝ\":\"w\",\"ա\":\"w\",\"𑜊\":\"w\",\"𑜎\":\"w\",\"𑜏\":\"w\",\"ꮃ\":\"w\",\"𑣯\":\"W\",\"𑣦\":\"W\",\"𝐖\":\"W\",\"𝑊\":\"W\",\"𝑾\":\"W\",\"𝒲\":\"W\",\"𝓦\":\"W\",\"𝔚\":\"W\",\"𝕎\":\"W\",\"𝖂\":\"W\",\"𝖶\":\"W\",\"𝗪\":\"W\",\"𝘞\":\"W\",\"𝙒\":\"W\",\"𝚆\":\"W\",\"Ԝ\":\"W\",\"Ꮃ\":\"W\",\"Ꮤ\":\"W\",\"ꓪ\":\"W\",\"ѽ\":\"w҆҇\",\"𑓅\":\"ẇ\",\"₩\":\"W̵\",\"ꝡ\":\"w̦\",\"ᴍ\":\"ʍ\",\"м\":\"ʍ\",\"ꮇ\":\"ʍ\",\"ӎ\":\"ʍ̦\",\"᙮\":\"x\",\"×\":\"x\",\"⤫\":\"x\",\"⤬\":\"x\",\"⨯\":\"x\",\"ｘ\":\"x\",\"ⅹ\":\"x\",\"𝐱\":\"x\",\"𝑥\":\"x\",\"𝒙\":\"x\",\"𝓍\":\"x\",\"𝔁\":\"x\",\"𝔵\":\"x\",\"𝕩\":\"x\",\"𝖝\":\"x\",\"𝗑\":\"x\",\"𝘅\":\"x\",\"𝘹\":\"x\",\"𝙭\":\"x\",\"𝚡\":\"x\",\"х\":\"x\",\"ᕁ\":\"x\",\"ᕽ\":\"x\",\"ⷯ\":\"ͯ\",\"᙭\":\"X\",\"╳\":\"X\",\"𐌢\":\"X\",\"𑣬\":\"X\",\"Ｘ\":\"X\",\"Ⅹ\":\"X\",\"𝐗\":\"X\",\"𝑋\":\"X\",\"𝑿\":\"X\",\"𝒳\":\"X\",\"𝓧\":\"X\",\"𝔛\":\"X\",\"𝕏\":\"X\",\"𝖃\":\"X\",\"𝖷\":\"X\",\"𝗫\":\"X\",\"𝘟\":\"X\",\"𝙓\":\"X\",\"𝚇\":\"X\",\"Ꭓ\":\"X\",\"Χ\":\"X\",\"𝚾\":\"X\",\"𝛸\":\"X\",\"𝜲\":\"X\",\"𝝬\":\"X\",\"𝞦\":\"X\",\"Ⲭ\":\"X\",\"Х\":\"X\",\"ⵝ\":\"X\",\"ᚷ\":\"X\",\"ꓫ\":\"X\",\"𐊐\":\"X\",\"𐊴\":\"X\",\"𐌗\":\"X\",\"𐔧\":\"X\",\"⨰\":\"ẋ\",\"Ҳ\":\"X̩\",\"𐆖\":\"X̵\",\"ⅺ\":\"xi\",\"ⅻ\":\"xii\",\"Ⅺ\":\"Xl\",\"Ⅻ\":\"Xll\",\"ɣ\":\"y\",\"ᶌ\":\"y\",\"ｙ\":\"y\",\"𝐲\":\"y\",\"𝑦\":\"y\",\"𝒚\":\"y\",\"𝓎\":\"y\",\"𝔂\":\"y\",\"𝔶\":\"y\",\"𝕪\":\"y\",\"𝖞\":\"y\",\"𝗒\":\"y\",\"𝘆\":\"y\",\"𝘺\":\"y\",\"𝙮\":\"y\",\"𝚢\":\"y\",\"ʏ\":\"y\",\"ỿ\":\"y\",\"ꭚ\":\"y\",\"γ\":\"y\",\"ℽ\":\"y\",\"𝛄\":\"y\",\"𝛾\":\"y\",\"𝜸\":\"y\",\"𝝲\":\"y\",\"𝞬\":\"y\",\"у\":\"y\",\"ү\":\"y\",\"ყ\":\"y\",\"𑣜\":\"y\",\"Ｙ\":\"Y\",\"𝐘\":\"Y\",\"𝑌\":\"Y\",\"𝒀\":\"Y\",\"𝒴\":\"Y\",\"𝓨\":\"Y\",\"𝔜\":\"Y\",\"𝕐\":\"Y\",\"𝖄\":\"Y\",\"𝖸\":\"Y\",\"𝗬\":\"Y\",\"𝘠\":\"Y\",\"𝙔\":\"Y\",\"𝚈\":\"Y\",\"Υ\":\"Y\",\"ϒ\":\"Y\",\"𝚼\":\"Y\",\"𝛶\":\"Y\",\"𝜰\":\"Y\",\"𝝪\":\"Y\",\"𝞤\":\"Y\",\"Ⲩ\":\"Y\",\"У\":\"Y\",\"Ү\":\"Y\",\"Ꭹ\":\"Y\",\"Ꮍ\":\"Y\",\"ꓬ\":\"Y\",\"𖽃\":\"Y\",\"𑢤\":\"Y\",\"𐊲\":\"Y\",\"ƴ\":\"y̔\",\"ɏ\":\"y̵\",\"ұ\":\"y̵\",\"¥\":\"Y̵\",\"Ɏ\":\"Y̵\",\"Ұ\":\"Y̵\",\"ʒ\":\"ȝ\",\"ꝫ\":\"ȝ\",\"ⳍ\":\"ȝ\",\"ӡ\":\"ȝ\",\"ჳ\":\"ȝ\",\"𝐳\":\"z\",\"𝑧\":\"z\",\"𝒛\":\"z\",\"𝓏\":\"z\",\"𝔃\":\"z\",\"𝔷\":\"z\",\"𝕫\":\"z\",\"𝖟\":\"z\",\"𝗓\":\"z\",\"𝘇\":\"z\",\"𝘻\":\"z\",\"𝙯\":\"z\",\"𝚣\":\"z\",\"ᴢ\":\"z\",\"ꮓ\":\"z\",\"𑣄\":\"z\",\"𐋵\":\"Z\",\"𑣥\":\"Z\",\"Ｚ\":\"Z\",\"ℤ\":\"Z\",\"ℨ\":\"Z\",\"𝐙\":\"Z\",\"𝑍\":\"Z\",\"𝒁\":\"Z\",\"𝒵\":\"Z\",\"𝓩\":\"Z\",\"𝖅\":\"Z\",\"𝖹\":\"Z\",\"𝗭\":\"Z\",\"𝘡\":\"Z\",\"𝙕\":\"Z\",\"𝚉\":\"Z\",\"Ζ\":\"Z\",\"𝚭\":\"Z\",\"𝛧\":\"Z\",\"𝜡\":\"Z\",\"𝝛\":\"Z\",\"𝞕\":\"Z\",\"Ꮓ\":\"Z\",\"ꓜ\":\"Z\",\"𑢩\":\"Z\",\"ʐ\":\"z̨\",\"ƶ\":\"z̵\",\"Ƶ\":\"Z̵\",\"ȥ\":\"z̦\",\"Ȥ\":\"Z̦\",\"ᵶ\":\"z̴\",\"ƿ\":\"þ\",\"ϸ\":\"þ\",\"Ϸ\":\"Þ\",\"𐓄\":\"Þ\",\"⁹\":\"ꝰ\",\"ᴤ\":\"ƨ\",\"ϩ\":\"ƨ\",\"ꙅ\":\"ƨ\",\"ь\":\"ƅ\",\"ꮟ\":\"ƅ\",\"ы\":\"ƅi\",\"ꭾ\":\"ɂ\",\"ˤ\":\"ˁ\",\"ꛍ\":\"ʡ\",\"⊙\":\"ʘ\",\"☉\":\"ʘ\",\"⨀\":\"ʘ\",\"Ꙩ\":\"ʘ\",\"ⵙ\":\"ʘ\",\"𐓃\":\"ʘ\",\"ℾ\":\"Γ\",\"𝚪\":\"Γ\",\"𝛤\":\"Γ\",\"𝜞\":\"Γ\",\"𝝘\":\"Γ\",\"𝞒\":\"Γ\",\"Ⲅ\":\"Γ\",\"Г\":\"Γ\",\"Ꮁ\":\"Γ\",\"ᒥ\":\"Γ\",\"𖼇\":\"Γ\",\"Ғ\":\"Γ̵\",\"ᒯ\":\"Γ·\",\"Ґ\":\"Γ'\",\"∆\":\"Δ\",\"△\":\"Δ\",\"🜂\":\"Δ\",\"𝚫\":\"Δ\",\"𝛥\":\"Δ\",\"𝜟\":\"Δ\",\"𝝙\":\"Δ\",\"𝞓\":\"Δ\",\"Ⲇ\":\"Δ\",\"ⵠ\":\"Δ\",\"ᐃ\":\"Δ\",\"𖼚\":\"Δ\",\"𐊅\":\"Δ\",\"𐊣\":\"Δ\",\"⍙\":\"Δ̲\",\"ᐏ\":\"Δ·\",\"ᐬ\":\"Δᐠ\",\"𝟋\":\"ϝ\",\"𝛇\":\"ζ\",\"𝜁\":\"ζ\",\"𝜻\":\"ζ\",\"𝝵\":\"ζ\",\"𝞯\":\"ζ\",\"ⳤ\":\"ϗ\",\"𝛌\":\"λ\",\"𝜆\":\"λ\",\"𝝀\":\"λ\",\"𝝺\":\"λ\",\"𝞴\":\"λ\",\"Ⲗ\":\"λ\",\"𐓛\":\"λ\",\"µ\":\"μ\",\"𝛍\":\"μ\",\"𝜇\":\"μ\",\"𝝁\":\"μ\",\"𝝻\":\"μ\",\"𝞵\":\"μ\",\"𝛏\":\"ξ\",\"𝜉\":\"ξ\",\"𝝃\":\"ξ\",\"𝝽\":\"ξ\",\"𝞷\":\"ξ\",\"𝚵\":\"Ξ\",\"𝛯\":\"Ξ\",\"𝜩\":\"Ξ\",\"𝝣\":\"Ξ\",\"𝞝\":\"Ξ\",\"ϖ\":\"π\",\"ℼ\":\"π\",\"𝛑\":\"π\",\"𝛡\":\"π\",\"𝜋\":\"π\",\"𝜛\":\"π\",\"𝝅\":\"π\",\"𝝕\":\"π\",\"𝝿\":\"π\",\"𝞏\":\"π\",\"𝞹\":\"π\",\"𝟉\":\"π\",\"ᴨ\":\"π\",\"п\":\"π\",\"∏\":\"Π\",\"ℿ\":\"Π\",\"𝚷\":\"Π\",\"𝛱\":\"Π\",\"𝜫\":\"Π\",\"𝝥\":\"Π\",\"𝞟\":\"Π\",\"Ⲡ\":\"Π\",\"П\":\"Π\",\"ꛛ\":\"Π\",\"𐊭\":\"Ϙ\",\"𐌒\":\"Ϙ\",\"ϛ\":\"ς\",\"𝛓\":\"ς\",\"𝜍\":\"ς\",\"𝝇\":\"ς\",\"𝞁\":\"ς\",\"𝞻\":\"ς\",\"𝚽\":\"Φ\",\"𝛷\":\"Φ\",\"𝜱\":\"Φ\",\"𝝫\":\"Φ\",\"𝞥\":\"Φ\",\"Ⲫ\":\"Φ\",\"Ф\":\"Φ\",\"Փ\":\"Φ\",\"ቀ\":\"Φ\",\"ᛰ\":\"Φ\",\"𐊳\":\"Φ\",\"ꭓ\":\"χ\",\"ꭕ\":\"χ\",\"𝛘\":\"χ\",\"𝜒\":\"χ\",\"𝝌\":\"χ\",\"𝞆\":\"χ\",\"𝟀\":\"χ\",\"ⲭ\":\"χ\",\"𝛙\":\"ψ\",\"𝜓\":\"ψ\",\"𝝍\":\"ψ\",\"𝞇\":\"ψ\",\"𝟁\":\"ψ\",\"ѱ\":\"ψ\",\"𐓹\":\"ψ\",\"𝚿\":\"Ψ\",\"𝛹\":\"Ψ\",\"𝜳\":\"Ψ\",\"𝝭\":\"Ψ\",\"𝞧\":\"Ψ\",\"Ⲯ\":\"Ψ\",\"Ѱ\":\"Ψ\",\"𐓑\":\"Ψ\",\"ᛘ\":\"Ψ\",\"𐊵\":\"Ψ\",\"⍵\":\"ω\",\"ꞷ\":\"ω\",\"𝛚\":\"ω\",\"𝜔\":\"ω\",\"𝝎\":\"ω\",\"𝞈\":\"ω\",\"𝟂\":\"ω\",\"ⲱ\":\"ω\",\"ꙍ\":\"ω\",\"Ω\":\"Ω\",\"𝛀\":\"Ω\",\"𝛺\":\"Ω\",\"𝜴\":\"Ω\",\"𝝮\":\"Ω\",\"𝞨\":\"Ω\",\"ᘯ\":\"Ω\",\"ᘵ\":\"Ω\",\"𐊶\":\"Ω\",\"⍹\":\"ω̲\",\"ώ\":\"ῴ\",\"☰\":\"Ⲷ\",\"Ⳝ\":\"Ϭ\",\"җ\":\"ж̩\",\"Җ\":\"Ж̩\",\"𝈋\":\"И\",\"Ͷ\":\"И\",\"ꚡ\":\"И\",\"𐐥\":\"И\",\"Й\":\"Ѝ\",\"Ҋ\":\"Ѝ̦\",\"ѝ\":\"й\",\"ҋ\":\"й̦\",\"𐒼\":\"Ӄ\",\"ᴫ\":\"л\",\"ӆ\":\"л̦\",\"ꭠ\":\"љ\",\"𐓫\":\"ꙩ\",\"ᷮ\":\"ⷬ\",\"𐓍\":\"Ћ\",\"𝈂\":\"Ӿ\",\"𝈢\":\"Ѡ\",\"Ꮗ\":\"Ѡ\",\"ᗯ\":\"Ѡ\",\"Ѽ\":\"Ѡ҆҇\",\"ᣭ\":\"Ѡ·\",\"Ꞷ\":\"Ꙍ\",\"ӌ\":\"ҷ\",\"Ӌ\":\"Ҷ\",\"Ҿ\":\"Ҽ̨\",\"ⲽ\":\"ш\",\"Ⲽ\":\"Ш\",\"Ꙑ\":\"Ъl\",\"℈\":\"Э\",\"🜁\":\"Ꙙ\",\"𖼜\":\"Ꙙ\",\"ꦒ\":\"ⰿ\",\"և\":\"եւ\",\"ኔ\":\"ձ\",\"ﬔ\":\"մե\",\"ﬕ\":\"մի\",\"ﬗ\":\"մխ\",\"ﬓ\":\"մն\",\"∩\":\"Ո\",\"⋂\":\"Ո\",\"𝉅\":\"Ո\",\"በ\":\"Ո\",\"ᑎ\":\"Ո\",\"ꓵ\":\"Ո\",\"ᑚ\":\"Ո·\",\"ᑨ\":\"Ո'\",\"ﬖ\":\"վն\",\"₽\":\"Ք\",\"˓\":\"ՙ\",\"ʿ\":\"ՙ\",\"ℵ\":\"א\",\"ﬡ\":\"א\",\"אָ\":\"אַ\",\"אּ\":\"אַ\",\"ﭏ\":\"אל\",\"ℶ\":\"ב\",\"ℷ\":\"ג\",\"ℸ\":\"ד\",\"ﬢ\":\"ד\",\"ﬣ\":\"ה\",\"יּ\":\"יִ\",\"ﬤ\":\"כ\",\"ﬥ\":\"ל\",\"ﬦ\":\"ם\",\"ﬠ\":\"ע\",\"ﬧ\":\"ר\",\"שׂ\":\"שׁ\",\"שּ\":\"שׁ\",\"שּׂ\":\"שּׁ\",\"ﬨ\":\"ת\",\"ﺀ\":\"ء\",\"۽\":\"ء͈\",\"ﺂ\":\"آ\",\"ﺁ\":\"آ\",\"ﭑ\":\"ٱ\",\"ﭐ\":\"ٱ\",\"𞸁\":\"ب\",\"𞸡\":\"ب\",\"𞹡\":\"ب\",\"𞺁\":\"ب\",\"𞺡\":\"ب\",\"ﺑ\":\"ب\",\"ﺒ\":\"ب\",\"ﺐ\":\"ب\",\"ﺏ\":\"ب\",\"ݑ\":\"بۛ\",\"ࢶ\":\"بۢ\",\"ࢡ\":\"بٔ\",\"ﲠ\":\"بo\",\"ﳢ\":\"بo\",\"ﲜ\":\"بج\",\"ﰅ\":\"بج\",\"ﲝ\":\"بح\",\"ﰆ\":\"بح\",\"ﷂ\":\"بحى\",\"ﲞ\":\"بخ\",\"ﰇ\":\"بخ\",\"ﳒ\":\"بخ\",\"ﱋ\":\"بخ\",\"ﶞ\":\"بخى\",\"ﱪ\":\"بر\",\"ﱫ\":\"بز\",\"ﲟ\":\"بم\",\"ﳡ\":\"بم\",\"ﱬ\":\"بم\",\"ﰈ\":\"بم\",\"ﱭ\":\"بن\",\"ﱮ\":\"بى\",\"ﰉ\":\"بى\",\"ﱯ\":\"بى\",\"ﰊ\":\"بى\",\"ﭔ\":\"ٻ\",\"ﭕ\":\"ٻ\",\"ﭓ\":\"ٻ\",\"ﭒ\":\"ٻ\",\"ې\":\"ٻ\",\"ﯦ\":\"ٻ\",\"ﯧ\":\"ٻ\",\"ﯥ\":\"ٻ\",\"ﯤ\":\"ٻ\",\"ﭜ\":\"ڀ\",\"ﭝ\":\"ڀ\",\"ﭛ\":\"ڀ\",\"ﭚ\":\"ڀ\",\"ࢩ\":\"ݔ\",\"ݧ\":\"ݔ\",\"⍥\":\"ة\",\"ö\":\"ة\",\"ﺔ\":\"ة\",\"ﺓ\":\"ة\",\"ۃ\":\"ة\",\"𞸕\":\"ت\",\"𞸵\":\"ت\",\"𞹵\":\"ت\",\"𞺕\":\"ت\",\"𞺵\":\"ت\",\"ﺗ\":\"ت\",\"ﺘ\":\"ت\",\"ﺖ\":\"ت\",\"ﺕ\":\"ت\",\"ﲥ\":\"تo\",\"ﳤ\":\"تo\",\"ﲡ\":\"تج\",\"ﰋ\":\"تج\",\"ﵐ\":\"تجم\",\"ﶠ\":\"تجى\",\"ﶟ\":\"تجى\",\"ﲢ\":\"تح\",\"ﰌ\":\"تح\",\"ﵒ\":\"تحج\",\"ﵑ\":\"تحج\",\"ﵓ\":\"تحم\",\"ﲣ\":\"تخ\",\"ﰍ\":\"تخ\",\"ﵔ\":\"تخم\",\"ﶢ\":\"تخى\",\"ﶡ\":\"تخى\",\"ﱰ\":\"تر\",\"ﱱ\":\"تز\",\"ﲤ\":\"تم\",\"ﳣ\":\"تم\",\"ﱲ\":\"تم\",\"ﰎ\":\"تم\",\"ﵕ\":\"تمج\",\"ﵖ\":\"تمح\",\"ﵗ\":\"تمخ\",\"ﶤ\":\"تمى\",\"ﶣ\":\"تمى\",\"ﱳ\":\"تن\",\"ﱴ\":\"تى\",\"ﰏ\":\"تى\",\"ﱵ\":\"تى\",\"ﰐ\":\"تى\",\"ﭠ\":\"ٺ\",\"ﭡ\":\"ٺ\",\"ﭟ\":\"ٺ\",\"ﭞ\":\"ٺ\",\"ﭤ\":\"ٿ\",\"ﭥ\":\"ٿ\",\"ﭣ\":\"ٿ\",\"ﭢ\":\"ٿ\",\"𞸂\":\"ج\",\"𞸢\":\"ج\",\"𞹂\":\"ج\",\"𞹢\":\"ج\",\"𞺂\":\"ج\",\"𞺢\":\"ج\",\"ﺟ\":\"ج\",\"ﺠ\":\"ج\",\"ﺞ\":\"ج\",\"ﺝ\":\"ج\",\"ﲧ\":\"جح\",\"ﰕ\":\"جح\",\"ﶦ\":\"جحى\",\"ﶾ\":\"جحى\",\"ﷻ\":\"جل جلlلo\",\"ﲨ\":\"جم\",\"ﰖ\":\"جم\",\"ﵙ\":\"جمح\",\"ﵘ\":\"جمح\",\"ﶧ\":\"جمى\",\"ﶥ\":\"جمى\",\"ﴝ\":\"جى\",\"ﴁ\":\"جى\",\"ﴞ\":\"جى\",\"ﴂ\":\"جى\",\"ﭸ\":\"ڃ\",\"ﭹ\":\"ڃ\",\"ﭷ\":\"ڃ\",\"ﭶ\":\"ڃ\",\"ﭴ\":\"ڄ\",\"ﭵ\":\"ڄ\",\"ﭳ\":\"ڄ\",\"ﭲ\":\"ڄ\",\"ﭼ\":\"چ\",\"ﭽ\":\"چ\",\"ﭻ\":\"چ\",\"ﭺ\":\"چ\",\"ﮀ\":\"ڇ\",\"ﮁ\":\"ڇ\",\"ﭿ\":\"ڇ\",\"ﭾ\":\"ڇ\",\"𞸇\":\"ح\",\"𞸧\":\"ح\",\"𞹇\":\"ح\",\"𞹧\":\"ح\",\"𞺇\":\"ح\",\"𞺧\":\"ح\",\"ﺣ\":\"ح\",\"ﺤ\":\"ح\",\"ﺢ\":\"ح\",\"ﺡ\":\"ح\",\"څ\":\"حۛ\",\"ځ\":\"حٔ\",\"ݲ\":\"حٔ\",\"ﲩ\":\"حج\",\"ﰗ\":\"حج\",\"ﶿ\":\"حجى\",\"ﲪ\":\"حم\",\"ﰘ\":\"حم\",\"ﵛ\":\"حمى\",\"ﵚ\":\"حمى\",\"ﴛ\":\"حى\",\"ﳿ\":\"حى\",\"ﴜ\":\"حى\",\"ﴀ\":\"حى\",\"𞸗\":\"خ\",\"𞸷\":\"خ\",\"𞹗\":\"خ\",\"𞹷\":\"خ\",\"𞺗\":\"خ\",\"𞺷\":\"خ\",\"ﺧ\":\"خ\",\"ﺨ\":\"خ\",\"ﺦ\":\"خ\",\"ﺥ\":\"خ\",\"ﲫ\":\"خج\",\"ﰙ\":\"خج\",\"ﰚ\":\"خح\",\"ﲬ\":\"خم\",\"ﰛ\":\"خم\",\"ﴟ\":\"خى\",\"ﴃ\":\"خى\",\"ﴠ\":\"خى\",\"ﴄ\":\"خى\",\"𐋡\":\"د\",\"𞸃\":\"د\",\"𞺃\":\"د\",\"𞺣\":\"د\",\"ﺪ\":\"د\",\"ﺩ\":\"د\",\"ڈ\":\"دؕ\",\"ﮉ\":\"دؕ\",\"ﮈ\":\"دؕ\",\"ڎ\":\"دۛ\",\"ﮇ\":\"دۛ\",\"ﮆ\":\"دۛ\",\"ۮ\":\"د̂\",\"ࢮ\":\"د̤̣\",\"𞸘\":\"ذ\",\"𞺘\":\"ذ\",\"𞺸\":\"ذ\",\"ﺬ\":\"ذ\",\"ﺫ\":\"ذ\",\"ﱛ\":\"ذٰ\",\"ڋ\":\"ڊؕ\",\"ﮅ\":\"ڌ\",\"ﮄ\":\"ڌ\",\"ﮃ\":\"ڍ\",\"ﮂ\":\"ڍ\",\"𞸓\":\"ر\",\"𞺓\":\"ر\",\"𞺳\":\"ر\",\"ﺮ\":\"ر\",\"ﺭ\":\"ر\",\"ڑ\":\"رؕ\",\"ﮍ\":\"رؕ\",\"ﮌ\":\"رؕ\",\"ژ\":\"رۛ\",\"ﮋ\":\"رۛ\",\"ﮊ\":\"رۛ\",\"ڒ\":\"ر̆\",\"ࢹ\":\"ر̆̇\",\"ۯ\":\"ر̂\",\"ݬ\":\"رٔ\",\"ﱜ\":\"رٰ\",\"ﷶ\":\"رسول\",\"﷼\":\"رىlل\",\"𞸆\":\"ز\",\"𞺆\":\"ز\",\"𞺦\":\"ز\",\"ﺰ\":\"ز\",\"ﺯ\":\"ز\",\"ࢲ\":\"ز̂\",\"ݱ\":\"ڗؕ\",\"𞸎\":\"س\",\"𞸮\":\"س\",\"𞹎\":\"س\",\"𞹮\":\"س\",\"𞺎\":\"س\",\"𞺮\":\"س\",\"ﺳ\":\"س\",\"ﺴ\":\"س\",\"ﺲ\":\"س\",\"ﺱ\":\"س\",\"ش\":\"سۛ\",\"𞸔\":\"سۛ\",\"𞸴\":\"سۛ\",\"𞹔\":\"سۛ\",\"𞹴\":\"سۛ\",\"𞺔\":\"سۛ\",\"𞺴\":\"سۛ\",\"ﺷ\":\"سۛ\",\"ﺸ\":\"سۛ\",\"ﺶ\":\"سۛ\",\"ﺵ\":\"سۛ\",\"ݾ\":\"س̂\",\"ﴱ\":\"سo\",\"ﳨ\":\"سo\",\"ﴲ\":\"سۛo\",\"ﳪ\":\"سۛo\",\"ﲭ\":\"سج\",\"ﴴ\":\"سج\",\"ﰜ\":\"سج\",\"ﴭ\":\"سۛج\",\"ﴷ\":\"سۛج\",\"ﴥ\":\"سۛج\",\"ﴉ\":\"سۛج\",\"ﵝ\":\"سجح\",\"ﵞ\":\"سجى\",\"ﵩ\":\"سۛجى\",\"ﲮ\":\"سح\",\"ﴵ\":\"سح\",\"ﰝ\":\"سح\",\"ﴮ\":\"سۛح\",\"ﴸ\":\"سۛح\",\"ﴦ\":\"سۛح\",\"ﴊ\":\"سۛح\",\"ﵜ\":\"سحج\",\"ﵨ\":\"سۛحم\",\"ﵧ\":\"سۛحم\",\"ﶪ\":\"سۛحى\",\"ﲯ\":\"سخ\",\"ﴶ\":\"سخ\",\"ﰞ\":\"سخ\",\"ﴯ\":\"سۛخ\",\"ﴹ\":\"سۛخ\",\"ﴧ\":\"سۛخ\",\"ﴋ\":\"سۛخ\",\"ﶨ\":\"سخى\",\"ﷆ\":\"سخى\",\"ﴪ\":\"سر\",\"ﴎ\":\"سر\",\"ﴩ\":\"سۛر\",\"ﴍ\":\"سۛر\",\"ﲰ\":\"سم\",\"ﳧ\":\"سم\",\"ﰟ\":\"سم\",\"ﴰ\":\"سۛم\",\"ﳩ\":\"سۛم\",\"ﴨ\":\"سۛم\",\"ﴌ\":\"سۛم\",\"ﵡ\":\"سمج\",\"ﵠ\":\"سمح\",\"ﵟ\":\"سمح\",\"ﵫ\":\"سۛمخ\",\"ﵪ\":\"سۛمخ\",\"ﵣ\":\"سمم\",\"ﵢ\":\"سمم\",\"ﵭ\":\"سۛمم\",\"ﵬ\":\"سۛمم\",\"ﴗ\":\"سى\",\"ﳻ\":\"سى\",\"ﴘ\":\"سى\",\"ﳼ\":\"سى\",\"ﴙ\":\"سۛى\",\"ﳽ\":\"سۛى\",\"ﴚ\":\"سۛى\",\"ﳾ\":\"سۛى\",\"𐋲\":\"ص\",\"𞸑\":\"ص\",\"𞸱\":\"ص\",\"𞹑\":\"ص\",\"𞹱\":\"ص\",\"𞺑\":\"ص\",\"𞺱\":\"ص\",\"ﺻ\":\"ص\",\"ﺼ\":\"ص\",\"ﺺ\":\"ص\",\"ﺹ\":\"ص\",\"ڞ\":\"صۛ\",\"ࢯ\":\"ص̤̣\",\"ﲱ\":\"صح\",\"ﰠ\":\"صح\",\"ﵥ\":\"صحح\",\"ﵤ\":\"صحح\",\"ﶩ\":\"صحى\",\"ﲲ\":\"صخ\",\"ﴫ\":\"صر\",\"ﴏ\":\"صر\",\"ﷵ\":\"صلعم\",\"ﷹ\":\"صلى\",\"ﷰ\":\"صلى\",\"ﷺ\":\"صلى lللo علىo وسلم\",\"ﲳ\":\"صم\",\"ﰡ\":\"صم\",\"ﷅ\":\"صمم\",\"ﵦ\":\"صمم\",\"ﴡ\":\"صى\",\"ﴅ\":\"صى\",\"ﴢ\":\"صى\",\"ﴆ\":\"صى\",\"𞸙\":\"ض\",\"𞸹\":\"ض\",\"𞹙\":\"ض\",\"𞹹\":\"ض\",\"𞺙\":\"ض\",\"𞺹\":\"ض\",\"ﺿ\":\"ض\",\"ﻀ\":\"ض\",\"ﺾ\":\"ض\",\"ﺽ\":\"ض\",\"ﲴ\":\"ضج\",\"ﰢ\":\"ضج\",\"ﲵ\":\"ضح\",\"ﰣ\":\"ضح\",\"ﵮ\":\"ضحى\",\"ﶫ\":\"ضحى\",\"ﲶ\":\"ضخ\",\"ﰤ\":\"ضخ\",\"ﵰ\":\"ضخم\",\"ﵯ\":\"ضخم\",\"ﴬ\":\"ضر\",\"ﴐ\":\"ضر\",\"ﲷ\":\"ضم\",\"ﰥ\":\"ضم\",\"ﴣ\":\"ضى\",\"ﴇ\":\"ضى\",\"ﴤ\":\"ضى\",\"ﴈ\":\"ضى\",\"𐋨\":\"ط\",\"𞸈\":\"ط\",\"𞹨\":\"ط\",\"𞺈\":\"ط\",\"𞺨\":\"ط\",\"ﻃ\":\"ط\",\"ﻄ\":\"ط\",\"ﻂ\":\"ط\",\"ﻁ\":\"ط\",\"ڟ\":\"طۛ\",\"ﲸ\":\"طح\",\"ﰦ\":\"طح\",\"ﴳ\":\"طم\",\"ﴺ\":\"طم\",\"ﰧ\":\"طم\",\"ﵲ\":\"طمح\",\"ﵱ\":\"طمح\",\"ﵳ\":\"طمم\",\"ﵴ\":\"طمى\",\"ﴑ\":\"طى\",\"ﳵ\":\"طى\",\"ﴒ\":\"طى\",\"ﳶ\":\"طى\",\"𞸚\":\"ظ\",\"𞹺\":\"ظ\",\"𞺚\":\"ظ\",\"𞺺\":\"ظ\",\"ﻇ\":\"ظ\",\"ﻈ\":\"ظ\",\"ﻆ\":\"ظ\",\"ﻅ\":\"ظ\",\"ﲹ\":\"ظم\",\"ﴻ\":\"ظم\",\"ﰨ\":\"ظم\",\"؏\":\"ع\",\"𞸏\":\"ع\",\"𞸯\":\"ع\",\"𞹏\":\"ع\",\"𞹯\":\"ع\",\"𞺏\":\"ع\",\"𞺯\":\"ع\",\"ﻋ\":\"ع\",\"ﻌ\":\"ع\",\"ﻊ\":\"ع\",\"ﻉ\":\"ع\",\"ﲺ\":\"عج\",\"ﰩ\":\"عج\",\"ﷄ\":\"عجم\",\"ﵵ\":\"عجم\",\"ﷷ\":\"علىo\",\"ﲻ\":\"عم\",\"ﰪ\":\"عم\",\"ﵷ\":\"عمم\",\"ﵶ\":\"عمم\",\"ﵸ\":\"عمى\",\"ﶶ\":\"عمى\",\"ﴓ\":\"عى\",\"ﳷ\":\"عى\",\"ﴔ\":\"عى\",\"ﳸ\":\"عى\",\"𞸛\":\"غ\",\"𞸻\":\"غ\",\"𞹛\":\"غ\",\"𞹻\":\"غ\",\"𞺛\":\"غ\",\"𞺻\":\"غ\",\"ﻏ\":\"غ\",\"ﻐ\":\"غ\",\"ﻎ\":\"غ\",\"ﻍ\":\"غ\",\"ﲼ\":\"غج\",\"ﰫ\":\"غج\",\"ﲽ\":\"غم\",\"ﰬ\":\"غم\",\"ﵹ\":\"غمم\",\"ﵻ\":\"غمى\",\"ﵺ\":\"غمى\",\"ﴕ\":\"غى\",\"ﳹ\":\"غى\",\"ﴖ\":\"غى\",\"ﳺ\":\"غى\",\"𞸐\":\"ف\",\"𞸰\":\"ف\",\"𞹰\":\"ف\",\"𞺐\":\"ف\",\"𞺰\":\"ف\",\"ﻓ\":\"ف\",\"ﻔ\":\"ف\",\"ﻒ\":\"ف\",\"ﻑ\":\"ف\",\"ڧ\":\"ف\",\"ﲾ\":\"فج\",\"ﰭ\":\"فج\",\"ﲿ\":\"فح\",\"ﰮ\":\"فح\",\"ﳀ\":\"فخ\",\"ﰯ\":\"فخ\",\"ﵽ\":\"فخم\",\"ﵼ\":\"فخم\",\"ﳁ\":\"فم\",\"ﰰ\":\"فم\",\"ﷁ\":\"فمى\",\"ﱼ\":\"فى\",\"ﰱ\":\"فى\",\"ﱽ\":\"فى\",\"ﰲ\":\"فى\",\"𞸞\":\"ڡ\",\"𞹾\":\"ڡ\",\"ࢻ\":\"ڡ\",\"ٯ\":\"ڡ\",\"𞸟\":\"ڡ\",\"𞹟\":\"ڡ\",\"ࢼ\":\"ڡ\",\"ڤ\":\"ڡۛ\",\"ﭬ\":\"ڡۛ\",\"ﭭ\":\"ڡۛ\",\"ﭫ\":\"ڡۛ\",\"ﭪ\":\"ڡۛ\",\"ڨ\":\"ڡۛ\",\"ࢤ\":\"ڢۛ\",\"ﭰ\":\"ڦ\",\"ﭱ\":\"ڦ\",\"ﭯ\":\"ڦ\",\"ﭮ\":\"ڦ\",\"𞸒\":\"ق\",\"𞸲\":\"ق\",\"𞹒\":\"ق\",\"𞹲\":\"ق\",\"𞺒\":\"ق\",\"𞺲\":\"ق\",\"ﻗ\":\"ق\",\"ﻘ\":\"ق\",\"ﻖ\":\"ق\",\"ﻕ\":\"ق\",\"ﳂ\":\"قح\",\"ﰳ\":\"قح\",\"ﷱ\":\"قلى\",\"ﳃ\":\"قم\",\"ﰴ\":\"قم\",\"ﶴ\":\"قمح\",\"ﵾ\":\"قمح\",\"ﵿ\":\"قمم\",\"ﶲ\":\"قمى\",\"ﱾ\":\"قى\",\"ﰵ\":\"قى\",\"ﱿ\":\"قى\",\"ﰶ\":\"قى\",\"𞸊\":\"ك\",\"𞸪\":\"ك\",\"𞹪\":\"ك\",\"ﻛ\":\"ك\",\"ﻜ\":\"ك\",\"ﻚ\":\"ك\",\"ﻙ\":\"ك\",\"ک\":\"ك\",\"ﮐ\":\"ك\",\"ﮑ\":\"ك\",\"ﮏ\":\"ك\",\"ﮎ\":\"ك\",\"ڪ\":\"ك\",\"ڭ\":\"كۛ\",\"ﯕ\":\"كۛ\",\"ﯖ\":\"كۛ\",\"ﯔ\":\"كۛ\",\"ﯓ\":\"كۛ\",\"ݣ\":\"كۛ\",\"ﲀ\":\"كl\",\"ﰷ\":\"كl\",\"ﳄ\":\"كج\",\"ﰸ\":\"كج\",\"ﳅ\":\"كح\",\"ﰹ\":\"كح\",\"ﳆ\":\"كخ\",\"ﰺ\":\"كخ\",\"ﳇ\":\"كل\",\"ﳫ\":\"كل\",\"ﲁ\":\"كل\",\"ﰻ\":\"كل\",\"ﳈ\":\"كم\",\"ﳬ\":\"كم\",\"ﲂ\":\"كم\",\"ﰼ\":\"كم\",\"ﷃ\":\"كمم\",\"ﶻ\":\"كمم\",\"ﶷ\":\"كمى\",\"ﲃ\":\"كى\",\"ﰽ\":\"كى\",\"ﲄ\":\"كى\",\"ﰾ\":\"كى\",\"ݢ\":\"ڬ\",\"ﮔ\":\"گ\",\"ﮕ\":\"گ\",\"ﮓ\":\"گ\",\"ﮒ\":\"گ\",\"ࢰ\":\"گ\",\"ڴ\":\"گۛ\",\"ﮜ\":\"ڱ\",\"ﮝ\":\"ڱ\",\"ﮛ\":\"ڱ\",\"ﮚ\":\"ڱ\",\"ﮘ\":\"ڳ\",\"ﮙ\":\"ڳ\",\"ﮗ\":\"ڳ\",\"ﮖ\":\"ڳ\",\"𞸋\":\"ل\",\"𞸫\":\"ل\",\"𞹋\":\"ل\",\"𞺋\":\"ل\",\"𞺫\":\"ل\",\"ﻟ\":\"ل\",\"ﻠ\":\"ل\",\"ﻞ\":\"ل\",\"ﻝ\":\"ل\",\"ڷ\":\"لۛ\",\"ڵ\":\"ل̆\",\"ﻼ\":\"لl\",\"ﻻ\":\"لl\",\"ﻺ\":\"لlٕ\",\"ﻹ\":\"لlٕ\",\"ﻸ\":\"لlٴ\",\"ﻷ\":\"لlٴ\",\"ﳍ\":\"لo\",\"ﻶ\":\"لآ\",\"ﻵ\":\"لآ\",\"ﳉ\":\"لج\",\"ﰿ\":\"لج\",\"ﶃ\":\"لجج\",\"ﶄ\":\"لجج\",\"ﶺ\":\"لجم\",\"ﶼ\":\"لجم\",\"ﶬ\":\"لجى\",\"ﳊ\":\"لح\",\"ﱀ\":\"لح\",\"ﶵ\":\"لحم\",\"ﶀ\":\"لحم\",\"ﶂ\":\"لحى\",\"ﶁ\":\"لحى\",\"ﳋ\":\"لخ\",\"ﱁ\":\"لخ\",\"ﶆ\":\"لخم\",\"ﶅ\":\"لخم\",\"ﳌ\":\"لم\",\"ﳭ\":\"لم\",\"ﲅ\":\"لم\",\"ﱂ\":\"لم\",\"ﶈ\":\"لمح\",\"ﶇ\":\"لمح\",\"ﶭ\":\"لمى\",\"ﲆ\":\"لى\",\"ﱃ\":\"لى\",\"ﲇ\":\"لى\",\"ﱄ\":\"لى\",\"𞸌\":\"م\",\"𞸬\":\"م\",\"𞹬\":\"م\",\"𞺌\":\"م\",\"𞺬\":\"م\",\"ﻣ\":\"م\",\"ﻤ\":\"م\",\"ﻢ\":\"م\",\"ﻡ\":\"م\",\"ࢧ\":\"مۛ\",\"۾\":\"م͈\",\"ﲈ\":\"مl\",\"ﳎ\":\"مج\",\"ﱅ\":\"مج\",\"ﶌ\":\"مجح\",\"ﶒ\":\"مجخ\",\"ﶍ\":\"مجم\",\"ﷀ\":\"مجى\",\"ﳏ\":\"مح\",\"ﱆ\":\"مح\",\"ﶉ\":\"محج\",\"ﶊ\":\"محم\",\"ﷴ\":\"محمد\",\"ﶋ\":\"محى\",\"ﳐ\":\"مخ\",\"ﱇ\":\"مخ\",\"ﶎ\":\"مخج\",\"ﶏ\":\"مخم\",\"ﶹ\":\"مخى\",\"ﳑ\":\"مم\",\"ﲉ\":\"مم\",\"ﱈ\":\"مم\",\"ﶱ\":\"ممى\",\"ﱉ\":\"مى\",\"ﱊ\":\"مى\",\"𞸍\":\"ن\",\"𞸭\":\"ن\",\"𞹍\":\"ن\",\"𞹭\":\"ن\",\"𞺍\":\"ن\",\"𞺭\":\"ن\",\"ﻧ\":\"ن\",\"ﻨ\":\"ن\",\"ﻦ\":\"ن\",\"ﻥ\":\"ن\",\"ݨ\":\"نؕ\",\"ݩ\":\"ن̆\",\"ﳖ\":\"نo\",\"ﳯ\":\"نo\",\"ﶸ\":\"نجح\",\"ﶽ\":\"نجح\",\"ﶘ\":\"نجم\",\"ﶗ\":\"نجم\",\"ﶙ\":\"نجى\",\"ﷇ\":\"نجى\",\"ﳓ\":\"نح\",\"ﱌ\":\"نح\",\"ﶕ\":\"نحم\",\"ﶖ\":\"نحى\",\"ﶳ\":\"نحى\",\"ﳔ\":\"نخ\",\"ﱍ\":\"نخ\",\"ﲊ\":\"نر\",\"ﲋ\":\"نز\",\"ﳕ\":\"نم\",\"ﳮ\":\"نم\",\"ﲌ\":\"نم\",\"ﱎ\":\"نم\",\"ﶛ\":\"نمى\",\"ﶚ\":\"نمى\",\"ﲍ\":\"نن\",\"ﲎ\":\"نى\",\"ﱏ\":\"نى\",\"ﲏ\":\"نى\",\"ﱐ\":\"نى\",\"ۂ\":\"ۀ\",\"ﮥ\":\"ۀ\",\"ﮤ\":\"ۀ\",\"𐋤\":\"و\",\"𞸅\":\"و\",\"𞺅\":\"و\",\"𞺥\":\"و\",\"ﻮ\":\"و\",\"ﻭ\":\"و\",\"ࢱ\":\"و\",\"ۋ\":\"وۛ\",\"ﯟ\":\"وۛ\",\"ﯞ\":\"وۛ\",\"ۇ\":\"و̓\",\"ﯘ\":\"و̓\",\"ﯗ\":\"و̓\",\"ۆ\":\"و̆\",\"ﯚ\":\"و̆\",\"ﯙ\":\"و̆\",\"ۉ\":\"و̂\",\"ﯣ\":\"و̂\",\"ﯢ\":\"و̂\",\"ۈ\":\"وٰ\",\"ﯜ\":\"وٰ\",\"ﯛ\":\"وٰ\",\"ؤ\":\"وٴ\",\"ﺆ\":\"وٴ\",\"ﺅ\":\"وٴ\",\"ٶ\":\"وٴ\",\"ٷ\":\"و̓ٴ\",\"ﯝ\":\"و̓ٴ\",\"ﷸ\":\"وسلم\",\"ﯡ\":\"ۅ\",\"ﯠ\":\"ۅ\",\"ٮ\":\"ى\",\"𞸜\":\"ى\",\"𞹼\":\"ى\",\"ں\":\"ى\",\"𞸝\":\"ى\",\"𞹝\":\"ى\",\"ﮟ\":\"ى\",\"ﮞ\":\"ى\",\"ࢽ\":\"ى\",\"ﯨ\":\"ى\",\"ﯩ\":\"ى\",\"ﻰ\":\"ى\",\"ﻯ\":\"ى\",\"ي\":\"ى\",\"𞸉\":\"ى\",\"𞸩\":\"ى\",\"𞹉\":\"ى\",\"𞹩\":\"ى\",\"𞺉\":\"ى\",\"𞺩\":\"ى\",\"ﻳ\":\"ى\",\"ﻴ\":\"ى\",\"ﻲ\":\"ى\",\"ﻱ\":\"ى\",\"ی\":\"ى\",\"ﯾ\":\"ى\",\"ﯿ\":\"ى\",\"ﯽ\":\"ى\",\"ﯼ\":\"ى\",\"ے\":\"ى\",\"ﮯ\":\"ى\",\"ﮮ\":\"ى\",\"ٹ\":\"ىؕ\",\"ﭨ\":\"ىؕ\",\"ﭩ\":\"ىؕ\",\"ﭧ\":\"ىؕ\",\"ﭦ\":\"ىؕ\",\"ڻ\":\"ىؕ\",\"ﮢ\":\"ىؕ\",\"ﮣ\":\"ىؕ\",\"ﮡ\":\"ىؕ\",\"ﮠ\":\"ىؕ\",\"پ\":\"ىۛ\",\"ﭘ\":\"ىۛ\",\"ﭙ\":\"ىۛ\",\"ﭗ\":\"ىۛ\",\"ﭖ\":\"ىۛ\",\"ث\":\"ىۛ\",\"𞸖\":\"ىۛ\",\"𞸶\":\"ىۛ\",\"𞹶\":\"ىۛ\",\"𞺖\":\"ىۛ\",\"𞺶\":\"ىۛ\",\"ﺛ\":\"ىۛ\",\"ﺜ\":\"ىۛ\",\"ﺚ\":\"ىۛ\",\"ﺙ\":\"ىۛ\",\"ڽ\":\"ىۛ\",\"ۑ\":\"ىۛ\",\"ؿ\":\"ىۛ\",\"ࢷ\":\"ىۛۢ\",\"ݖ\":\"ى̆\",\"ێ\":\"ى̆\",\"ࢺ\":\"ى̆̇\",\"ؽ\":\"ى̂\",\"ࢨ\":\"ىٔ\",\"ﲐ\":\"ىٰ\",\"ﱝ\":\"ىٰ\",\"ﳞ\":\"ىo\",\"ﳱ\":\"ىo\",\"ﳦ\":\"ىۛo\",\"ئ\":\"ىٴ\",\"ﺋ\":\"ىٴ\",\"ﺌ\":\"ىٴ\",\"ﺊ\":\"ىٴ\",\"ﺉ\":\"ىٴ\",\"ٸ\":\"ىٴ\",\"ﯫ\":\"ىٴl\",\"ﯪ\":\"ىٴl\",\"ﲛ\":\"ىٴo\",\"ﳠ\":\"ىٴo\",\"ﯭ\":\"ىٴo\",\"ﯬ\":\"ىٴo\",\"ﯸ\":\"ىٴٻ\",\"ﯷ\":\"ىٴٻ\",\"ﯶ\":\"ىٴٻ\",\"ﲗ\":\"ىٴج\",\"ﰀ\":\"ىٴج\",\"ﲘ\":\"ىٴح\",\"ﰁ\":\"ىٴح\",\"ﲙ\":\"ىٴخ\",\"ﱤ\":\"ىٴر\",\"ﱥ\":\"ىٴز\",\"ﲚ\":\"ىٴم\",\"ﳟ\":\"ىٴم\",\"ﱦ\":\"ىٴم\",\"ﰂ\":\"ىٴم\",\"ﱧ\":\"ىٴن\",\"ﯯ\":\"ىٴو\",\"ﯮ\":\"ىٴو\",\"ﯱ\":\"ىٴو̓\",\"ﯰ\":\"ىٴو̓\",\"ﯳ\":\"ىٴو̆\",\"ﯲ\":\"ىٴو̆\",\"ﯵ\":\"ىٴوٰ\",\"ﯴ\":\"ىٴوٰ\",\"ﯻ\":\"ىٴى\",\"ﯺ\":\"ىٴى\",\"ﱨ\":\"ىٴى\",\"ﯹ\":\"ىٴى\",\"ﰃ\":\"ىٴى\",\"ﱩ\":\"ىٴى\",\"ﰄ\":\"ىٴى\",\"ﳚ\":\"ىج\",\"ﱕ\":\"ىج\",\"ﰑ\":\"ىۛج\",\"ﶯ\":\"ىجى\",\"ﳛ\":\"ىح\",\"ﱖ\":\"ىح\",\"ﶮ\":\"ىحى\",\"ﳜ\":\"ىخ\",\"ﱗ\":\"ىخ\",\"ﲑ\":\"ىر\",\"ﱶ\":\"ىۛر\",\"ﲒ\":\"ىز\",\"ﱷ\":\"ىۛز\",\"ﳝ\":\"ىم\",\"ﳰ\":\"ىم\",\"ﲓ\":\"ىم\",\"ﱘ\":\"ىم\",\"ﲦ\":\"ىۛم\",\"ﳥ\":\"ىۛم\",\"ﱸ\":\"ىۛم\",\"ﰒ\":\"ىۛم\",\"ﶝ\":\"ىمم\",\"ﶜ\":\"ىمم\",\"ﶰ\":\"ىمى\",\"ﲔ\":\"ىن\",\"ﱹ\":\"ىۛن\",\"ﲕ\":\"ىى\",\"ﱙ\":\"ىى\",\"ﲖ\":\"ىى\",\"ﱚ\":\"ىى\",\"ﱺ\":\"ىۛى\",\"ﰓ\":\"ىۛى\",\"ﱻ\":\"ىۛى\",\"ﰔ\":\"ىۛى\",\"ﮱ\":\"ۓ\",\"ﮰ\":\"ۓ\",\"𐊸\":\"ⵀ\",\"⁞\":\"ⵂ\",\"⸽\":\"ⵂ\",\"⦙\":\"ⵂ\",\"︙\":\"ⵗ\",\"⁝\":\"ⵗ\",\"⋮\":\"ⵗ\",\"Մ\":\"ሆ\",\"Ռ\":\"ቡ\",\"Ի\":\"ኮ\",\"Պ\":\"ጣ\",\"आ\":\"अा\",\"ऒ\":\"अाॆ\",\"ओ\":\"अाे\",\"औ\":\"अाै\",\"ऄ\":\"अॆ\",\"ऑ\":\"अॉ\",\"ऍ\":\"एॅ\",\"ऎ\":\"एॆ\",\"ऐ\":\"एे\",\"ई\":\"र्इ\",\"ઽ\":\"ऽ\",\"𑇜\":\"ꣻ\",\"𑇋\":\"ऺ\",\"ુ\":\"ु\",\"ૂ\":\"ू\",\"ੋ\":\"ॆ\",\"੍\":\"्\",\"્\":\"्\",\"আ\":\"অা\",\"ৠ\":\"ঋৃ\",\"ৡ\":\"ঋৃ\",\"𑒒\":\"ঘ\",\"𑒔\":\"চ\",\"𑒖\":\"জ\",\"𑒘\":\"ঞ\",\"𑒙\":\"ট\",\"𑒛\":\"ড\",\"𑒪\":\"ণ\",\"𑒞\":\"ত\",\"𑒟\":\"থ\",\"𑒠\":\"দ\",\"𑒡\":\"ধ\",\"𑒢\":\"ন\",\"𑒣\":\"প\",\"𑒩\":\"ব\",\"𑒧\":\"ম\",\"𑒨\":\"য\",\"𑒫\":\"র\",\"𑒝\":\"ল\",\"𑒭\":\"ষ\",\"𑒮\":\"স\",\"𑓄\":\"ঽ\",\"𑒰\":\"া\",\"𑒱\":\"ি\",\"𑒹\":\"ে\",\"𑒼\":\"ো\",\"𑒾\":\"ৌ\",\"𑓂\":\"্\",\"𑒽\":\"ৗ\",\"ਉ\":\"ੳੁ\",\"ਊ\":\"ੳੂ\",\"ਆ\":\"ਅਾ\",\"ਐ\":\"ਅੈ\",\"ਔ\":\"ਅੌ\",\"ਇ\":\"ੲਿ\",\"ਈ\":\"ੲੀ\",\"ਏ\":\"ੲੇ\",\"આ\":\"અા\",\"ઑ\":\"અાૅ\",\"ઓ\":\"અાે\",\"ઔ\":\"અાૈ\",\"ઍ\":\"અૅ\",\"એ\":\"અે\",\"ઐ\":\"અૈ\",\"ଆ\":\"ଅା\",\"௮\":\"அ\",\"ர\":\"ஈ\",\"ா\":\"ஈ\",\"௫\":\"ஈு\",\"௨\":\"உ\",\"ഉ\":\"உ\",\"ஊ\":\"உள\",\"ഊ\":\"உൗ\",\"௭\":\"எ\",\"௷\":\"எவ\",\"ஜ\":\"ஐ\",\"ജ\":\"ஐ\",\"௧\":\"க\",\"௪\":\"ச\",\"௬\":\"சு\",\"௲\":\"சூ\",\"ഺ\":\"டி\",\"ണ\":\"ண\",\"௺\":\"நீ\",\"௴\":\"மீ\",\"௰\":\"ய\",\"ഴ\":\"ழ\",\"ௗ\":\"ள\",\"ை\":\"ன\",\"ശ\":\"ஶ\",\"௸\":\"ஷ\",\"ി\":\"ி\",\"ീ\":\"ி\",\"ொ\":\"ெஈ\",\"ௌ\":\"ெள\",\"ோ\":\"ேஈ\",\"ಅ\":\"అ\",\"ಆ\":\"ఆ\",\"ಇ\":\"ఇ\",\"ౠ\":\"ఋా\",\"ౡ\":\"ఌా\",\"ಒ\":\"ఒ\",\"ఔ\":\"ఒౌ\",\"ಔ\":\"ఒౌ\",\"ఓ\":\"ఒౕ\",\"ಓ\":\"ఒౕ\",\"ಜ\":\"జ\",\"ಞ\":\"ఞ\",\"ఢ\":\"డ̣\",\"ಣ\":\"ణ\",\"థ\":\"ధּ\",\"భ\":\"బ̣\",\"ಯ\":\"య\",\"ఠ\":\"రּ\",\"ಱ\":\"ఱ\",\"ಲ\":\"ల\",\"ష\":\"వ̣\",\"హ\":\"వా\",\"మ\":\"వు\",\"ూ\":\"ుా\",\"ౄ\":\"ృా\",\"ೡ\":\"ಌಾ\",\"ഈ\":\"ഇൗ\",\"ഐ\":\"എെ\",\"ഓ\":\"ഒാ\",\"ഔ\":\"ഒൗ\",\"ൡ\":\"ഞ\",\"൫\":\"ദ്ര\",\"൹\":\"നു\",\"ഌ\":\"നു\",\"ങ\":\"നു\",\"൯\":\"ന്\",\"ൻ\":\"ന്\",\"൬\":\"ന്ന\",\"൚\":\"ന്മ\",\"റ\":\"ര\",\"൪\":\"ര്\",\"ർ\":\"ര്\",\"൮\":\"വ്ര\",\"൶\":\"ഹ്മ\",\"ൂ\":\"ു\",\"ൃ\":\"ു\",\"ൈ\":\"െെ\",\"෪\":\"ජ\",\"෫\":\"ද\",\"𑐓\":\"𑐴𑑂𑐒\",\"𑐙\":\"𑐴𑑂𑐘\",\"𑐤\":\"𑐴𑑂𑐣\",\"𑐪\":\"𑐴𑑂𑐩\",\"𑐭\":\"𑐴𑑂𑐬\",\"𑐯\":\"𑐴𑑂𑐮\",\"𑗘\":\"𑖂\",\"𑗙\":\"𑖂\",\"𑗚\":\"𑖃\",\"𑗛\":\"𑖄\",\"𑗜\":\"𑖲\",\"𑗝\":\"𑖳\",\"ฃ\":\"ข\",\"ด\":\"ค\",\"ต\":\"ค\",\"ม\":\"ฆ\",\"ຈ\":\"จ\",\"ซ\":\"ช\",\"ฏ\":\"ฎ\",\"ท\":\"ฑ\",\"ບ\":\"บ\",\"ປ\":\"ป\",\"ຝ\":\"ฝ\",\"ພ\":\"พ\",\"ຟ\":\"ฟ\",\"ฦ\":\"ภ\",\"ຍ\":\"ย\",\"។\":\"ฯ\",\"ๅ\":\"า\",\"ำ\":\"̊า\",\"ិ\":\"ิ\",\"ី\":\"ี\",\"ឹ\":\"ึ\",\"ឺ\":\"ื\",\"ຸ\":\"ุ\",\"ູ\":\"ู\",\"แ\":\"เเ\",\"ໜ\":\"ຫນ\",\"ໝ\":\"ຫມ\",\"ຳ\":\"̊າ\",\"༂\":\"འུྂཿ\",\"༃\":\"འུྂ༔\",\"ཪ\":\"ར\",\"ༀ\":\"ཨོཾ\",\"ཷ\":\"ྲཱྀ\",\"ཹ\":\"ླཱྀ\",\"𑲲\":\"𑲪\",\"ႁ\":\"ဂှ\",\"က\":\"ဂာ\",\"ၰ\":\"ဃှ\",\"ၦ\":\"ပှ\",\"ဟ\":\"ပာ\",\"ၯ\":\"ပာှ\",\"ၾ\":\"ၽှ\",\"ဩ\":\"သြ\",\"ဪ\":\"သြော်\",\"႞\":\"ႃ̊\",\"ឣ\":\"អ\",\"᧐\":\"ᦞ\",\"᧑\":\"ᦱ\",\"᪀\":\"ᩅ\",\"᪐\":\"ᩅ\",\"꩓\":\"ꨁ\",\"꩖\":\"ꨣ\",\"᭒\":\"ᬍ\",\"᭓\":\"ᬑ\",\"᭘\":\"ᬨ\",\"ꦣ\":\"ꦝ\",\"ᢖ\":\"ᡜ\",\"ᡕ\":\"ᠵ\",\"ῶ\":\"Ꮿ\",\"ᐍ\":\"ᐁ·\",\"ᐫ\":\"ᐁᐠ\",\"ᐑ\":\"ᐄ·\",\"ᐓ\":\"ᐅ·\",\"ᐭ\":\"ᐅᐠ\",\"ᐕ\":\"ᐆ·\",\"ᐘ\":\"ᐊ·\",\"ᐮ\":\"ᐊᐠ\",\"ᐚ\":\"ᐋ·\",\"ᣝ\":\"ᐞᣟ\",\"ᓑ\":\"ᐡ\",\"ᕀ\":\"ᐩ\",\"ᐿ\":\"ᐲ·\",\"ᑃ\":\"ᐴ·\",\"⍩\":\"ᐵ\",\"ᑇ\":\"ᐹ·\",\"ᑜ\":\"ᑏ·\",\"⸧\":\"ᑐ\",\"⊃\":\"ᑐ\",\"ᑞ\":\"ᑐ·\",\"ᑩ\":\"ᑐ'\",\"⟉\":\"ᑐ/\",\"⫗\":\"ᑐᑕ\",\"ᑠ\":\"ᑑ·\",\"⸦\":\"ᑕ\",\"⊂\":\"ᑕ\",\"ᑢ\":\"ᑕ·\",\"ᑪ\":\"ᑕ'\",\"ᑤ\":\"ᑖ·\",\"ᑵ\":\"ᑫ·\",\"ᒅ\":\"ᑫ'\",\"ᑹ\":\"ᑮ·\",\"ᑽ\":\"ᑰ·\",\"ᘃ\":\"ᒉ\",\"ᒓ\":\"ᒉ·\",\"ᒕ\":\"ᒋ·\",\"ᒗ\":\"ᒌ·\",\"ᒛ\":\"ᒎ·\",\"ᘂ\":\"ᒐ\",\"ᒝ\":\"ᒐ·\",\"ᒟ\":\"ᒑ·\",\"ᒭ\":\"ᒣ·\",\"ᒱ\":\"ᒦ·\",\"ᒳ\":\"ᒧ·\",\"ᒵ\":\"ᒨ·\",\"ᒹ\":\"ᒫ·\",\"ᓊ\":\"ᓀ·\",\"ᣇ\":\"ᓂ·\",\"ᣉ\":\"ᓃ·\",\"ᣋ\":\"ᓄ·\",\"ᣍ\":\"ᓅ·\",\"ᓌ\":\"ᓇ·\",\"ᓎ\":\"ᓈ·\",\"ᘄ\":\"ᓓ\",\"ᓝ\":\"ᓓ·\",\"ᓟ\":\"ᓕ·\",\"ᓡ\":\"ᓖ·\",\"ᓣ\":\"ᓗ·\",\"ᓥ\":\"ᓘ·\",\"ᘇ\":\"ᓚ\",\"ᓧ\":\"ᓚ·\",\"ᓩ\":\"ᓛ·\",\"ᓷ\":\"ᓭ·\",\"ᓹ\":\"ᓯ·\",\"ᓻ\":\"ᓰ·\",\"ᓽ\":\"ᓱ·\",\"ᓿ\":\"ᓲ·\",\"ᔁ\":\"ᓴ·\",\"ᔃ\":\"ᓵ·\",\"ᔌ\":\"ᔋ<\",\"ᔎ\":\"ᔋb\",\"ᔍ\":\"ᔋᑕ\",\"ᔏ\":\"ᔋᒐ\",\"ᔘ\":\"ᔐ·\",\"ᔚ\":\"ᔑ·\",\"ᔜ\":\"ᔒ·\",\"ᔞ\":\"ᔓ·\",\"ᔠ\":\"ᔔ·\",\"ᔢ\":\"ᔕ·\",\"ᔤ\":\"ᔖ·\",\"ᔲ\":\"ᔨ·\",\"ᔴ\":\"ᔩ·\",\"ᔶ\":\"ᔪ·\",\"ᔸ\":\"ᔫ·\",\"ᔺ\":\"ᔭ·\",\"ᔼ\":\"ᔮ·\",\"ᘢ\":\"ᕃ\",\"ᣠ\":\"ᕃ·\",\"ᘣ\":\"ᕆ\",\"ᘤ\":\"ᕊ\",\"ᕏ\":\"ᕌ·\",\"ᖃ\":\"ᕐb\",\"ᖄ\":\"ᕐḃ\",\"ᖁ\":\"ᕐd\",\"ᕿ\":\"ᕐP\",\"ᙯ\":\"ᕐᑫ\",\"ᕾ\":\"ᕐᑬ\",\"ᖀ\":\"ᕐᑮ\",\"ᖂ\":\"ᕐᑰ\",\"ᖅ\":\"ᕐᒃ\",\"ᕜ\":\"ᕚ·\",\"ᣣ\":\"ᕞ·\",\"ᣤ\":\"ᕦ·\",\"ᕩ\":\"ᕧ·\",\"ᣥ\":\"ᕫ·\",\"ᣨ\":\"ᖆ·\",\"ᖑ\":\"ᖕJ\",\"ᙰ\":\"ᖕᒉ\",\"ᖎ\":\"ᖕᒊ\",\"ᖏ\":\"ᖕᒋ\",\"ᖐ\":\"ᖕᒌ\",\"ᖒ\":\"ᖕᒎ\",\"ᖓ\":\"ᖕᒐ\",\"ᖔ\":\"ᖕᒑ\",\"ᙳ\":\"ᖖJ\",\"ᙱ\":\"ᖖᒋ\",\"ᙲ\":\"ᖖᒌ\",\"ᙴ\":\"ᖖᒎ\",\"ᙵ\":\"ᖖᒐ\",\"ᙶ\":\"ᖖᒑ\",\"ᣪ\":\"ᖗ·\",\"ᙷ\":\"ᖧ·\",\"ᙸ\":\"ᖨ·\",\"ᙹ\":\"ᖩ·\",\"ᙺ\":\"ᖪ·\",\"ᙻ\":\"ᖫ·\",\"ᙼ\":\"ᖬ·\",\"ᙽ\":\"ᖭ·\",\"⪫\":\"ᗒ\",\"⪪\":\"ᗕ\",\"ꓷ\":\"ᗡ\",\"ᣰ\":\"ᗴ·\",\"ᣲ\":\"ᘛ·\",\"ᶻ\":\"ᙆ\",\"ꓭ\":\"ᙠ\",\"ᶺ\":\"ᣔ\",\"ᴾ\":\"ᣖ\",\"ᣜ\":\"ᣟᐞ\",\"ˡ\":\"ᣳ\",\"ʳ\":\"ᣴ\",\"ˢ\":\"ᣵ\",\"ᣛ\":\"ᣵ\",\"ꚰ\":\"ᚹ\",\"ᛡ\":\"ᚼ\",\"⍿\":\"ᚽ\",\"ᛂ\":\"ᚽ\",\"𝈿\":\"ᛋ\",\"↑\":\"ᛏ\",\"↿\":\"ᛐ\",\"⥮\":\"ᛐ⇂\",\"⥣\":\"ᛐᛚ\",\"ⵣ\":\"ᛯ\",\"↾\":\"ᛚ\",\"⨡\":\"ᛚ\",\"⋄\":\"ᛜ\",\"◇\":\"ᛜ\",\"◊\":\"ᛜ\",\"♢\":\"ᛜ\",\"🝔\":\"ᛜ\",\"𑢷\":\"ᛜ\",\"𐊔\":\"ᛜ\",\"⍚\":\"ᛜ̲\",\"⋈\":\"ᛞ\",\"⨝\":\"ᛞ\",\"𐓐\":\"ᛦ\",\"↕\":\"ᛨ\",\"𐳼\":\"𐲂\",\"𐳺\":\"𐲥\",\"ㄱ\":\"ᄀ\",\"ᆨ\":\"ᄀ\",\"ᄁ\":\"ᄀᄀ\",\"ㄲ\":\"ᄀᄀ\",\"ᆩ\":\"ᄀᄀ\",\"ᇺ\":\"ᄀᄂ\",\"ᅚ\":\"ᄀᄃ\",\"ᇃ\":\"ᄀᄅ\",\"ᇻ\":\"ᄀᄇ\",\"ᆪ\":\"ᄀᄉ\",\"ㄳ\":\"ᄀᄉ\",\"ᇄ\":\"ᄀᄉᄀ\",\"ᇼ\":\"ᄀᄎ\",\"ᇽ\":\"ᄀᄏ\",\"ᇾ\":\"ᄀᄒ\",\"ㄴ\":\"ᄂ\",\"ᆫ\":\"ᄂ\",\"ᄓ\":\"ᄂᄀ\",\"ᇅ\":\"ᄂᄀ\",\"ᄔ\":\"ᄂᄂ\",\"ㅥ\":\"ᄂᄂ\",\"ᇿ\":\"ᄂᄂ\",\"ᄕ\":\"ᄂᄃ\",\"ㅦ\":\"ᄂᄃ\",\"ᇆ\":\"ᄂᄃ\",\"ퟋ\":\"ᄂᄅ\",\"ᄖ\":\"ᄂᄇ\",\"ᅛ\":\"ᄂᄉ\",\"ᇇ\":\"ᄂᄉ\",\"ㅧ\":\"ᄂᄉ\",\"ᅜ\":\"ᄂᄌ\",\"ᆬ\":\"ᄂᄌ\",\"ㄵ\":\"ᄂᄌ\",\"ퟌ\":\"ᄂᄎ\",\"ᇉ\":\"ᄂᄐ\",\"ᅝ\":\"ᄂᄒ\",\"ᆭ\":\"ᄂᄒ\",\"ㄶ\":\"ᄂᄒ\",\"ᇈ\":\"ᄂᅀ\",\"ㅨ\":\"ᄂᅀ\",\"ㄷ\":\"ᄃ\",\"ᆮ\":\"ᄃ\",\"ᄗ\":\"ᄃᄀ\",\"ᇊ\":\"ᄃᄀ\",\"ᄄ\":\"ᄃᄃ\",\"ㄸ\":\"ᄃᄃ\",\"ퟍ\":\"ᄃᄃ\",\"ퟎ\":\"ᄃᄃᄇ\",\"ᅞ\":\"ᄃᄅ\",\"ᇋ\":\"ᄃᄅ\",\"ꥠ\":\"ᄃᄆ\",\"ꥡ\":\"ᄃᄇ\",\"ퟏ\":\"ᄃᄇ\",\"ꥢ\":\"ᄃᄉ\",\"ퟐ\":\"ᄃᄉ\",\"ퟑ\":\"ᄃᄉᄀ\",\"ꥣ\":\"ᄃᄌ\",\"ퟒ\":\"ᄃᄌ\",\"ퟓ\":\"ᄃᄎ\",\"ퟔ\":\"ᄃᄐ\",\"ㄹ\":\"ᄅ\",\"ᆯ\":\"ᄅ\",\"ꥤ\":\"ᄅᄀ\",\"ᆰ\":\"ᄅᄀ\",\"ㄺ\":\"ᄅᄀ\",\"ꥥ\":\"ᄅᄀᄀ\",\"ퟕ\":\"ᄅᄀᄀ\",\"ᇌ\":\"ᄅᄀᄉ\",\"ㅩ\":\"ᄅᄀᄉ\",\"ퟖ\":\"ᄅᄀᄒ\",\"ᄘ\":\"ᄅᄂ\",\"ᇍ\":\"ᄅᄂ\",\"ꥦ\":\"ᄅᄃ\",\"ᇎ\":\"ᄅᄃ\",\"ㅪ\":\"ᄅᄃ\",\"ꥧ\":\"ᄅᄃᄃ\",\"ᇏ\":\"ᄅᄃᄒ\",\"ᄙ\":\"ᄅᄅ\",\"ᇐ\":\"ᄅᄅ\",\"ퟗ\":\"ᄅᄅᄏ\",\"ꥨ\":\"ᄅᄆ\",\"ᆱ\":\"ᄅᄆ\",\"ㄻ\":\"ᄅᄆ\",\"ᇑ\":\"ᄅᄆᄀ\",\"ᇒ\":\"ᄅᄆᄉ\",\"ퟘ\":\"ᄅᄆᄒ\",\"ꥩ\":\"ᄅᄇ\",\"ᆲ\":\"ᄅᄇ\",\"ㄼ\":\"ᄅᄇ\",\"ퟙ\":\"ᄅᄇᄃ\",\"ꥪ\":\"ᄅᄇᄇ\",\"ᇓ\":\"ᄅᄇᄉ\",\"ㅫ\":\"ᄅᄇᄉ\",\"ꥫ\":\"ᄅᄇᄋ\",\"ᇕ\":\"ᄅᄇᄋ\",\"ퟚ\":\"ᄅᄇᄑ\",\"ᇔ\":\"ᄅᄇᄒ\",\"ꥬ\":\"ᄅᄉ\",\"ᆳ\":\"ᄅᄉ\",\"ㄽ\":\"ᄅᄉ\",\"ᇖ\":\"ᄅᄉᄉ\",\"ᄛ\":\"ᄅᄋ\",\"ퟝ\":\"ᄅᄋ\",\"ꥭ\":\"ᄅᄌ\",\"ꥮ\":\"ᄅᄏ\",\"ᇘ\":\"ᄅᄏ\",\"ᆴ\":\"ᄅᄐ\",\"ㄾ\":\"ᄅᄐ\",\"ᆵ\":\"ᄅᄑ\",\"ㄿ\":\"ᄅᄑ\",\"ᄚ\":\"ᄅᄒ\",\"ㅀ\":\"ᄅᄒ\",\"ᄻ\":\"ᄅᄒ\",\"ᆶ\":\"ᄅᄒ\",\"ퟲ\":\"ᄅᄒ\",\"ᇗ\":\"ᄅᅀ\",\"ㅬ\":\"ᄅᅀ\",\"ퟛ\":\"ᄅᅌ\",\"ᇙ\":\"ᄅᅙ\",\"ㅭ\":\"ᄅᅙ\",\"ퟜ\":\"ᄅᅙᄒ\",\"ㅁ\":\"ᄆ\",\"ᆷ\":\"ᄆ\",\"ꥯ\":\"ᄆᄀ\",\"ᇚ\":\"ᄆᄀ\",\"ퟞ\":\"ᄆᄂ\",\"ퟟ\":\"ᄆᄂᄂ\",\"ꥰ\":\"ᄆᄃ\",\"ᇛ\":\"ᄆᄅ\",\"ퟠ\":\"ᄆᄆ\",\"ᄜ\":\"ᄆᄇ\",\"ㅮ\":\"ᄆᄇ\",\"ᇜ\":\"ᄆᄇ\",\"ퟡ\":\"ᄆᄇᄉ\",\"ꥱ\":\"ᄆᄉ\",\"ᇝ\":\"ᄆᄉ\",\"ㅯ\":\"ᄆᄉ\",\"ᇞ\":\"ᄆᄉᄉ\",\"ᄝ\":\"ᄆᄋ\",\"ㅱ\":\"ᄆᄋ\",\"ᇢ\":\"ᄆᄋ\",\"ퟢ\":\"ᄆᄌ\",\"ᇠ\":\"ᄆᄎ\",\"ᇡ\":\"ᄆᄒ\",\"ᇟ\":\"ᄆᅀ\",\"ㅰ\":\"ᄆᅀ\",\"ㅂ\":\"ᄇ\",\"ᆸ\":\"ᄇ\",\"ᄞ\":\"ᄇᄀ\",\"ㅲ\":\"ᄇᄀ\",\"ᄟ\":\"ᄇᄂ\",\"ᄠ\":\"ᄇᄃ\",\"ㅳ\":\"ᄇᄃ\",\"ퟣ\":\"ᄇᄃ\",\"ᇣ\":\"ᄇᄅ\",\"ퟤ\":\"ᄇᄅᄑ\",\"ퟥ\":\"ᄇᄆ\",\"ᄈ\":\"ᄇᄇ\",\"ㅃ\":\"ᄇᄇ\",\"ퟦ\":\"ᄇᄇ\",\"ᄬ\":\"ᄇᄇᄋ\",\"ㅹ\":\"ᄇᄇᄋ\",\"ᄡ\":\"ᄇᄉ\",\"ㅄ\":\"ᄇᄉ\",\"ᆹ\":\"ᄇᄉ\",\"ᄢ\":\"ᄇᄉᄀ\",\"ㅴ\":\"ᄇᄉᄀ\",\"ᄣ\":\"ᄇᄉᄃ\",\"ㅵ\":\"ᄇᄉᄃ\",\"ퟧ\":\"ᄇᄉᄃ\",\"ᄤ\":\"ᄇᄉᄇ\",\"ᄥ\":\"ᄇᄉᄉ\",\"ᄦ\":\"ᄇᄉᄌ\",\"ꥲ\":\"ᄇᄉᄐ\",\"ᄫ\":\"ᄇᄋ\",\"ㅸ\":\"ᄇᄋ\",\"ᇦ\":\"ᄇᄋ\",\"ᄧ\":\"ᄇᄌ\",\"ㅶ\":\"ᄇᄌ\",\"ퟨ\":\"ᄇᄌ\",\"ᄨ\":\"ᄇᄎ\",\"ퟩ\":\"ᄇᄎ\",\"ꥳ\":\"ᄇᄏ\",\"ᄩ\":\"ᄇᄐ\",\"ㅷ\":\"ᄇᄐ\",\"ᄪ\":\"ᄇᄑ\",\"ᇤ\":\"ᄇᄑ\",\"ꥴ\":\"ᄇᄒ\",\"ᇥ\":\"ᄇᄒ\",\"ㅅ\":\"ᄉ\",\"ᆺ\":\"ᄉ\",\"ᄭ\":\"ᄉᄀ\",\"ㅺ\":\"ᄉᄀ\",\"ᇧ\":\"ᄉᄀ\",\"ᄮ\":\"ᄉᄂ\",\"ㅻ\":\"ᄉᄂ\",\"ᄯ\":\"ᄉᄃ\",\"ㅼ\":\"ᄉᄃ\",\"ᇨ\":\"ᄉᄃ\",\"ᄰ\":\"ᄉᄅ\",\"ᇩ\":\"ᄉᄅ\",\"ᄱ\":\"ᄉᄆ\",\"ퟪ\":\"ᄉᄆ\",\"ᄲ\":\"ᄉᄇ\",\"ㅽ\":\"ᄉᄇ\",\"ᇪ\":\"ᄉᄇ\",\"ᄳ\":\"ᄉᄇᄀ\",\"ퟫ\":\"ᄉᄇᄋ\",\"ᄊ\":\"ᄉᄉ\",\"ㅆ\":\"ᄉᄉ\",\"ᆻ\":\"ᄉᄉ\",\"ퟬ\":\"ᄉᄉᄀ\",\"ퟭ\":\"ᄉᄉᄃ\",\"ꥵ\":\"ᄉᄉᄇ\",\"ᄴ\":\"ᄉᄉᄉ\",\"ᄵ\":\"ᄉᄋ\",\"ᄶ\":\"ᄉᄌ\",\"ㅾ\":\"ᄉᄌ\",\"ퟯ\":\"ᄉᄌ\",\"ᄷ\":\"ᄉᄎ\",\"ퟰ\":\"ᄉᄎ\",\"ᄸ\":\"ᄉᄏ\",\"ᄹ\":\"ᄉᄐ\",\"ퟱ\":\"ᄉᄐ\",\"ᄺ\":\"ᄉᄑ\",\"ퟮ\":\"ᄉᅀ\",\"ㅇ\":\"ᄋ\",\"ᆼ\":\"ᄋ\",\"ᅁ\":\"ᄋᄀ\",\"ᇬ\":\"ᄋᄀ\",\"ᇭ\":\"ᄋᄀᄀ\",\"ᅂ\":\"ᄋᄃ\",\"ꥶ\":\"ᄋᄅ\",\"ᅃ\":\"ᄋᄆ\",\"ᅄ\":\"ᄋᄇ\",\"ᅅ\":\"ᄋᄉ\",\"ᇱ\":\"ᄋᄉ\",\"ㆂ\":\"ᄋᄉ\",\"ᅇ\":\"ᄋᄋ\",\"ㆀ\":\"ᄋᄋ\",\"ᇮ\":\"ᄋᄋ\",\"ᅈ\":\"ᄋᄌ\",\"ᅉ\":\"ᄋᄎ\",\"ᇯ\":\"ᄋᄏ\",\"ᅊ\":\"ᄋᄐ\",\"ᅋ\":\"ᄋᄑ\",\"ꥷ\":\"ᄋᄒ\",\"ᅆ\":\"ᄋᅀ\",\"ᇲ\":\"ᄋᅀ\",\"ㆃ\":\"ᄋᅀ\",\"ㅈ\":\"ᄌ\",\"ᆽ\":\"ᄌ\",\"ퟷ\":\"ᄌᄇ\",\"ퟸ\":\"ᄌᄇᄇ\",\"ᅍ\":\"ᄌᄋ\",\"ᄍ\":\"ᄌᄌ\",\"ㅉ\":\"ᄌᄌ\",\"ퟹ\":\"ᄌᄌ\",\"ꥸ\":\"ᄌᄌᄒ\",\"ㅊ\":\"ᄎ\",\"ᆾ\":\"ᄎ\",\"ᅒ\":\"ᄎᄏ\",\"ᅓ\":\"ᄎᄒ\",\"ㅋ\":\"ᄏ\",\"ᆿ\":\"ᄏ\",\"ㅌ\":\"ᄐ\",\"ᇀ\":\"ᄐ\",\"ꥹ\":\"ᄐᄐ\",\"ㅍ\":\"ᄑ\",\"ᇁ\":\"ᄑ\",\"ᅖ\":\"ᄑᄇ\",\"ᇳ\":\"ᄑᄇ\",\"ퟺ\":\"ᄑᄉ\",\"ᅗ\":\"ᄑᄋ\",\"ㆄ\":\"ᄑᄋ\",\"ᇴ\":\"ᄑᄋ\",\"ퟻ\":\"ᄑᄐ\",\"ꥺ\":\"ᄑᄒ\",\"ㅎ\":\"ᄒ\",\"ᇂ\":\"ᄒ\",\"ᇵ\":\"ᄒᄂ\",\"ᇶ\":\"ᄒᄅ\",\"ᇷ\":\"ᄒᄆ\",\"ᇸ\":\"ᄒᄇ\",\"ꥻ\":\"ᄒᄉ\",\"ᅘ\":\"ᄒᄒ\",\"ㆅ\":\"ᄒᄒ\",\"ᄽ\":\"ᄼᄼ\",\"ᄿ\":\"ᄾᄾ\",\"ㅿ\":\"ᅀ\",\"ᇫ\":\"ᅀ\",\"ퟳ\":\"ᅀᄇ\",\"ퟴ\":\"ᅀᄇᄋ\",\"ㆁ\":\"ᅌ\",\"ᇰ\":\"ᅌ\",\"ퟵ\":\"ᅌᄆ\",\"ퟶ\":\"ᅌᄒ\",\"ᅏ\":\"ᅎᅎ\",\"ᅑ\":\"ᅐᅐ\",\"ㆆ\":\"ᅙ\",\"ᇹ\":\"ᅙ\",\"ꥼ\":\"ᅙᅙ\",\"ㅤ\":\"ᅠ\",\"ㅏ\":\"ᅡ\",\"ᆣ\":\"ᅡー\",\"ᅶ\":\"ᅡᅩ\",\"ᅷ\":\"ᅡᅮ\",\"ᅢ\":\"ᅡ丨\",\"ㅐ\":\"ᅡ丨\",\"ㅑ\":\"ᅣ\",\"ᅸ\":\"ᅣᅩ\",\"ᅹ\":\"ᅣᅭ\",\"ᆤ\":\"ᅣᅮ\",\"ᅤ\":\"ᅣ丨\",\"ㅒ\":\"ᅣ丨\",\"ㅓ\":\"ᅥ\",\"ᅼ\":\"ᅥー\",\"ᅺ\":\"ᅥᅩ\",\"ᅻ\":\"ᅥᅮ\",\"ᅦ\":\"ᅥ丨\",\"ㅔ\":\"ᅥ丨\",\"ㅕ\":\"ᅧ\",\"ᆥ\":\"ᅧᅣ\",\"ᅽ\":\"ᅧᅩ\",\"ᅾ\":\"ᅧᅮ\",\"ᅨ\":\"ᅧ丨\",\"ㅖ\":\"ᅧ丨\",\"ㅗ\":\"ᅩ\",\"ᅪ\":\"ᅩᅡ\",\"ㅘ\":\"ᅩᅡ\",\"ᅫ\":\"ᅩᅡ丨\",\"ㅙ\":\"ᅩᅡ丨\",\"ᆦ\":\"ᅩᅣ\",\"ᆧ\":\"ᅩᅣ丨\",\"ᅿ\":\"ᅩᅥ\",\"ᆀ\":\"ᅩᅥ丨\",\"ힰ\":\"ᅩᅧ\",\"ᆁ\":\"ᅩᅧ丨\",\"ᆂ\":\"ᅩᅩ\",\"ힱ\":\"ᅩᅩ丨\",\"ᆃ\":\"ᅩᅮ\",\"ᅬ\":\"ᅩ丨\",\"ㅚ\":\"ᅩ丨\",\"ㅛ\":\"ᅭ\",\"ힲ\":\"ᅭᅡ\",\"ힳ\":\"ᅭᅡ丨\",\"ᆄ\":\"ᅭᅣ\",\"ㆇ\":\"ᅭᅣ\",\"ᆆ\":\"ᅭᅣ\",\"ᆅ\":\"ᅭᅣ丨\",\"ㆈ\":\"ᅭᅣ丨\",\"ힴ\":\"ᅭᅥ\",\"ᆇ\":\"ᅭᅩ\",\"ᆈ\":\"ᅭ丨\",\"ㆉ\":\"ᅭ丨\",\"ㅜ\":\"ᅮ\",\"ᆉ\":\"ᅮᅡ\",\"ᆊ\":\"ᅮᅡ丨\",\"ᅯ\":\"ᅮᅥ\",\"ㅝ\":\"ᅮᅥ\",\"ᆋ\":\"ᅮᅥー\",\"ᅰ\":\"ᅮᅥ丨\",\"ㅞ\":\"ᅮᅥ丨\",\"ힵ\":\"ᅮᅧ\",\"ᆌ\":\"ᅮᅧ丨\",\"ᆍ\":\"ᅮᅮ\",\"ᅱ\":\"ᅮ丨\",\"ㅟ\":\"ᅮ丨\",\"ힶ\":\"ᅮ丨丨\",\"ㅠ\":\"ᅲ\",\"ᆎ\":\"ᅲᅡ\",\"ힷ\":\"ᅲᅡ丨\",\"ᆏ\":\"ᅲᅥ\",\"ᆐ\":\"ᅲᅥ丨\",\"ᆑ\":\"ᅲᅧ\",\"ㆊ\":\"ᅲᅧ\",\"ᆒ\":\"ᅲᅧ丨\",\"ㆋ\":\"ᅲᅧ丨\",\"ힸ\":\"ᅲᅩ\",\"ᆓ\":\"ᅲᅮ\",\"ᆔ\":\"ᅲ丨\",\"ㆌ\":\"ᅲ丨\",\"ㆍ\":\"ᆞ\",\"ퟅ\":\"ᆞᅡ\",\"ᆟ\":\"ᆞᅥ\",\"ퟆ\":\"ᆞᅥ丨\",\"ᆠ\":\"ᆞᅮ\",\"ᆢ\":\"ᆞᆞ\",\"ᆡ\":\"ᆞ丨\",\"ㆎ\":\"ᆞ丨\",\"ヘ\":\"へ\",\"⍁\":\"〼\",\"⧄\":\"〼\",\"꒞\":\"ꁊ\",\"꒬\":\"ꁐ\",\"꒜\":\"ꃀ\",\"꒨\":\"ꄲ\",\"꒿\":\"ꉙ\",\"꒾\":\"ꊱ\",\"꒔\":\"ꋍ\",\"꓀\":\"ꎫ\",\"꓂\":\"ꎵ\",\"꒺\":\"ꎿ\",\"꒰\":\"ꏂ\",\"꒧\":\"ꑘ\",\"⊥\":\"ꓕ\",\"⟂\":\"ꓕ\",\"𝈜\":\"ꓕ\",\"Ʇ\":\"ꓕ\",\"Ꞟ\":\"ꓤ\",\"⅁\":\"ꓨ\",\"⅂\":\"ꓶ\",\"𝈕\":\"ꓶ\",\"𝈫\":\"ꓶ\",\"𖼦\":\"ꓶ\",\"𐐑\":\"ꓶ\",\"⅃\":\"𖼀\",\"𑫦\":\"𑫥𑫯\",\"𑫨\":\"𑫥𑫥\",\"𑫩\":\"𑫥𑫥𑫯\",\"𑫪\":\"𑫥𑫥𑫰\",\"𑫧\":\"𑫥𑫰\",\"𑫴\":\"𑫳𑫯\",\"𑫶\":\"𑫳𑫳\",\"𑫷\":\"𑫳𑫳𑫯\",\"𑫸\":\"𑫳𑫳𑫰\",\"𑫵\":\"𑫳𑫰\",\"𑫬\":\"𑫫𑫯\",\"𑫭\":\"𑫫𑫫\",\"𑫮\":\"𑫫𑫫𑫯\",\"⊕\":\"𐊨\",\"⨁\":\"𐊨\",\"🜨\":\"𐊨\",\"Ꚛ\":\"𐊨\",\"▽\":\"𐊼\",\"𝈔\":\"𐊼\",\"🜄\":\"𐊼\",\"⧖\":\"𐋀\",\"ꞛ\":\"𐐺\",\"Ꞛ\":\"𐐒\",\"𐒠\":\"𐒆\",\"𐏑\":\"𐎂\",\"𐏓\":\"𐎓\",\"𒀸\":\"𐎚\",\"☥\":\"𐦞\",\"𓋹\":\"𐦞\",\"〹\":\"卄\",\"不\":\"不\",\"丽\":\"丽\",\"並\":\"並\",\"⎜\":\"丨\",\"⎟\":\"丨\",\"⎢\":\"丨\",\"⎥\":\"丨\",\"⎪\":\"丨\",\"⎮\":\"丨\",\"㇑\":\"丨\",\"ᅵ\":\"丨\",\"ㅣ\":\"丨\",\"⼁\":\"丨\",\"ᆜ\":\"丨ー\",\"ᆘ\":\"丨ᅡ\",\"ᆙ\":\"丨ᅣ\",\"ힽ\":\"丨ᅣᅩ\",\"ힾ\":\"丨ᅣ丨\",\"ힿ\":\"丨ᅧ\",\"ퟀ\":\"丨ᅧ丨\",\"ᆚ\":\"丨ᅩ\",\"ퟁ\":\"丨ᅩ丨\",\"ퟂ\":\"丨ᅭ\",\"ᆛ\":\"丨ᅮ\",\"ퟃ\":\"丨ᅲ\",\"ᆝ\":\"丨ᆞ\",\"ퟄ\":\"丨丨\",\"串\":\"串\",\"丸\":\"丸\",\"丹\":\"丹\",\"乁\":\"乁\",\"㇠\":\"乙\",\"⼄\":\"乙\",\"㇟\":\"乚\",\"⺃\":\"乚\",\"㇖\":\"乛\",\"⺂\":\"乛\",\"⻲\":\"亀\",\"亂\":\"亂\",\"㇚\":\"亅\",\"⼅\":\"亅\",\"了\":\"了\",\"ニ\":\"二\",\"⼆\":\"二\",\"𠄢\":\"𠄢\",\"⼇\":\"亠\",\"亮\":\"亮\",\"⼈\":\"人\",\"イ\":\"亻\",\"⺅\":\"亻\",\"什\":\"什\",\"仌\":\"仌\",\"令\":\"令\",\"你\":\"你\",\"倂\":\"併\",\"倂\":\"併\",\"侀\":\"侀\",\"來\":\"來\",\"例\":\"例\",\"侮\":\"侮\",\"侮\":\"侮\",\"侻\":\"侻\",\"便\":\"便\",\"值\":\"値\",\"倫\":\"倫\",\"偺\":\"偺\",\"備\":\"備\",\"像\":\"像\",\"僚\":\"僚\",\"僧\":\"僧\",\"僧\":\"僧\",\"㒞\":\"㒞\",\"⼉\":\"儿\",\"兀\":\"兀\",\"⺎\":\"兀\",\"充\":\"充\",\"免\":\"免\",\"免\":\"免\",\"兔\":\"兔\",\"兤\":\"兤\",\"⼊\":\"入\",\"內\":\"內\",\"全\":\"全\",\"兩\":\"兩\",\"ハ\":\"八\",\"⼋\":\"八\",\"六\":\"六\",\"具\":\"具\",\"𠔜\":\"𠔜\",\"𠔥\":\"𠔥\",\"冀\":\"冀\",\"㒹\":\"㒹\",\"⼌\":\"冂\",\"再\":\"再\",\"𠕋\":\"𠕋\",\"冒\":\"冒\",\"冕\":\"冕\",\"㒻\":\"㒻\",\"最\":\"最\",\"⼍\":\"冖\",\"冗\":\"冗\",\"冤\":\"冤\",\"⼎\":\"冫\",\"冬\":\"冬\",\"况\":\"况\",\"况\":\"况\",\"冷\":\"冷\",\"凉\":\"凉\",\"凌\":\"凌\",\"凜\":\"凜\",\"凞\":\"凞\",\"⼏\":\"几\",\"𠘺\":\"𠘺\",\"凵\":\"凵\",\"⼐\":\"凵\",\"⼑\":\"刀\",\"⺉\":\"刂\",\"刃\":\"刃\",\"切\":\"切\",\"切\":\"切\",\"列\":\"列\",\"利\":\"利\",\"㓟\":\"㓟\",\"刺\":\"刺\",\"刻\":\"刻\",\"剆\":\"剆\",\"割\":\"割\",\"剷\":\"剷\",\"劉\":\"劉\",\"𠠄\":\"𠠄\",\"カ\":\"力\",\"力\":\"力\",\"⼒\":\"力\",\"劣\":\"劣\",\"㔕\":\"㔕\",\"劳\":\"劳\",\"勇\":\"勇\",\"勇\":\"勇\",\"勉\":\"勉\",\"勉\":\"勉\",\"勒\":\"勒\",\"勞\":\"勞\",\"勤\":\"勤\",\"勤\":\"勤\",\"勵\":\"勵\",\"⼓\":\"勹\",\"勺\":\"勺\",\"勺\":\"勺\",\"包\":\"包\",\"匆\":\"匆\",\"𠣞\":\"𠣞\",\"⼔\":\"匕\",\"北\":\"北\",\"北\":\"北\",\"⼕\":\"匚\",\"⼖\":\"匸\",\"匿\":\"匿\",\"⼗\":\"十\",\"〸\":\"十\",\"〺\":\"卅\",\"卉\":\"卉\",\"࿖\":\"卍\",\"࿕\":\"卐\",\"卑\":\"卑\",\"卑\":\"卑\",\"博\":\"博\",\"ト\":\"卜\",\"⼘\":\"卜\",\"⼙\":\"卩\",\"⺋\":\"㔾\",\"即\":\"即\",\"卵\":\"卵\",\"卽\":\"卽\",\"卿\":\"卿\",\"卿\":\"卿\",\"卿\":\"卿\",\"⼚\":\"厂\",\"𠨬\":\"𠨬\",\"⼛\":\"厶\",\"參\":\"參\",\"⼜\":\"又\",\"及\":\"及\",\"叟\":\"叟\",\"𠭣\":\"𠭣\",\"ロ\":\"口\",\"⼝\":\"口\",\"囗\":\"口\",\"⼞\":\"口\",\"句\":\"句\",\"叫\":\"叫\",\"叱\":\"叱\",\"吆\":\"吆\",\"吏\":\"吏\",\"吝\":\"吝\",\"吸\":\"吸\",\"呂\":\"呂\",\"呈\":\"呈\",\"周\":\"周\",\"咞\":\"咞\",\"咢\":\"咢\",\"咽\":\"咽\",\"䎛\":\"㖈\",\"哶\":\"哶\",\"唐\":\"唐\",\"啓\":\"啓\",\"啟\":\"啓\",\"啕\":\"啕\",\"啣\":\"啣\",\"善\":\"善\",\"善\":\"善\",\"喇\":\"喇\",\"喙\":\"喙\",\"喙\":\"喙\",\"喝\":\"喝\",\"喝\":\"喝\",\"喫\":\"喫\",\"喳\":\"喳\",\"嗀\":\"嗀\",\"嗂\":\"嗂\",\"嗢\":\"嗢\",\"嘆\":\"嘆\",\"嘆\":\"嘆\",\"噑\":\"噑\",\"噴\":\"噴\",\"器\":\"器\",\"囹\":\"囹\",\"圖\":\"圖\",\"圗\":\"圗\",\"⼟\":\"土\",\"士\":\"土\",\"⼠\":\"土\",\"型\":\"型\",\"城\":\"城\",\"㦳\":\"㘽\",\"埴\":\"埴\",\"堍\":\"堍\",\"報\":\"報\",\"堲\":\"堲\",\"塀\":\"塀\",\"塚\":\"塚\",\"塚\":\"塚\",\"塞\":\"塞\",\"填\":\"塡\",\"壿\":\"墫\",\"墬\":\"墬\",\"墳\":\"墳\",\"壘\":\"壘\",\"壟\":\"壟\",\"𡓤\":\"𡓤\",\"壮\":\"壮\",\"売\":\"売\",\"壷\":\"壷\",\"⼡\":\"夂\",\"夆\":\"夆\",\"⼢\":\"夊\",\"タ\":\"夕\",\"⼣\":\"夕\",\"多\":\"多\",\"夢\":\"夢\",\"⼤\":\"大\",\"奄\":\"奄\",\"奈\":\"奈\",\"契\":\"契\",\"奔\":\"奔\",\"奢\":\"奢\",\"女\":\"女\",\"⼥\":\"女\",\"𡚨\":\"𡚨\",\"𡛪\":\"𡛪\",\"姘\":\"姘\",\"姬\":\"姬\",\"娛\":\"娛\",\"娧\":\"娧\",\"婢\":\"婢\",\"婦\":\"婦\",\"嬀\":\"媯\",\"㛮\":\"㛮\",\"㛼\":\"㛼\",\"媵\":\"媵\",\"嬈\":\"嬈\",\"嬨\":\"嬨\",\"嬾\":\"嬾\",\"嬾\":\"嬾\",\"⼦\":\"子\",\"⼧\":\"宀\",\"宅\":\"宅\",\"𡧈\":\"𡧈\",\"寃\":\"寃\",\"寘\":\"寘\",\"寧\":\"寧\",\"寧\":\"寧\",\"寧\":\"寧\",\"寮\":\"寮\",\"寳\":\"寳\",\"𡬘\":\"𡬘\",\"⼨\":\"寸\",\"寿\":\"寿\",\"将\":\"将\",\"⼩\":\"小\",\"尢\":\"尢\",\"⺐\":\"尢\",\"⼪\":\"尢\",\"⺏\":\"尣\",\"㞁\":\"㞁\",\"⼫\":\"尸\",\"尿\":\"尿\",\"屠\":\"屠\",\"屢\":\"屢\",\"層\":\"層\",\"履\":\"履\",\"屮\":\"屮\",\"屮\":\"屮\",\"⼬\":\"屮\",\"𡴋\":\"𡴋\",\"⼭\":\"山\",\"峀\":\"峀\",\"岍\":\"岍\",\"𡷤\":\"𡷤\",\"𡷦\":\"𡷦\",\"崙\":\"崙\",\"嵃\":\"嵃\",\"嵐\":\"嵐\",\"嵫\":\"嵫\",\"嵮\":\"嵮\",\"嵼\":\"嵼\",\"嶲\":\"嶲\",\"嶺\":\"嶺\",\"⼮\":\"巛\",\"巢\":\"巢\",\"エ\":\"工\",\"⼯\":\"工\",\"⼰\":\"己\",\"⺒\":\"巳\",\"㠯\":\"㠯\",\"巽\":\"巽\",\"⼱\":\"巾\",\"帲\":\"帡\",\"帨\":\"帨\",\"帽\":\"帽\",\"幩\":\"幩\",\"㡢\":\"㡢\",\"𢆃\":\"𢆃\",\"⼲\":\"干\",\"年\":\"年\",\"𢆟\":\"𢆟\",\"⺓\":\"幺\",\"⼳\":\"幺\",\"⼴\":\"广\",\"度\":\"度\",\"㡼\":\"㡼\",\"庰\":\"庰\",\"庳\":\"庳\",\"庶\":\"庶\",\"廊\":\"廊\",\"廊\":\"廊\",\"廉\":\"廉\",\"廒\":\"廒\",\"廓\":\"廓\",\"廙\":\"廙\",\"廬\":\"廬\",\"⼵\":\"廴\",\"廾\":\"廾\",\"⼶\":\"廾\",\"𢌱\":\"𢌱\",\"𢌱\":\"𢌱\",\"弄\":\"弄\",\"⼷\":\"弋\",\"⼸\":\"弓\",\"弢\":\"弢\",\"弢\":\"弢\",\"⼹\":\"彐\",\"⺔\":\"彑\",\"当\":\"当\",\"㣇\":\"㣇\",\"⼺\":\"彡\",\"形\":\"形\",\"彩\":\"彩\",\"彫\":\"彫\",\"⼻\":\"彳\",\"律\":\"律\",\"㣣\":\"㣣\",\"徚\":\"徚\",\"復\":\"復\",\"徭\":\"徭\",\"⼼\":\"心\",\"⺖\":\"忄\",\"⺗\":\"㣺\",\"忍\":\"忍\",\"志\":\"志\",\"念\":\"念\",\"忹\":\"忹\",\"怒\":\"怒\",\"怜\":\"怜\",\"恵\":\"恵\",\"㤜\":\"㤜\",\"㤺\":\"㤺\",\"悁\":\"悁\",\"悔\":\"悔\",\"悔\":\"悔\",\"惇\":\"惇\",\"惘\":\"惘\",\"惡\":\"惡\",\"𢛔\":\"𢛔\",\"愈\":\"愈\",\"慨\":\"慨\",\"慄\":\"慄\",\"慈\":\"慈\",\"慌\":\"慌\",\"慌\":\"慌\",\"慎\":\"慎\",\"慎\":\"慎\",\"慠\":\"慠\",\"慺\":\"慺\",\"憎\":\"憎\",\"憎\":\"憎\",\"憎\":\"憎\",\"憐\":\"憐\",\"憤\":\"憤\",\"憯\":\"憯\",\"憲\":\"憲\",\"𢡄\":\"𢡄\",\"𢡊\":\"𢡊\",\"懞\":\"懞\",\"懲\":\"懲\",\"懲\":\"懲\",\"懲\":\"懲\",\"懶\":\"懶\",\"懶\":\"懶\",\"戀\":\"戀\",\"⼽\":\"戈\",\"成\":\"成\",\"戛\":\"戛\",\"戮\":\"戮\",\"戴\":\"戴\",\"⼾\":\"戶\",\"戸\":\"戶\",\"⼿\":\"手\",\"⺘\":\"扌\",\"扝\":\"扝\",\"抱\":\"抱\",\"拉\":\"拉\",\"拏\":\"拏\",\"拓\":\"拓\",\"拔\":\"拔\",\"拼\":\"拼\",\"拾\":\"拾\",\"𢬌\":\"𢬌\",\"挽\":\"挽\",\"捐\":\"捐\",\"捨\":\"捨\",\"捻\":\"捻\",\"掃\":\"掃\",\"掠\":\"掠\",\"掩\":\"掩\",\"揄\":\"揄\",\"揤\":\"揤\",\"摒\":\"摒\",\"𢯱\":\"𢯱\",\"搜\":\"搜\",\"搢\":\"搢\",\"揅\":\"揅\",\"摩\":\"摩\",\"摷\":\"摷\",\"摾\":\"摾\",\"㨮\":\"㨮\",\"搉\":\"㩁\",\"撚\":\"撚\",\"撝\":\"撝\",\"擄\":\"擄\",\"㩬\":\"㩬\",\"⽀\":\"支\",\"⽁\":\"攴\",\"⺙\":\"攵\",\"敏\":\"敏\",\"敏\":\"敏\",\"敖\":\"敖\",\"敬\":\"敬\",\"數\":\"數\",\"𣀊\":\"𣀊\",\"⽂\":\"文\",\"⻫\":\"斉\",\"⽃\":\"斗\",\"料\":\"料\",\"⽄\":\"斤\",\"⽅\":\"方\",\"旅\":\"旅\",\"⽆\":\"无\",\"⺛\":\"旡\",\"既\":\"既\",\"旣\":\"旣\",\"⽇\":\"日\",\"易\":\"易\",\"曶\":\"㫚\",\"㫤\":\"㫤\",\"晉\":\"晉\",\"晩\":\"晚\",\"晴\":\"晴\",\"晴\":\"晴\",\"暑\":\"暑\",\"暑\":\"暑\",\"暈\":\"暈\",\"㬈\":\"㬈\",\"暜\":\"暜\",\"暴\":\"暴\",\"曆\":\"曆\",\"㬙\":\"㬙\",\"𣊸\":\"𣊸\",\"⽈\":\"曰\",\"更\":\"更\",\"書\":\"書\",\"⽉\":\"月\",\"𣍟\":\"𣍟\",\"肦\":\"朌\",\"胐\":\"朏\",\"胊\":\"朐\",\"脁\":\"朓\",\"胶\":\"㬵\",\"朗\":\"朗\",\"朗\":\"朗\",\"朗\":\"朗\",\"脧\":\"朘\",\"望\":\"望\",\"望\":\"望\",\"幐\":\"㬺\",\"䐠\":\"㬻\",\"𣎓\":\"𣎓\",\"膧\":\"朣\",\"𣎜\":\"𣎜\",\"⽊\":\"木\",\"李\":\"李\",\"杓\":\"杓\",\"杖\":\"杖\",\"杞\":\"杞\",\"𣏃\":\"𣏃\",\"柿\":\"杮\",\"杻\":\"杻\",\"枅\":\"枅\",\"林\":\"林\",\"㭉\":\"㭉\",\"𣏕\":\"𣏕\",\"柳\":\"柳\",\"柺\":\"柺\",\"栗\":\"栗\",\"栟\":\"栟\",\"桒\":\"桒\",\"𣑭\":\"𣑭\",\"梁\":\"梁\",\"梅\":\"梅\",\"梅\":\"梅\",\"梎\":\"梎\",\"梨\":\"梨\",\"椔\":\"椔\",\"楂\":\"楂\",\"㮝\":\"㮝\",\"㮝\":\"㮝\",\"槩\":\"㮣\",\"樧\":\"榝\",\"榣\":\"榣\",\"槪\":\"槪\",\"樂\":\"樂\",\"樂\":\"樂\",\"樂\":\"樂\",\"樓\":\"樓\",\"𣚣\":\"𣚣\",\"檨\":\"檨\",\"櫓\":\"櫓\",\"櫛\":\"櫛\",\"欄\":\"欄\",\"㰘\":\"㰘\",\"⽋\":\"欠\",\"次\":\"次\",\"𣢧\":\"𣢧\",\"歔\":\"歔\",\"㱎\":\"㱎\",\"⽌\":\"止\",\"⻭\":\"歯\",\"歲\":\"歲\",\"歷\":\"歷\",\"歹\":\"歹\",\"⽍\":\"歹\",\"⺞\":\"歺\",\"殟\":\"殟\",\"殮\":\"殮\",\"⽎\":\"殳\",\"殺\":\"殺\",\"殺\":\"殺\",\"殺\":\"殺\",\"殻\":\"殻\",\"𣪍\":\"𣪍\",\"⽏\":\"毋\",\"⺟\":\"母\",\"𣫺\":\"𣫺\",\"⽐\":\"比\",\"⽑\":\"毛\",\"⽒\":\"氏\",\"⺠\":\"民\",\"⽓\":\"气\",\"⽔\":\"水\",\"⺡\":\"氵\",\"⺢\":\"氺\",\"汎\":\"汎\",\"汧\":\"汧\",\"沈\":\"沈\",\"沿\":\"沿\",\"泌\":\"泌\",\"泍\":\"泍\",\"泥\":\"泥\",\"𣲼\":\"𣲼\",\"洛\":\"洛\",\"洞\":\"洞\",\"洴\":\"洴\",\"派\":\"派\",\"流\":\"流\",\"流\":\"流\",\"流\":\"流\",\"洖\":\"洖\",\"浩\":\"浩\",\"浪\":\"浪\",\"海\":\"海\",\"海\":\"海\",\"浸\":\"浸\",\"涅\":\"涅\",\"𣴞\":\"𣴞\",\"淋\":\"淋\",\"淚\":\"淚\",\"淪\":\"淪\",\"淹\":\"淹\",\"渚\":\"渚\",\"港\":\"港\",\"湮\":\"湮\",\"潙\":\"溈\",\"滋\":\"滋\",\"滋\":\"滋\",\"溜\":\"溜\",\"溺\":\"溺\",\"滇\":\"滇\",\"滑\":\"滑\",\"滛\":\"滛\",\"㴳\":\"㴳\",\"漏\":\"漏\",\"漢\":\"漢\",\"漢\":\"漢\",\"漣\":\"漣\",\"𣻑\":\"𣻑\",\"潮\":\"潮\",\"𣽞\":\"𣽞\",\"𣾎\":\"𣾎\",\"濆\":\"濆\",\"濫\":\"濫\",\"濾\":\"濾\",\"瀛\":\"瀛\",\"瀞\":\"瀞\",\"瀞\":\"瀞\",\"瀹\":\"瀹\",\"灊\":\"灊\",\"㶖\":\"㶖\",\"⽕\":\"火\",\"⺣\":\"灬\",\"灰\":\"灰\",\"灷\":\"灷\",\"災\":\"災\",\"炙\":\"炙\",\"炭\":\"炭\",\"烈\":\"烈\",\"烙\":\"烙\",\"煮\":\"煮\",\"煮\":\"煮\",\"𤉣\":\"𤉣\",\"煅\":\"煅\",\"煉\":\"煉\",\"𤋮\":\"𤋮\",\"熜\":\"熜\",\"燎\":\"燎\",\"燐\":\"燐\",\"𤎫\":\"𤎫\",\"爐\":\"爐\",\"爛\":\"爛\",\"爨\":\"爨\",\"⽖\":\"爪\",\"爫\":\"爫\",\"⺤\":\"爫\",\"爵\":\"爵\",\"爵\":\"爵\",\"⽗\":\"父\",\"⽘\":\"爻\",\"⺦\":\"丬\",\"⽙\":\"爿\",\"⽚\":\"片\",\"牐\":\"牐\",\"⽛\":\"牙\",\"𤘈\":\"𤘈\",\"⽜\":\"牛\",\"牢\":\"牢\",\"犀\":\"犀\",\"犕\":\"犕\",\"⽝\":\"犬\",\"⺨\":\"犭\",\"犯\":\"犯\",\"狀\":\"狀\",\"𤜵\":\"𤜵\",\"狼\":\"狼\",\"猪\":\"猪\",\"猪\":\"猪\",\"𤠔\":\"𤠔\",\"獵\":\"獵\",\"獺\":\"獺\",\"⽞\":\"玄\",\"率\":\"率\",\"率\":\"率\",\"⽟\":\"玉\",\"王\":\"王\",\"㺬\":\"㺬\",\"玥\":\"玥\",\"玲\":\"玲\",\"㺸\":\"㺸\",\"㺸\":\"㺸\",\"珞\":\"珞\",\"琉\":\"琉\",\"理\":\"理\",\"琢\":\"琢\",\"瑇\":\"瑇\",\"瑜\":\"瑜\",\"瑩\":\"瑩\",\"瑱\":\"瑱\",\"瑱\":\"瑱\",\"璅\":\"璅\",\"璉\":\"璉\",\"璘\":\"璘\",\"瓊\":\"瓊\",\"⽠\":\"瓜\",\"⽡\":\"瓦\",\"㼛\":\"㼛\",\"甆\":\"甆\",\"⽢\":\"甘\",\"⽣\":\"生\",\"甤\":\"甤\",\"⽤\":\"用\",\"⽥\":\"田\",\"画\":\"画\",\"甾\":\"甾\",\"𤰶\":\"𤰶\",\"留\":\"留\",\"略\":\"略\",\"異\":\"異\",\"異\":\"異\",\"𤲒\":\"𤲒\",\"⽦\":\"疋\",\"⽧\":\"疒\",\"痢\":\"痢\",\"瘐\":\"瘐\",\"瘟\":\"瘟\",\"瘝\":\"瘝\",\"療\":\"療\",\"癩\":\"癩\",\"⽨\":\"癶\",\"⽩\":\"白\",\"𤾡\":\"𤾡\",\"𤾸\":\"𤾸\",\"⽪\":\"皮\",\"⽫\":\"皿\",\"𥁄\":\"𥁄\",\"㿼\":\"㿼\",\"益\":\"益\",\"益\":\"益\",\"盛\":\"盛\",\"盧\":\"盧\",\"䀈\":\"䀈\",\"⽬\":\"目\",\"直\":\"直\",\"直\":\"直\",\"𥃲\":\"𥃲\",\"𥃳\":\"𥃳\",\"省\":\"省\",\"䀘\":\"䀘\",\"𥄙\":\"𥄙\",\"眞\":\"眞\",\"真\":\"真\",\"真\":\"真\",\"𥄳\":\"𥄳\",\"着\":\"着\",\"睊\":\"睊\",\"睊\":\"睊\",\"鿃\":\"䀹\",\"䀹\":\"䀹\",\"䀹\":\"䀹\",\"晣\":\"䀿\",\"䁆\":\"䁆\",\"瞋\":\"瞋\",\"𥉉\":\"𥉉\",\"瞧\":\"瞧\",\"⽭\":\"矛\",\"⽮\":\"矢\",\"⽯\":\"石\",\"䂖\":\"䂖\",\"𥐝\":\"𥐝\",\"硏\":\"研\",\"硎\":\"硎\",\"硫\":\"硫\",\"碌\":\"碌\",\"碌\":\"碌\",\"碑\":\"碑\",\"磊\":\"磊\",\"磌\":\"磌\",\"磌\":\"磌\",\"磻\":\"磻\",\"䃣\":\"䃣\",\"礪\":\"礪\",\"⽰\":\"示\",\"⺭\":\"礻\",\"礼\":\"礼\",\"社\":\"社\",\"祈\":\"祈\",\"祉\":\"祉\",\"𥘦\":\"𥘦\",\"祐\":\"祐\",\"祖\":\"祖\",\"祖\":\"祖\",\"祝\":\"祝\",\"神\":\"神\",\"祥\":\"祥\",\"視\":\"視\",\"視\":\"視\",\"祿\":\"祿\",\"𥚚\":\"𥚚\",\"禍\":\"禍\",\"禎\":\"禎\",\"福\":\"福\",\"福\":\"福\",\"𥛅\":\"𥛅\",\"禮\":\"禮\",\"⽱\":\"禸\",\"⽲\":\"禾\",\"秊\":\"秊\",\"䄯\":\"䄯\",\"秫\":\"秫\",\"稜\":\"稜\",\"穊\":\"穊\",\"穀\":\"穀\",\"穀\":\"穀\",\"穏\":\"穏\",\"⽳\":\"穴\",\"突\":\"突\",\"𥥼\":\"𥥼\",\"窱\":\"窱\",\"立\":\"立\",\"⽴\":\"立\",\"⻯\":\"竜\",\"𥪧\":\"𥪧\",\"𥪧\":\"𥪧\",\"竮\":\"竮\",\"⽵\":\"竹\",\"笠\":\"笠\",\"節\":\"節\",\"節\":\"節\",\"䈂\":\"䈂\",\"𥮫\":\"𥮫\",\"篆\":\"篆\",\"䈧\":\"䈧\",\"築\":\"築\",\"𥲀\":\"𥲀\",\"𥳐\":\"𥳐\",\"簾\":\"簾\",\"籠\":\"籠\",\"⽶\":\"米\",\"类\":\"类\",\"粒\":\"粒\",\"精\":\"精\",\"糒\":\"糒\",\"糖\":\"糖\",\"糨\":\"糨\",\"䊠\":\"䊠\",\"糣\":\"糣\",\"糧\":\"糧\",\"⽷\":\"糸\",\"⺯\":\"糹\",\"𥾆\":\"𥾆\",\"紀\":\"紀\",\"紐\":\"紐\",\"索\":\"索\",\"累\":\"累\",\"絶\":\"絕\",\"絣\":\"絣\",\"絛\":\"絛\",\"綠\":\"綠\",\"綾\":\"綾\",\"緇\":\"緇\",\"練\":\"練\",\"練\":\"練\",\"練\":\"練\",\"縂\":\"縂\",\"䌁\":\"䌁\",\"縉\":\"縉\",\"縷\":\"縷\",\"繁\":\"繁\",\"繅\":\"繅\",\"𦇚\":\"𦇚\",\"䌴\":\"䌴\",\"⽸\":\"缶\",\"𦈨\":\"𦈨\",\"缾\":\"缾\",\"𦉇\":\"𦉇\",\"⽹\":\"网\",\"⺫\":\"罒\",\"⺲\":\"罒\",\"⺱\":\"罓\",\"䍙\":\"䍙\",\"署\":\"署\",\"𦋙\":\"𦋙\",\"罹\":\"罹\",\"罺\":\"罺\",\"羅\":\"羅\",\"𦌾\":\"𦌾\",\"⽺\":\"羊\",\"羕\":\"羕\",\"羚\":\"羚\",\"羽\":\"羽\",\"⽻\":\"羽\",\"翺\":\"翺\",\"老\":\"老\",\"⽼\":\"老\",\"⺹\":\"耂\",\"者\":\"者\",\"者\":\"者\",\"者\":\"者\",\"⽽\":\"而\",\"𦓚\":\"𦓚\",\"⽾\":\"耒\",\"𦔣\":\"𦔣\",\"⽿\":\"耳\",\"聆\":\"聆\",\"聠\":\"聠\",\"𦖨\":\"𦖨\",\"聯\":\"聯\",\"聰\":\"聰\",\"聾\":\"聾\",\"⾀\":\"聿\",\"⺺\":\"肀\",\"⾁\":\"肉\",\"肋\":\"肋\",\"肭\":\"肭\",\"育\":\"育\",\"䏕\":\"䏕\",\"䏙\":\"䏙\",\"腁\":\"胼\",\"脃\":\"脃\",\"脾\":\"脾\",\"䐋\":\"䐋\",\"朡\":\"朡\",\"𦞧\":\"𦞧\",\"𦞵\":\"𦞵\",\"朦\":\"䑃\",\"臘\":\"臘\",\"⾂\":\"臣\",\"臨\":\"臨\",\"⾃\":\"自\",\"臭\":\"臭\",\"⾄\":\"至\",\"⾅\":\"臼\",\"舁\":\"舁\",\"舁\":\"舁\",\"舄\":\"舄\",\"⾆\":\"舌\",\"舘\":\"舘\",\"⾇\":\"舛\",\"⾈\":\"舟\",\"䑫\":\"䑫\",\"⾉\":\"艮\",\"良\":\"良\",\"⾊\":\"色\",\"⾋\":\"艸\",\"艹\":\"艹\",\"艹\":\"艹\",\"⺾\":\"艹\",\"⺿\":\"艹\",\"⻀\":\"艹\",\"芋\":\"芋\",\"芑\":\"芑\",\"芝\":\"芝\",\"花\":\"花\",\"芳\":\"芳\",\"芽\":\"芽\",\"若\":\"若\",\"若\":\"若\",\"苦\":\"苦\",\"𦬼\":\"𦬼\",\"茶\":\"茶\",\"荒\":\"荒\",\"荣\":\"荣\",\"茝\":\"茝\",\"茣\":\"茣\",\"莽\":\"莽\",\"荓\":\"荓\",\"菉\":\"菉\",\"菊\":\"菊\",\"菌\":\"菌\",\"菜\":\"菜\",\"菧\":\"菧\",\"華\":\"華\",\"菱\":\"菱\",\"著\":\"著\",\"著\":\"著\",\"𦰶\":\"𦰶\",\"莭\":\"莭\",\"落\":\"落\",\"葉\":\"葉\",\"蔿\":\"蒍\",\"𦳕\":\"𦳕\",\"𦵫\":\"𦵫\",\"蓮\":\"蓮\",\"蓱\":\"蓱\",\"蓳\":\"蓳\",\"蓼\":\"蓼\",\"蔖\":\"蔖\",\"䔫\":\"䔫\",\"蕤\":\"蕤\",\"𦼬\":\"𦼬\",\"藍\":\"藍\",\"䕝\":\"䕝\",\"𦾱\":\"𦾱\",\"䕡\":\"䕡\",\"藺\":\"藺\",\"蘆\":\"蘆\",\"䕫\":\"䕫\",\"蘒\":\"蘒\",\"蘭\":\"蘭\",\"𧃒\":\"𧃒\",\"虁\":\"蘷\",\"蘿\":\"蘿\",\"⾌\":\"虍\",\"⻁\":\"虎\",\"虐\":\"虐\",\"虜\":\"虜\",\"虜\":\"虜\",\"虧\":\"虧\",\"虩\":\"虩\",\"⾍\":\"虫\",\"蚩\":\"蚩\",\"蚈\":\"蚈\",\"蛢\":\"蛢\",\"蜎\":\"蜎\",\"蜨\":\"蜨\",\"蝫\":\"蝫\",\"蟡\":\"蟡\",\"蝹\":\"蝹\",\"蝹\":\"蝹\",\"螆\":\"螆\",\"䗗\":\"䗗\",\"𧏊\":\"𧏊\",\"螺\":\"螺\",\"蠁\":\"蠁\",\"䗹\":\"䗹\",\"蠟\":\"蠟\",\"⾎\":\"血\",\"行\":\"行\",\"⾏\":\"行\",\"衠\":\"衠\",\"衣\":\"衣\",\"⾐\":\"衣\",\"⻂\":\"衤\",\"裂\":\"裂\",\"𧙧\":\"𧙧\",\"裏\":\"裏\",\"裗\":\"裗\",\"裞\":\"裞\",\"裡\":\"裡\",\"裸\":\"裸\",\"裺\":\"裺\",\"䘵\":\"䘵\",\"褐\":\"褐\",\"襁\":\"襁\",\"襤\":\"襤\",\"⾑\":\"襾\",\"⻄\":\"西\",\"⻃\":\"覀\",\"覆\":\"覆\",\"見\":\"見\",\"⾒\":\"見\",\"𧢮\":\"𧢮\",\"⻅\":\"见\",\"⾓\":\"角\",\"⾔\":\"言\",\"𧥦\":\"𧥦\",\"詽\":\"訮\",\"訞\":\"䚶\",\"䚾\":\"䚾\",\"䛇\":\"䛇\",\"誠\":\"誠\",\"說\":\"說\",\"說\":\"說\",\"調\":\"調\",\"請\":\"請\",\"諒\":\"諒\",\"論\":\"論\",\"諭\":\"諭\",\"諭\":\"諭\",\"諸\":\"諸\",\"諸\":\"諸\",\"諾\":\"諾\",\"諾\":\"諾\",\"謁\":\"謁\",\"謁\":\"謁\",\"謹\":\"謹\",\"謹\":\"謹\",\"識\":\"識\",\"讀\":\"讀\",\"讏\":\"讆\",\"變\":\"變\",\"變\":\"變\",\"⻈\":\"讠\",\"⾕\":\"谷\",\"⾖\":\"豆\",\"豈\":\"豈\",\"豕\":\"豕\",\"⾗\":\"豕\",\"豣\":\"豜\",\"⾘\":\"豸\",\"𧲨\":\"𧲨\",\"⾙\":\"貝\",\"貫\":\"貫\",\"賁\":\"賁\",\"賂\":\"賂\",\"賈\":\"賈\",\"賓\":\"賓\",\"贈\":\"贈\",\"贈\":\"贈\",\"贛\":\"贛\",\"⻉\":\"贝\",\"⾚\":\"赤\",\"⾛\":\"走\",\"起\":\"起\",\"趆\":\"赿\",\"𧻓\":\"𧻓\",\"𧼯\":\"𧼯\",\"⾜\":\"足\",\"跋\":\"跋\",\"趼\":\"趼\",\"跺\":\"跥\",\"路\":\"路\",\"跰\":\"跰\",\"躛\":\"躗\",\"⾝\":\"身\",\"車\":\"車\",\"⾞\":\"車\",\"軔\":\"軔\",\"輧\":\"軿\",\"輦\":\"輦\",\"輪\":\"輪\",\"輸\":\"輸\",\"輸\":\"輸\",\"輻\":\"輻\",\"轢\":\"轢\",\"⻋\":\"车\",\"⾟\":\"辛\",\"辞\":\"辞\",\"辰\":\"辰\",\"⾠\":\"辰\",\"⾡\":\"辵\",\"辶\":\"辶\",\"⻌\":\"辶\",\"⻍\":\"辶\",\"巡\":\"巡\",\"連\":\"連\",\"逸\":\"逸\",\"逸\":\"逸\",\"遲\":\"遲\",\"遼\":\"遼\",\"𨗒\":\"𨗒\",\"𨗭\":\"𨗭\",\"邏\":\"邏\",\"⾢\":\"邑\",\"邔\":\"邔\",\"郎\":\"郎\",\"郞\":\"郎\",\"郞\":\"郎\",\"郱\":\"郱\",\"都\":\"都\",\"𨜮\":\"𨜮\",\"鄑\":\"鄑\",\"鄛\":\"鄛\",\"⾣\":\"酉\",\"酪\":\"酪\",\"醙\":\"醙\",\"醴\":\"醴\",\"⾤\":\"釆\",\"里\":\"里\",\"⾥\":\"里\",\"量\":\"量\",\"金\":\"金\",\"⾦\":\"金\",\"鈴\":\"鈴\",\"鈸\":\"鈸\",\"鉶\":\"鉶\",\"鋗\":\"鋗\",\"鋘\":\"鋘\",\"鉼\":\"鉼\",\"錄\":\"錄\",\"鍊\":\"鍊\",\"鎮\":\"鎭\",\"鏹\":\"鏹\",\"鐕\":\"鐕\",\"𨯺\":\"𨯺\",\"⻐\":\"钅\",\"⻑\":\"長\",\"⾧\":\"長\",\"⻒\":\"镸\",\"⻓\":\"长\",\"⾨\":\"門\",\"開\":\"開\",\"䦕\":\"䦕\",\"閭\":\"閭\",\"閷\":\"閷\",\"𨵷\":\"𨵷\",\"⻔\":\"门\",\"⾩\":\"阜\",\"⻏\":\"阝\",\"⻖\":\"阝\",\"阮\":\"阮\",\"陋\":\"陋\",\"降\":\"降\",\"陵\":\"陵\",\"陸\":\"陸\",\"陼\":\"陼\",\"隆\":\"隆\",\"隣\":\"隣\",\"䧦\":\"䧦\",\"⾪\":\"隶\",\"隷\":\"隷\",\"隸\":\"隷\",\"隸\":\"隷\",\"⾫\":\"隹\",\"雃\":\"雃\",\"離\":\"離\",\"難\":\"難\",\"難\":\"難\",\"⾬\":\"雨\",\"零\":\"零\",\"雷\":\"雷\",\"霣\":\"霣\",\"𩅅\":\"𩅅\",\"露\":\"露\",\"靈\":\"靈\",\"⾭\":\"靑\",\"⻘\":\"青\",\"靖\":\"靖\",\"靖\":\"靖\",\"𩇟\":\"𩇟\",\"⾮\":\"非\",\"⾯\":\"面\",\"𩈚\":\"𩈚\",\"⾰\":\"革\",\"䩮\":\"䩮\",\"䩶\":\"䩶\",\"⾱\":\"韋\",\"韛\":\"韛\",\"韠\":\"韠\",\"⻙\":\"韦\",\"⾲\":\"韭\",\"𩐊\":\"𩐊\",\"⾳\":\"音\",\"響\":\"響\",\"響\":\"響\",\"⾴\":\"頁\",\"䪲\":\"䪲\",\"頋\":\"頋\",\"頋\":\"頋\",\"頋\":\"頋\",\"領\":\"領\",\"頩\":\"頩\",\"𩒖\":\"𩒖\",\"頻\":\"頻\",\"頻\":\"頻\",\"類\":\"類\",\"⻚\":\"页\",\"⾵\":\"風\",\"𩖶\":\"𩖶\",\"⻛\":\"风\",\"⾶\":\"飛\",\"⻜\":\"飞\",\"⻝\":\"食\",\"⾷\":\"食\",\"⻟\":\"飠\",\"飢\":\"飢\",\"飯\":\"飯\",\"飼\":\"飼\",\"䬳\":\"䬳\",\"館\":\"館\",\"餩\":\"餩\",\"⻠\":\"饣\",\"⾸\":\"首\",\"⾹\":\"香\",\"馧\":\"馧\",\"⾺\":\"馬\",\"駂\":\"駂\",\"駱\":\"駱\",\"駾\":\"駾\",\"驪\":\"驪\",\"⻢\":\"马\",\"⾻\":\"骨\",\"䯎\":\"䯎\",\"⾼\":\"高\",\"⾽\":\"髟\",\"𩬰\":\"𩬰\",\"鬒\":\"鬒\",\"鬒\":\"鬒\",\"⾾\":\"鬥\",\"⾿\":\"鬯\",\"⿀\":\"鬲\",\"⿁\":\"鬼\",\"⻤\":\"鬼\",\"⿂\":\"魚\",\"魯\":\"魯\",\"鱀\":\"鱀\",\"鱗\":\"鱗\",\"⻥\":\"鱼\",\"⿃\":\"鳥\",\"鳽\":\"鳽\",\"䳎\":\"䳎\",\"鵧\":\"鵧\",\"䳭\":\"䳭\",\"𪃎\":\"𪃎\",\"鶴\":\"鶴\",\"𪄅\":\"𪄅\",\"䳸\":\"䳸\",\"鷺\":\"鷺\",\"𪈎\":\"𪈎\",\"鸞\":\"鸞\",\"鹃\":\"鹂\",\"⿄\":\"鹵\",\"鹿\":\"鹿\",\"⿅\":\"鹿\",\"𪊑\":\"𪊑\",\"麗\":\"麗\",\"麟\":\"麟\",\"⿆\":\"麥\",\"⻨\":\"麦\",\"麻\":\"麻\",\"⿇\":\"麻\",\"𪎒\":\"𪎒\",\"⿈\":\"黃\",\"⻩\":\"黄\",\"⿉\":\"黍\",\"黎\":\"黎\",\"䵖\":\"䵖\",\"⿊\":\"黑\",\"黒\":\"黑\",\"墨\":\"墨\",\"黹\":\"黹\",\"⿋\":\"黹\",\"⿌\":\"黽\",\"鼅\":\"鼅\",\"黾\":\"黾\",\"⿍\":\"鼎\",\"鼏\":\"鼏\",\"⿎\":\"鼓\",\"鼖\":\"鼖\",\"⿏\":\"鼠\",\"鼻\":\"鼻\",\"⿐\":\"鼻\",\"齃\":\"齃\",\"⿑\":\"齊\",\"⻬\":\"齐\",\"⿒\":\"齒\",\"𪘀\":\"𪘀\",\"⻮\":\"齿\",\"龍\":\"龍\",\"⿓\":\"龍\",\"龎\":\"龎\",\"⻰\":\"龙\",\"龜\":\"龜\",\"龜\":\"龜\",\"龜\":\"龜\",\"⿔\":\"龜\",\"⻳\":\"龟\",\"⿕\":\"龠\"}");
+
+/***/ }),
+
+/***/ "6e5e":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, ".removeRoom[data-v-5adb389a]{width:62px;height:100%;background:#ff0c69;border-radius:3px}.removeRoom i[data-v-5adb389a]{color:#fff}.generatekeys[data-v-5adb389a],.inviteUserDiv[data-v-5adb389a]{margin-top:.5em;margin-bottom:1em}.generatekeys .generatekeysButton[data-v-5adb389a],.generatekeys .inviteButton[data-v-5adb389a],.inviteUserDiv .generatekeysButton[data-v-5adb389a],.inviteUserDiv .inviteButton[data-v-5adb389a]{background-color:#ff4800;color:#fff;width:100%;height:34px;font-size:.9em;border-radius:30px;position:relative;cursor:pointer}.generatekeys .generatekeysButton i[data-v-5adb389a],.generatekeys .inviteButton i[data-v-5adb389a],.inviteUserDiv .generatekeysButton i[data-v-5adb389a],.inviteUserDiv .inviteButton i[data-v-5adb389a]{position:absolute;right:0;top:0;line-height:34px;width:50px;text-align:center}[data-v-5adb389a] .statusIcon{font-size:.8em}.desktopList .card-content[data-v-5adb389a]{position:absolute;width:100%;left:0;right:0;height:60px;overflow:hidden}.bout .desktopList .card-content[data-v-5adb389a]{height:70px}.selectedForShare[data-v-5adb389a]{background:rgba(0,0,0,.8)!important}.selectedForShare .paddingwrapper[data-v-5adb389a]{position:absolute;left:50px;top:100px;bottom:100px;right:50px;overflow:hidden;border-radius:50%}.selectedForShare .paddingwrapper .chatwrapper[data-v-5adb389a]{position:absolute;background:#fff;left:-50px;top:-100px;bottom:-100px;right:-50px}.selectedForShare[data-v-5adb389a] .chatInputWrapper{display:none}.previewWrapper[data-v-5adb389a]:last-child{border-bottom:0}.swipeout-list[data-v-5adb389a]{display:flex;flex-direction:column}.swipeout-action[data-v-5adb389a]{display:flex}.swipeout-action>div[data-v-5adb389a]{display:flex;align-items:center;padding:0 3rem;cursor:pointer}.swipeout-action>div.action-panel-right>div[data-v-5adb389a]{background-color:#1e90ff;color:#fff}.swipeout-action>div.action-panel-right>div[data-v-5adb389a]:hover{background-color:#0583ff}.swipeout-action.action-panel-left>div[data-v-5adb389a]:nth-of-type(2n){background-color:#9932cc;color:#fff}.swipeout-action.action-panel-left>div[data-v-5adb389a]:nth-of-type(2n):hover{background-color:#8a2db8}.swipeout-action.action-panel-left>div[data-v-5adb389a]:nth-of-type(odd){background-color:#1e90ff;color:#fff}.swipeout-action.action-panel-left>div[data-v-5adb389a]:nth-of-type(odd):hover{background-color:#0583ff}.swipeout-list-item[data-v-5adb389a]{flex:1}.swipeout-list-item[data-v-5adb389a]:last-of-type{border-bottom:none}.swipeout-left[data-v-5adb389a]{transform:translateX(-100%)}[data-v-5adb389a] .swipeout .swipeout-right{right:-1px}.startnewchat[data-v-5adb389a],.unauthorized[data-v-5adb389a]{padding:2em 0;text-align:center}.startnewchat .buttonWrapper[data-v-5adb389a],.unauthorized .buttonWrapper[data-v-5adb389a]{padding:1em}.startnewchat .captionWrapper[data-v-5adb389a],.unauthorized .captionWrapper[data-v-5adb389a]{padding:1em;text-align:center}.startnewchat .captionWrapper span[data-v-5adb389a],.unauthorized .captionWrapper span[data-v-5adb389a]{font-size:1.5em;font-weight:100}.card[data-v-5adb389a]{width:100%;border-radius:3px}.inviteUserDivWrapper[data-v-5adb389a]{transition:.3s}.chats-list.minimized:not(.active) .inviteUserDivWrapper[data-v-5adb389a],.chats-list.minimized:not(.active) .startnewchat[data-v-5adb389a],.chats-list.minimized:not(.active) .unauthorized[data-v-5adb389a],.unauthorized.minimized[data-v-5adb389a]:not(.active){display:none}", ""]);
+// Exports
+module.exports = exports;
+
 
 /***/ }),
 
@@ -103476,18 +103435,6 @@ module.exports = !NATIVE_ARRAY_BUFFER_VIEWS || !fails(function () {
 
 /***/ }),
 
-/***/ "8acd":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("1f7e");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_black_sass_vue_type_style_index_3_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "8b3a":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -106017,6 +105964,24 @@ module.exports.__inject__ = function (shadowRoot) {
 
 /***/ }),
 
+/***/ "8da9":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("f33a");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("97c25442", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "8db5":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -107355,6 +107320,24 @@ var component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var preview = __webpack_exports__["a"] = (component.exports);
+
+/***/ }),
+
+/***/ "932e":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("fc77");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("067a6a92", content, shadowRoot)
+};
 
 /***/ }),
 
@@ -119420,15 +119403,15 @@ var staticRenderFns = []
 
 // CONCATENATED MODULE: ./src/views/chats.vue?vue&type=template&id=6116398d&scoped=true&
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"27fb6b9b-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/list/index.vue?vue&type=template&id=0e963fec&scoped=true&
-var listvue_type_template_id_0e963fec_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"chats-list",class:{'bin' : _vm.pocketnet, 'bout' : !_vm.pocketnet, minimized: _vm.minimized, fix : _vm.pocketnet, active: _vm.active, empty: _vm.empty}},[(!_vm.unauthorized)?_c('div',[(this.chats.length <= 2 && _vm.chatsready == true)?_c('teamroom',{on:{"click":_vm.openTeamRoom}}):_vm._e(),(_vm.chatsready !== true)?_c('div',{staticClass:"listChatLoading"},[_c('dummypreviews')],1):_c('div',{staticClass:"Swipes"},[_c('transition',{attrs:{"name":"fade"}},[_c('div',{staticClass:"desktopList"},[_c('RecycleScroller',{staticClass:"scroller",attrs:{"page-mode":"","items":_vm.chats,"item-size":_vm.pocketnet ? 60 : 70,"key-field":"roomId","buffer":_vm.pocketnet ? 400 : 700},scopedSlots:_vm._u([{key:"default",fn:function(ref){
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"27fb6b9b-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/chats/list/index.vue?vue&type=template&id=5adb389a&scoped=true&
+var listvue_type_template_id_5adb389a_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"chats-list",class:{'bin' : _vm.pocketnet, 'bout' : !_vm.pocketnet, minimized: _vm.minimized, fix : _vm.pocketnet, active: _vm.active, empty: _vm.empty}},[(!_vm.unauthorized)?_c('div',[(this.chats.length <= 2 && _vm.chatsready == true)?_c('teamroom',{on:{"click":_vm.openTeamRoom}}):_vm._e(),(_vm.chatsready !== true)?_c('div',{staticClass:"listChatLoading"},[_c('dummypreviews')],1):_c('div',{staticClass:"Swipes"},[_c('transition',{attrs:{"name":"fade"}},[(_vm.showchatslist)?_c('div',{staticClass:"desktopList"},[_c('RecycleScroller',{staticClass:"scroller",attrs:{"page-mode":"","items":_vm.chats,"item-size":_vm.pocketnet ? 60 : 70,"key-field":"roomId","buffer":_vm.pocketnet ? 400 : 700},scopedSlots:_vm._u([{key:"default",fn:function(ref){
 var item = ref.item;
 var active = ref.active;
-return [(item)?_c('div',{ref:"content",staticClass:"card-content",on:{"click":function (e){ return _vm.itemClick(item); }}},[(active)?_c('preview',{attrs:{"chat":item}}):_vm._e()],1):_vm._e()]}}],null,false,127139565)})],1)])],1)],1):_c('div',{staticClass:"dmdv"})])}
-var listvue_type_template_id_0e963fec_scoped_true_staticRenderFns = []
+return [(item)?_c('div',{ref:"content",staticClass:"card-content",on:{"click":function (e){ return _vm.itemClick(item); }}},[(active)?_c('preview',{attrs:{"chat":item}}):_vm._e()],1):_vm._e()]}}],null,false,127139565)})],1):_vm._e()])],1)],1):_c('div',{staticClass:"dmdv"})])}
+var listvue_type_template_id_5adb389a_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/chats/list/index.vue?vue&type=template&id=0e963fec&scoped=true&
+// CONCATENATED MODULE: ./src/components/chats/list/index.vue?vue&type=template&id=5adb389a&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/objectSpread2.js
 var objectSpread2 = __webpack_require__("5530");
@@ -119606,7 +119589,10 @@ var index_all = __webpack_require__("c46f");
         return !self.readedteammessages[m.id];
       }).length;
     }
-  }, Object(vuex_esm["c" /* mapState */])(['minimized', 'active', 'pocketnet', 'chatsready', 'prechats', 'chats', 'unauthorized', 'share', 'pocketteammessages', 'readedteammessages', 'deletedrooms'])), {}, {
+  }, Object(vuex_esm["c" /* mapState */])(['minimized', 'active', 'pocketnet', 'chatsready', 'prechats', 'chats', 'unauthorized', 'share', 'pocketteammessages', 'readedteammessages', 'deletedrooms', 'hideOptimization', 'wasunhidden'])), {}, {
+    showchatslist: function showchatslist() {
+      return !this.hideOptimization || this.wasunhidden;
+    },
     rooms: function rooms() {
       return this.core.mtrx.client.getRooms();
     },
@@ -119809,13 +119795,13 @@ var index_all = __webpack_require__("c46f");
 
 function list_injectStyles (context) {
   
-  var style0 = __webpack_require__("5604")
+  var style0 = __webpack_require__("c89a")
 if (style0.__inject__) style0.__inject__(context)
 var style1 = __webpack_require__("58bc")
 if (style1.__inject__) style1.__inject__(context)
-var style2 = __webpack_require__("e3a8")
+var style2 = __webpack_require__("bb8b")
 if (style2.__inject__) style2.__inject__(context)
-var style3 = __webpack_require__("8acd")
+var style3 = __webpack_require__("35f2")
 if (style3.__inject__) style3.__inject__(context)
 
 }
@@ -119824,11 +119810,11 @@ if (style3.__inject__) style3.__inject__(context)
 
 var list_component = Object(componentNormalizer["a" /* default */])(
   chats_list_vue_type_script_lang_js_,
-  listvue_type_template_id_0e963fec_scoped_true_render,
-  listvue_type_template_id_0e963fec_scoped_true_staticRenderFns,
+  listvue_type_template_id_5adb389a_scoped_true_render,
+  listvue_type_template_id_5adb389a_scoped_true_staticRenderFns,
   false,
   list_injectStyles,
-  "0e963fec",
+  "5adb389a",
   null
   ,true
 )
@@ -120648,85 +120634,97 @@ exports.f = DESCRIPTORS ? $defineProperty : function defineProperty(O, P, Attrib
 /* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2__);
 /* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__("e6cf");
 /* harmony import */ var core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__("4de4");
-/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("e260");
-/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("ddb0");
-/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__("d81d");
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__("7db0");
-/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_8__);
-/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__("5cc6");
-/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_9__);
-/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__("9a8c");
-/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_10__);
-/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__("a975");
-/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_11__);
-/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__("735e");
-/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_12__);
-/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__("c1ac");
-/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_13__);
-/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__("d139");
-/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_14__);
-/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__("3a7b");
-/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_15__);
-/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__("d5d6");
-/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_16__);
-/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__("82f8");
-/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_17___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_17__);
-/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__("e91f");
-/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_18___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_18__);
-/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__("60bd");
-/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_19__);
-/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__("5f96");
-/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_20__);
-/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__("3280");
-/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_21___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_21__);
-/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__("3fcc");
-/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_22___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_22__);
-/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__("ca91");
-/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_23___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_23__);
-/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__("25a1");
-/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_24___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_24__);
-/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__("cd26");
-/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_25___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_25__);
-/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__("3c5d");
-/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_26___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_26__);
-/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__("2954");
-/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_27___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_27__);
-/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__("649e");
-/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_28___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_28__);
-/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__("219c");
-/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_29___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_29__);
-/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__("170b");
-/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_30___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_30__);
-/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__("b39a");
-/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_31___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_31__);
-/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__("72f7");
-/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_32___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_32__);
-/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__("99af");
-/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_33___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_33__);
-/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__("25f0");
-/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_34___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_34__);
-/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__("a15b");
-/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_35___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_35__);
-/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__("a79d");
-/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_36___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_36__);
-/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__("b0c0");
-/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_37___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_37__);
-/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__("ac1f");
-/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_38___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_38__);
-/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__("5319");
-/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_39___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_39__);
-/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__("fb2c");
-/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_40___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_40__);
-/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__("3ca3");
-/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_41___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_41__);
-/* harmony import */ var _application_functions__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__("3139");
-/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__("3db6");
-/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_43___default = /*#__PURE__*/__webpack_require__.n(miscreant__WEBPACK_IMPORTED_MODULE_43__);
+/* harmony import */ var core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__("b64b");
+/* harmony import */ var core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_keys_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("4de4");
+/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("caad");
+/* harmony import */ var core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__("2532");
+/* harmony import */ var core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__("159b");
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_8__);
+/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__("99af");
+/* harmony import */ var core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_concat_js__WEBPACK_IMPORTED_MODULE_9__);
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__("e260");
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_10__);
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__("ddb0");
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_11__);
+/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__("d81d");
+/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_12__);
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__("7db0");
+/* harmony import */ var core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_find_js__WEBPACK_IMPORTED_MODULE_13__);
+/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__("5cc6");
+/* harmony import */ var core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint8_array_js__WEBPACK_IMPORTED_MODULE_14__);
+/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__("9a8c");
+/* harmony import */ var core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_copy_within_js__WEBPACK_IMPORTED_MODULE_15__);
+/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__("a975");
+/* harmony import */ var core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_every_js__WEBPACK_IMPORTED_MODULE_16__);
+/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__("735e");
+/* harmony import */ var core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_17___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_fill_js__WEBPACK_IMPORTED_MODULE_17__);
+/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__("c1ac");
+/* harmony import */ var core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_18___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_filter_js__WEBPACK_IMPORTED_MODULE_18__);
+/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__("d139");
+/* harmony import */ var core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_js__WEBPACK_IMPORTED_MODULE_19__);
+/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__("3a7b");
+/* harmony import */ var core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_find_index_js__WEBPACK_IMPORTED_MODULE_20__);
+/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__("d5d6");
+/* harmony import */ var core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_21___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_for_each_js__WEBPACK_IMPORTED_MODULE_21__);
+/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__("82f8");
+/* harmony import */ var core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_22___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_includes_js__WEBPACK_IMPORTED_MODULE_22__);
+/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__("e91f");
+/* harmony import */ var core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_23___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_index_of_js__WEBPACK_IMPORTED_MODULE_23__);
+/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__("60bd");
+/* harmony import */ var core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_24___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_iterator_js__WEBPACK_IMPORTED_MODULE_24__);
+/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__("5f96");
+/* harmony import */ var core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_25___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_join_js__WEBPACK_IMPORTED_MODULE_25__);
+/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__("3280");
+/* harmony import */ var core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_26___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_last_index_of_js__WEBPACK_IMPORTED_MODULE_26__);
+/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__("3fcc");
+/* harmony import */ var core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_27___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_map_js__WEBPACK_IMPORTED_MODULE_27__);
+/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__("ca91");
+/* harmony import */ var core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_28___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_js__WEBPACK_IMPORTED_MODULE_28__);
+/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__("25a1");
+/* harmony import */ var core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_29___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reduce_right_js__WEBPACK_IMPORTED_MODULE_29__);
+/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__("cd26");
+/* harmony import */ var core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_30___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_reverse_js__WEBPACK_IMPORTED_MODULE_30__);
+/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__("3c5d");
+/* harmony import */ var core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_31___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_set_js__WEBPACK_IMPORTED_MODULE_31__);
+/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__("2954");
+/* harmony import */ var core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_32___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_slice_js__WEBPACK_IMPORTED_MODULE_32__);
+/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__("649e");
+/* harmony import */ var core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_33___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_some_js__WEBPACK_IMPORTED_MODULE_33__);
+/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__("219c");
+/* harmony import */ var core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_34___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_sort_js__WEBPACK_IMPORTED_MODULE_34__);
+/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__("170b");
+/* harmony import */ var core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_35___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_subarray_js__WEBPACK_IMPORTED_MODULE_35__);
+/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__("b39a");
+/* harmony import */ var core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_36___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_locale_string_js__WEBPACK_IMPORTED_MODULE_36__);
+/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__("72f7");
+/* harmony import */ var core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_37___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_to_string_js__WEBPACK_IMPORTED_MODULE_37__);
+/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__("25f0");
+/* harmony import */ var core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_38___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_to_string_js__WEBPACK_IMPORTED_MODULE_38__);
+/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__("a15b");
+/* harmony import */ var core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_39___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_join_js__WEBPACK_IMPORTED_MODULE_39__);
+/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__("a79d");
+/* harmony import */ var core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_40___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_promise_finally_js__WEBPACK_IMPORTED_MODULE_40__);
+/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__("b0c0");
+/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_41___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_41__);
+/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__("ac1f");
+/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_42___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_42__);
+/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__("5319");
+/* harmony import */ var core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_43___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_replace_js__WEBPACK_IMPORTED_MODULE_43__);
+/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__("fb2c");
+/* harmony import */ var core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_44___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_uint32_array_js__WEBPACK_IMPORTED_MODULE_44__);
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__("3ca3");
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_45___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_45__);
+/* harmony import */ var _application_functions__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__("3139");
+/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__("3db6");
+/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_47___default = /*#__PURE__*/__webpack_require__.n(miscreant__WEBPACK_IMPORTED_MODULE_47__);
+
+
+
+
 
 
 
@@ -120796,10 +120794,9 @@ var secp256k1CurveN = null;
  */
 
 var PcryptoStorage = function PcryptoStorage(storageName, version) {
-  var db;
   /** Set this flag to TRUE if debug logs needed */
-
   var DebugFlag = false;
+  var DebugForceLocalStorage = false;
 
   var debugLog = function debugLog() {};
 
@@ -120812,34 +120809,6 @@ var PcryptoStorage = function PcryptoStorage(storageName, version) {
   var SecondsInHour = 60 * 60;
   var SecondsInDay = SecondsInHour * 24;
   var SecondsInMonth = SecondsInDay * 30;
-  var openRequest = indexedDB.open(storageName, version);
-
-  openRequest.onupgradeneeded = function (e) {
-    var db = openRequest.result;
-    var isVersionChanged = e.oldVersion !== e.newVersion;
-    var didExistBefore = e.oldVersion === 0;
-    /**
-     * If PCryptoStorage version is changed,
-     * then ObjectStore could be removed.
-     */
-
-    if (isVersionChanged && !didExistBefore) {
-      if (!db.objectStoreNames.contains('items')) {
-        db.deleteObjectStore('items');
-      }
-    }
-    /**
-     * Here PCryptoStorage creates ObjectStore
-     * needed to function correctly.
-     */
-
-
-    if (!db.objectStoreNames.contains('items')) {
-      db.createObjectStore('items', {
-        keyPath: 'id'
-      });
-    }
-  };
   /**
    * Function generates UNIX timestamp
    * floored to current hour.
@@ -120847,185 +120816,378 @@ var PcryptoStorage = function PcryptoStorage(storageName, version) {
    * @return {number}
    */
 
-
   function getHourUnixtime() {
     var dateNow = Math.floor(Date.now() / 1000);
     var hourUnix = dateNow - dateNow % SecondsInHour;
     return hourUnix;
   }
   /**
-   * Function removes items cached
-   * 30 days ago
+   * Using IndexedDB initializer
+   * if it is supported.
    */
 
 
-  function clearOldItems() {
-    var timeFromCurrent = getHourUnixtime() - SecondsInMonth;
-    var transaction = db.transaction('items', 'readwrite');
-    var items = transaction.objectStore('items');
-    var req = items.openCursor();
+  function initIndexedDb() {
+    var db;
+    var openRequest = indexedDB.open(storageName, version);
 
-    req.onsuccess = function (data) {
-      var cursor = data.target.result;
+    openRequest.onupgradeneeded = function (e) {
+      var db = openRequest.result;
+      var isVersionChanged = e.oldVersion !== e.newVersion;
+      var didExistBefore = e.oldVersion === 0;
+      /**
+       * If PCryptoStorage version is changed,
+       * then ObjectStore could be removed.
+       */
 
-      if (cursor) {
-        if (timeFromCurrent >= cursor.value.cachedAt) {
-          debugLog('PCryptoStorage CLEAR OUTDATED log', data);
-          cursor.delete();
+      if (isVersionChanged && !didExistBefore) {
+        if (!db.objectStoreNames.contains('items')) {
+          db.deleteObjectStore('items');
+        }
+      }
+      /**
+       * Here PCryptoStorage creates ObjectStore
+       * needed to function correctly.
+       */
+
+
+      if (!db.objectStoreNames.contains('items')) {
+        db.createObjectStore('items', {
+          keyPath: 'id'
+        });
+      }
+    };
+    /**
+     * Function removes items cached
+     * in IndexedDB 30 days ago
+     */
+
+
+    function clearOldItems() {
+      var timeFromCurrent = getHourUnixtime() - SecondsInMonth;
+      var transaction = db.transaction('items', 'readwrite');
+      var items = transaction.objectStore('items');
+      var req = items.openCursor();
+
+      req.onsuccess = function (data) {
+        var cursor = data.target.result;
+
+        if (cursor) {
+          if (timeFromCurrent >= cursor.value.cachedAt) {
+            debugLog('PCryptoStorage CLEAR OUTDATED log', data);
+            cursor.delete();
+          }
+
+          cursor.continue();
+        }
+      };
+
+      req.onerror = function (data) {
+        debugLog('PCryptoStorage CLEAR OUTDATED error', data);
+      };
+    }
+    /**
+     * Function opens IDBDatabase transaction.
+     *
+     * @param {string} name - Name of IDBDatabase store
+     * @param {boolean} writeMode - Enable write mode
+     *
+     * @return {IDBTransaction}
+     */
+
+
+    function openTransaction(name) {
+      var writeMode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+      var transaction = db.transaction('items', 'readwrite');
+
+      transaction.onsuccess = function (data) {
+        debugLog('PCryptoStorage TRANSACTION finished', data);
+      };
+
+      transaction.onabort = function (data) {
+        debugLog('PCryptoStorage TRANSACTION abort', data.target.error);
+      };
+
+      transaction.onerror = function (data) {
+        debugLog('PCryptoStorage TRANSACTION error', data.target.error);
+      };
+
+      return transaction;
+    }
+
+    var instanceFunctions = {
+      clear: function clear(itemId) {
+        debugLog('PCryptoStorage clearing', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items', true);
+          var items = transaction.objectStore('items');
+          var req = items.delete(itemId);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage CLEAR log', data);
+            resolve(true);
+          };
+
+          req.onerror = function (data) {
+            debugLog('PCryptoStorage CLEAR error', data.target.error);
+            reject(data.target.error);
+          };
         }
 
-        cursor.continue();
+        return new Promise(executor);
+      },
+      set: function set(itemId, message) {
+        debugLog('PCryptoStorage writing', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items', true);
+          var items = transaction.objectStore('items');
+          var unixtime = getHourUnixtime();
+          var item = {
+            id: itemId,
+            message: message,
+            cachedAt: unixtime
+          };
+          /**
+           * FIXME: It is not the best practice to use
+           *        here put() instead of add(), but it
+           *        solves vue.js repeating decryption
+           *        requests as it doesn't throw Error
+           *        on data update...
+           */
+
+          var req = items.put(item);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage SET log', data);
+            resolve(true);
+          };
+
+          req.onerror = function (data) {
+            debugLog('PCryptoStorage SET error', data.target.error);
+            reject(data.target.error);
+          };
+        }
+
+        return new Promise(executor);
+      },
+      get: function get(itemId) {
+        debugLog('PCryptoStorage reading', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items');
+          var items = transaction.objectStore('items');
+          var req = items.get(itemId);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage GET log', data, req.result);
+
+            if (!req.result) {
+              reject('Data does not exist');
+              return;
+            }
+
+            var foundMessage = ('message' in req.result);
+
+            if (!foundMessage) {
+              reject('Message property does not exist');
+              return;
+            }
+
+            resolve(req.result.message);
+          };
+
+          req.onerror = function (data) {
+            console.log('PCryptoStorage GET error', data);
+            reject(data.target.error);
+          };
+        }
+
+        return new Promise(executor);
       }
     };
 
-    req.onerror = function (data) {
-      debugLog('PCryptoStorage CLEAR OUTDATED error', data);
-    };
+    function executor(resolve, reject) {
+      openRequest.onerror = function (err) {
+        debugLog('PCryptoStorage error occurred:', err);
+        reject('PCryptoStorage error initiating IndexedDB');
+      };
+
+      openRequest.onsuccess = function () {
+        db = openRequest.result;
+        clearOldItems();
+        resolve(instanceFunctions);
+      };
+    }
+
+    return new Promise(executor);
   }
   /**
-   * Function opens IDBDatabase transaction.
-   *
-   * @param {string} name - Name of IDBDatabase store
-   * @param {boolean} writeMode - Enable write mode
-   *
-   * @return {IDBTransaction}
+   * Using LocalStorage initializer
+   * if IndexedDB is not supported.
    */
 
 
-  function openTransaction(name) {
-    var writeMode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
-    var transaction = db.transaction('items', 'readwrite');
+  function initLocalStorage() {
+    /**
+     * Function removes items cached
+     * in LocalStorage 7 days ago
+     */
+    function clearOldItems() {
+      var timeFromCurrent = getHourUnixtime() - SecondsInDay * 7;
+      var k = Object.keys(localStorage);
+      var msgItems = k.filter(function (item) {
+        return item.includes(storageName);
+      });
+      msgItems.forEach(function (msgItem) {
+        var msg = JSON.parse(localStorage[msgItem]);
+        console.log(msg);
 
-    transaction.onsuccess = function (data) {
-      debugLog('PCryptoStorage TRANSACTION finished', data);
-    };
-
-    transaction.onabort = function (data) {
-      debugLog('PCryptoStorage TRANSACTION abort', data.target.error);
-    };
-
-    transaction.onerror = function (data) {
-      debugLog('PCryptoStorage TRANSACTION error', data.target.error);
-    };
-
-    return transaction;
-  }
-
-  var instanceFunctions = {
-    clear: function clear(itemId) {
-      debugLog('PCryptoStorage clearing', itemId);
-
-      function executor(resolve, reject) {
-        var transaction = openTransaction('items', true);
-        var items = transaction.objectStore('items');
-        var req = items.delete(itemId);
-
-        req.onsuccess = function (data) {
-          debugLog('PCryptoStorage CLEAR log', data);
-          resolve(true);
-        };
-
-        req.onerror = function (data) {
-          debugLog('PCryptoStorage CLEAR error', data.target.error);
-          reject(data.target.error);
-        };
-      }
-
-      return new Promise(executor);
-    },
-    set: function set(itemId, message) {
-      debugLog('PCryptoStorage writing', itemId);
-
-      function executor(resolve, reject) {
-        var transaction = openTransaction('items', true);
-        var items = transaction.objectStore('items');
-        var unixtime = getHourUnixtime();
-        var item = {
-          id: itemId,
-          message: message,
-          cachedAt: unixtime
-        };
-        /**
-         * FIXME: It is not the best practice to use
-         *        here put() instead of add(), but it
-         *        solves vue.js repeating decryption
-         *        requests as it doesn't throw Error
-         *        on data update...
-         */
-
-        var req = items.put(item);
-
-        req.onsuccess = function (data) {
-          debugLog('PCryptoStorage SET log', data);
-          resolve(true);
-        };
-
-        req.onerror = function (data) {
-          debugLog('PCryptoStorage SET error', data.target.error);
-          reject(data.target.error);
-        };
-      }
-
-      return new Promise(executor);
-    },
-    get: function get(itemId) {
-      debugLog('PCryptoStorage reading', itemId);
-
-      function executor(resolve, reject) {
-        var transaction = openTransaction('items');
-        var items = transaction.objectStore('items');
-        var req = items.get(itemId);
-
-        req.onsuccess = function (data) {
-          debugLog('PCryptoStorage GET log', data, req.result);
-
-          if (!req.result) {
-            reject('Data does not exist');
-            return;
-          }
-
-          var foundMessage = ('message' in req.result);
-
-          if (!foundMessage) {
-            reject('Message property does not exist');
-            return;
-          }
-
-          resolve(req.result.message);
-        };
-
-        req.onerror = function (data) {
-          console.log('PCryptoStorage GET error', data);
-          reject(data.target.error);
-        };
-      }
-
-      return new Promise(executor);
+        if (timeFromCurrent >= msg.cachedAt) {
+          console.log('PCryptoStorage CLEAR OUTDATED log', msg);
+          delete localStorage[msgItem];
+        }
+      });
     }
-  };
 
-  function executor(resolve, reject) {
-    openRequest.onerror = function (err) {
-      debugLog('PCryptoStorage error occurred:', err);
-      reject('PCryptoStorage error initiating IndexedDB');
-    };
+    var instanceFunctions = {
+      clear: function () {
+        var _clear = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee(itemId) {
+          var itemName, isItemSet, foundMessage;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee$(_context) {
+            while (1) {
+              switch (_context.prev = _context.next) {
+                case 0:
+                  debugLog('PCryptoStorage clearing localstorage', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  isItemSet = itemName in localStorage;
 
-    openRequest.onsuccess = function () {
-      db = openRequest.result;
-      clearOldItems();
-      resolve(instanceFunctions);
+                  if (isItemSet) {
+                    _context.next = 5;
+                    break;
+                  }
+
+                  throw Error('Data does not exist');
+
+                case 5:
+                  foundMessage = 'message' in localStorage[itemName];
+
+                  if (foundMessage) {
+                    _context.next = 8;
+                    break;
+                  }
+
+                  throw Error('Message property does not exist');
+
+                case 8:
+                  delete localStorage[itemName];
+                  return _context.abrupt("return", new Promise(executor));
+
+                case 10:
+                case "end":
+                  return _context.stop();
+              }
+            }
+          }, _callee);
+        }));
+
+        function clear(_x) {
+          return _clear.apply(this, arguments);
+        }
+
+        return clear;
+      }(),
+      set: function () {
+        var _set = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee2(itemId, message) {
+          var itemName, unixtime, item;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee2$(_context2) {
+            while (1) {
+              switch (_context2.prev = _context2.next) {
+                case 0:
+                  debugLog('PCryptoStorage writing localstorage', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  unixtime = getHourUnixtime();
+                  item = {
+                    message: message,
+                    cachedAt: unixtime
+                  };
+                  localStorage[itemName] = JSON.stringify(item);
+
+                case 5:
+                case "end":
+                  return _context2.stop();
+              }
+            }
+          }, _callee2);
+        }));
+
+        function set(_x2, _x3) {
+          return _set.apply(this, arguments);
+        }
+
+        return set;
+      }(),
+      get: function () {
+        var _get = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee3(itemId) {
+          var itemName, isItemSet;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee3$(_context3) {
+            while (1) {
+              switch (_context3.prev = _context3.next) {
+                case 0:
+                  debugLog('PCryptoStorage reading', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  isItemSet = itemName in localStorage;
+
+                  if (isItemSet) {
+                    _context3.next = 5;
+                    break;
+                  }
+
+                  throw Error('Data does not exist');
+
+                case 5:
+                  return _context3.abrupt("return", localStorage[itemName]);
+
+                case 6:
+                case "end":
+                  return _context3.stop();
+              }
+            }
+          }, _callee3);
+        }));
+
+        function get(_x4) {
+          return _get.apply(this, arguments);
+        }
+
+        return get;
+      }()
     };
+    /** Clearing old items on init */
+
+    clearOldItems();
+    return instanceFunctions;
+  }
+  /**
+   * Is IndexedDB supported?
+   */
+
+
+  if (!window.indexedDB || DebugForceLocalStorage) {
+    debugLog('PCryptoStorage LOCALSTORAGE_FALLBACK');
+    return initLocalStorage();
   }
 
-  return new Promise(executor);
+  return initIndexedDb();
 };
 
 var PcryptoRoom = /*#__PURE__*/function () {
-  var _ref = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee13(pcrypto, chat, _ref2) {
+  var _ref = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee16(pcrypto, chat, _ref2) {
     var ls, lse, self, hashes, users, m, usersinfo, usershistory, pcryptoFile, lcachekey, ecachekey, cache, getusersinfo, getuserseventshistory, period, getusershistory, getusersinfobytime, getusersbytime, convert, eaac, eaa, decrypt, encrypt;
-    return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee13$(_context13) {
+    return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee16$(_context16) {
       while (1) {
-        switch (_context13.prev = _context13.next) {
+        switch (_context16.prev = _context16.next) {
           case 0:
             ls = _ref2.ls, lse = _ref2.lse;
             self = this;
@@ -121112,7 +121274,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                   return {
                     time: event.origin_server_ts || 1,
                     membership: membership,
-                    id: membership == 'invite' ? _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.state_key) : _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.sender)
+                    id: membership == 'invite' ? _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.state_key) : _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.sender)
                   };
                 }
 
@@ -121207,7 +121369,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                   var kr = {};
 
                   _.each(k, function (v, i) {
-                    kr[i] = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._arrayBufferToBase64(v);
+                    kr[i] = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._arrayBufferToBase64(v);
                   });
 
                   return kr;
@@ -121216,7 +121378,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                   var kr = {};
 
                   _.each(k, function (v, i) {
-                    kr[i] = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._base64ToArrayBuffer(v));
+                    kr[i] = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._base64ToArrayBuffer(v));
                   });
 
                   return kr;
@@ -121234,37 +121396,37 @@ var PcryptoRoom = /*#__PURE__*/function () {
                     keys: keysPrepared,
                     k: k
                   };
-                }).catch( /*#__PURE__*/Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee() {
+                }).catch( /*#__PURE__*/Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee4() {
                   var keysPrepared, itemId;
-                  return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee$(_context) {
+                  return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee4$(_context4) {
                     while (1) {
-                      switch (_context.prev = _context.next) {
+                      switch (_context4.prev = _context4.next) {
                         case 0:
                           keysPrepared = eaac.aeskeys(time, block);
 
                           if (!(self.preparedUsers(time).length > 1)) {
-                            _context.next = 5;
+                            _context4.next = 5;
                             break;
                           }
 
                           itemId = "".concat(lcachekey + pcrypto.user.userinfo.id, "-").concat(k);
-                          _context.next = 5;
+                          _context4.next = 5;
                           return ls.set(itemId, convert.aeskeys.inp(keysPrepared)).catch(function () {
                             console.error('Error writing item on LS.SET');
                           });
 
                         case 5:
-                          return _context.abrupt("return", {
+                          return _context4.abrupt("return", {
                             keys: keysPrepared,
                             k: k
                           });
 
                         case 6:
                         case "end":
-                          return _context.stop();
+                          return _context4.stop();
                       }
                     }
-                  }, _callee);
+                  }, _callee4);
                 })));
               },
               aeskeys: function aeskeys(time, block) {
@@ -121284,7 +121446,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
             };
             eaa = {
               cuhash: function cuhash(users, num, block) {
-                return pbkdf2.pbkdf2Sync(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].sha224(_.map(users, function (u) {
+                return pbkdf2.pbkdf2Sync(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].sha224(_.map(users, function (u) {
                   return u.keys[num];
                 }).join('') + (block || pcrypto.currentblock.height)).toString('hex'), salt, 1, 32, 'sha256');
               },
@@ -121368,52 +121530,52 @@ var PcryptoRoom = /*#__PURE__*/function () {
             };
 
             self.decrypt = /*#__PURE__*/function () {
-              var _ref4 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee2(userid, _ref5, time, block) {
+              var _ref4 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee5(userid, _ref5, time, block) {
                 var encrypted, nonce, _yield$eaac$aeskeysls, keys, k, error;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee2$(_context2) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee5$(_context5) {
                   while (1) {
-                    switch (_context2.prev = _context2.next) {
+                    switch (_context5.prev = _context5.next) {
                       case 0:
                         encrypted = _ref5.encrypted, nonce = _ref5.nonce;
-                        _context2.next = 3;
+                        _context5.next = 3;
                         return eaac.aeskeysls(time, block);
 
                       case 3:
-                        _yield$eaac$aeskeysls = _context2.sent;
+                        _yield$eaac$aeskeysls = _context5.sent;
                         keys = _yield$eaac$aeskeysls.keys;
                         k = _yield$eaac$aeskeysls.k;
                         error = null;
 
                         if (!keys[userid]) {
-                          _context2.next = 19;
+                          _context5.next = 19;
                           break;
                         }
 
-                        _context2.prev = 8;
-                        _context2.next = 11;
+                        _context5.prev = 8;
+                        _context5.next = 11;
                         return decrypt(keys[userid], {
                           encrypted: encrypted,
                           nonce: nonce
                         });
 
                       case 11:
-                        return _context2.abrupt("return", _context2.sent);
+                        return _context5.abrupt("return", _context5.sent);
 
                       case 14:
-                        _context2.prev = 14;
-                        _context2.t0 = _context2["catch"](8);
-                        error = _context2.t0;
+                        _context5.prev = 14;
+                        _context5.t0 = _context5["catch"](8);
+                        error = _context5.t0;
 
                       case 17:
-                        _context2.next = 20;
+                        _context5.next = 20;
                         break;
 
                       case 19:
                         error = 'emptykey';
 
                       case 20:
-                        _context2.next = 22;
+                        _context5.next = 22;
                         return ls.clear("".concat(lcachekey + pcrypto.user.userinfo.id, "-").concat(k)).catch(function (err) {
                           console.error('Error clearing item on LS.CLEAR');
                         });
@@ -121423,68 +121585,68 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 23:
                       case "end":
-                        return _context2.stop();
+                        return _context5.stop();
                     }
                   }
-                }, _callee2, null, [[8, 14]]);
+                }, _callee5, null, [[8, 14]]);
               }));
 
-              return function (_x4, _x5, _x6, _x7) {
+              return function (_x8, _x9, _x10, _x11) {
                 return _ref4.apply(this, arguments);
               };
             }();
 
             self.encrypt = /*#__PURE__*/function () {
-              var _ref6 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee3(userid, text) {
+              var _ref6 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee6(userid, text) {
                 var _yield$eaac$aeskeysls2, keys;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee3$(_context3) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee6$(_context6) {
                   while (1) {
-                    switch (_context3.prev = _context3.next) {
+                    switch (_context6.prev = _context6.next) {
                       case 0:
-                        _context3.next = 2;
+                        _context6.next = 2;
                         return eaac.aeskeysls();
 
                       case 2:
-                        _yield$eaac$aeskeysls2 = _context3.sent;
+                        _yield$eaac$aeskeysls2 = _context6.sent;
                         keys = _yield$eaac$aeskeysls2.keys;
 
                         if (!keys[userid]) {
-                          _context3.next = 8;
+                          _context6.next = 8;
                           break;
                         }
 
-                        _context3.next = 7;
+                        _context6.next = 7;
                         return encrypt(text, keys[userid]);
 
                       case 7:
-                        return _context3.abrupt("return", _context3.sent);
+                        return _context6.abrupt("return", _context6.sent);
 
                       case 8:
                         throw new Error('emptykey');
 
                       case 9:
                       case "end":
-                        return _context3.stop();
+                        return _context6.stop();
                     }
                   }
-                }, _callee3);
+                }, _callee6);
               }));
 
-              return function (_x8, _x9) {
+              return function (_x12, _x13) {
                 return _ref6.apply(this, arguments);
               };
             }();
 
             self.decryptEvent = /*#__PURE__*/function () {
-              var _ref7 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee5(event) {
+              var _ref7 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee8(event) {
                 var dpromise;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee5$(_context5) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee8$(_context8) {
                   while (1) {
-                    switch (_context5.prev = _context5.next) {
+                    switch (_context8.prev = _context8.next) {
                       case 0:
                         if (pcrypto.user.userinfo) {
-                          _context5.next = 2;
+                          _context8.next = 2;
                           break;
                         }
 
@@ -121492,25 +121654,25 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 2:
                         if (!event.decrypting) {
-                          _context5.next = 4;
+                          _context8.next = 4;
                           break;
                         }
 
-                        return _context5.abrupt("return", event.decrypting);
+                        return _context8.abrupt("return", event.decrypting);
 
                       case 4:
                         dpromise = lse.get("".concat(ecachekey + pcrypto.user.userinfo.id, "-").concat(event.event_id)).then(function (stored) {
                           return stored;
                         }).catch( /*#__PURE__*/function () {
-                          var _ref8 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee4(err) {
+                          var _ref8 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee7(err) {
                             var sender, me, keyindex, bodyindex, body, time, block;
-                            return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee4$(_context4) {
+                            return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee7$(_context7) {
                               while (1) {
-                                switch (_context4.prev = _context4.next) {
+                                switch (_context7.prev = _context7.next) {
                                   case 0:
-                                    sender = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.sender);
+                                    sender = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.sender);
                                     me = pcrypto.user.userinfo.id;
-                                    body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.decode(event.content.body));
+                                    body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.decode(event.content.body));
                                     time = event.origin_server_ts || 1;
                                     block = event.content.block;
 
@@ -121528,24 +121690,24 @@ var PcryptoRoom = /*#__PURE__*/function () {
                                     }
 
                                     if (body[bodyindex]) {
-                                      _context4.next = 8;
+                                      _context7.next = 8;
                                       break;
                                     }
 
                                     throw new Error('emptyforme');
 
                                   case 8:
-                                    return _context4.abrupt("return", self.decrypt(keyindex, body[bodyindex], time, block));
+                                    return _context7.abrupt("return", self.decrypt(keyindex, body[bodyindex], time, block));
 
                                   case 9:
                                   case "end":
-                                    return _context4.stop();
+                                    return _context7.stop();
                                 }
                               }
-                            }, _callee4);
+                            }, _callee7);
                           }));
 
-                          return function (_x11) {
+                          return function (_x15) {
                             return _ref8.apply(this, arguments);
                           };
                         }()).then(function (decrypted) {
@@ -121557,43 +121719,43 @@ var PcryptoRoom = /*#__PURE__*/function () {
                           delete event.decrypting;
                         });
                         event.decrypting = dpromise;
-                        return _context5.abrupt("return", dpromise);
+                        return _context8.abrupt("return", dpromise);
 
                       case 7:
                       case "end":
-                        return _context5.stop();
+                        return _context8.stop();
                     }
                   }
-                }, _callee5);
+                }, _callee8);
               }));
 
-              return function (_x10) {
+              return function (_x14) {
                 return _ref7.apply(this, arguments);
               };
             }();
 
             self.encryptFile = /*#__PURE__*/function () {
-              var _ref9 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee6(file, p) {
+              var _ref9 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee9(file, p) {
                 var secret, secrets, result;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee6$(_context6) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee9$(_context9) {
                   while (1) {
-                    switch (_context6.prev = _context6.next) {
+                    switch (_context9.prev = _context9.next) {
                       case 0:
-                        _context6.next = 2;
+                        _context9.next = 2;
                         return pcryptoFile.randomkey();
 
                       case 2:
-                        secret = _context6.sent;
-                        _context6.next = 5;
+                        secret = _context9.sent;
+                        _context9.next = 5;
                         return self.encryptKey(secret);
 
                       case 5:
-                        secrets = _context6.sent;
+                        secrets = _context9.sent;
                         result = {
                           file: null,
                           secrets: secrets
                         };
-                        return _context6.abrupt("return", pcryptoFile.encryptFile(file, secret, p).then(function (file) {
+                        return _context9.abrupt("return", pcryptoFile.encryptFile(file, secret, p).then(function (file) {
                           result.file = file;
                           return Promise.resolve(result);
                         }).catch(function (e) {
@@ -121603,46 +121765,46 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 8:
                       case "end":
-                        return _context6.stop();
+                        return _context9.stop();
                     }
                   }
-                }, _callee6);
+                }, _callee9);
               }));
 
-              return function (_x12, _x13) {
+              return function (_x16, _x17) {
                 return _ref9.apply(this, arguments);
               };
             }();
 
             self.decryptFile = /*#__PURE__*/function () {
-              var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee7(file, secret, p) {
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee7$(_context7) {
+              var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee10(file, secret, p) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee10$(_context10) {
                   while (1) {
-                    switch (_context7.prev = _context7.next) {
+                    switch (_context10.prev = _context10.next) {
                       case 0:
-                        return _context7.abrupt("return", pcryptoFile.decryptFile(file, secret, p).then(function (file) {
+                        return _context10.abrupt("return", pcryptoFile.decryptFile(file, secret, p).then(function (file) {
                           return Promise.resolve(file);
                         }));
 
                       case 1:
                       case "end":
-                        return _context7.stop();
+                        return _context10.stop();
                     }
                   }
-                }, _callee7);
+                }, _callee10);
               }));
 
-              return function (_x14, _x15, _x16) {
+              return function (_x18, _x19, _x20) {
                 return _ref10.apply(this, arguments);
               };
             }();
 
             self.encryptKey = /*#__PURE__*/function () {
-              var _ref11 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee8(key) {
+              var _ref11 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee11(key) {
                 var users, encrypted, i, user;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee8$(_context8) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee11$(_context11) {
                   while (1) {
-                    switch (_context8.prev = _context8.next) {
+                    switch (_context11.prev = _context11.next) {
                       case 0:
                         users = self.preparedUsers();
                         encrypted = {
@@ -121653,65 +121815,65 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 3:
                         if (!(i < users.length)) {
-                          _context8.next = 12;
+                          _context11.next = 12;
                           break;
                         }
 
                         user = users[i];
 
                         if (!(user.id != pcrypto.user.userinfo.id || users.length <= 1)) {
-                          _context8.next = 9;
+                          _context11.next = 9;
                           break;
                         }
 
-                        _context8.next = 8;
+                        _context11.next = 8;
                         return self.encrypt(user.id, key);
 
                       case 8:
-                        encrypted.keys[user.id] = _context8.sent;
+                        encrypted.keys[user.id] = _context11.sent;
 
                       case 9:
                         i++;
-                        _context8.next = 3;
+                        _context11.next = 3;
                         break;
 
                       case 12:
-                        encrypted.keys = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.encode(JSON.stringify(encrypted.keys));
-                        return _context8.abrupt("return", encrypted);
+                        encrypted.keys = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.encode(JSON.stringify(encrypted.keys));
+                        return _context11.abrupt("return", encrypted);
 
                       case 14:
                       case "end":
-                        return _context8.stop();
+                        return _context11.stop();
                     }
                   }
-                }, _callee8);
+                }, _callee11);
               }));
 
-              return function (_x17) {
+              return function (_x21) {
                 return _ref11.apply(this, arguments);
               };
             }();
 
             self.decryptKey = /*#__PURE__*/function () {
-              var _ref12 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee9(event) {
+              var _ref12 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee12(event) {
                 var secrets, block, sender, me, keyindex, bodyindex, body, time, decryptedKey;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee9$(_context9) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee12$(_context12) {
                   while (1) {
-                    switch (_context9.prev = _context9.next) {
+                    switch (_context12.prev = _context12.next) {
                       case 0:
                         if (pcrypto.user.userinfo) {
-                          _context9.next = 2;
+                          _context12.next = 2;
                           break;
                         }
 
                         throw new Error('userinfo');
 
                       case 2:
-                        secrets = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.info.secrets.keys') || _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.pbody.secrets.keys');
-                        block = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.info.secrets.block') || _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].deep(event, 'content.pbody.secrets.block');
+                        secrets = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.info.secrets.keys') || _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.pbody.secrets.keys');
+                        block = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.info.secrets.block') || _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].deep(event, 'content.pbody.secrets.block');
 
                         if (secrets) {
-                          _context9.next = 6;
+                          _context12.next = 6;
                           break;
                         }
 
@@ -121719,17 +121881,17 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 6:
                         if (block) {
-                          _context9.next = 8;
+                          _context12.next = 8;
                           break;
                         }
 
                         throw new Error('block');
 
                       case 8:
-                        sender = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].getmatrixid(event.sender);
+                        sender = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].getmatrixid(event.sender);
                         me = pcrypto.user.userinfo.id;
                         keyindex = null, bodyindex = null;
-                        body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.decode(secrets));
+                        body = JSON.parse(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.decode(secrets));
                         time = event.origin_server_ts || 1;
 
                         if (sender == me) {
@@ -121746,39 +121908,39 @@ var PcryptoRoom = /*#__PURE__*/function () {
                         }
 
                         if (body[bodyindex]) {
-                          _context9.next = 16;
+                          _context12.next = 16;
                           break;
                         }
 
                         throw new Error('emptyforme');
 
                       case 16:
-                        _context9.next = 18;
+                        _context12.next = 18;
                         return self.decrypt(keyindex, body[bodyindex], time, block);
 
                       case 18:
-                        decryptedKey = _context9.sent;
-                        return _context9.abrupt("return", decryptedKey);
+                        decryptedKey = _context12.sent;
+                        return _context12.abrupt("return", decryptedKey);
 
                       case 20:
                       case "end":
-                        return _context9.stop();
+                        return _context12.stop();
                     }
                   }
-                }, _callee9);
+                }, _callee12);
               }));
 
-              return function (_x18) {
+              return function (_x22) {
                 return _ref12.apply(this, arguments);
               };
             }();
 
             self.encryptEvent = /*#__PURE__*/function () {
-              var _ref13 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee10(text) {
+              var _ref13 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee13(text) {
                 var users, encryptedEvent, i, user;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee10$(_context10) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee13$(_context13) {
                   while (1) {
-                    switch (_context10.prev = _context10.next) {
+                    switch (_context13.prev = _context13.next) {
                       case 0:
                         users = self.preparedUsers();
                         encryptedEvent = {
@@ -121791,136 +121953,136 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 3:
                         if (!(i < users.length)) {
-                          _context10.next = 12;
+                          _context13.next = 12;
                           break;
                         }
 
                         user = users[i];
 
                         if (!(user.id != pcrypto.user.userinfo.id || users.length <= 1)) {
-                          _context10.next = 9;
+                          _context13.next = 9;
                           break;
                         }
 
-                        _context10.next = 8;
+                        _context13.next = 8;
                         return self.encrypt(user.id, text);
 
                       case 8:
-                        encryptedEvent.body[user.id] = _context10.sent;
+                        encryptedEvent.body[user.id] = _context13.sent;
 
                       case 9:
                         i++;
-                        _context10.next = 3;
+                        _context13.next = 3;
                         break;
 
                       case 12:
-                        encryptedEvent.body = _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"].Base64.encode(JSON.stringify(encryptedEvent.body));
-                        return _context10.abrupt("return", encryptedEvent);
+                        encryptedEvent.body = _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"].Base64.encode(JSON.stringify(encryptedEvent.body));
+                        return _context13.abrupt("return", encryptedEvent);
 
                       case 14:
                       case "end":
-                        return _context10.stop();
+                        return _context13.stop();
                     }
                   }
-                }, _callee10);
+                }, _callee13);
               }));
 
-              return function (_x19) {
+              return function (_x23) {
                 return _ref13.apply(this, arguments);
               };
             }();
 
             decrypt = /*#__PURE__*/function () {
-              var _ref14 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee11(keyData, _ref15) {
+              var _ref14 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee14(keyData, _ref15) {
                 var encrypted, nonce, key, _encrypted, _nonce, k, decrypted;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee11$(_context11) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee14$(_context14) {
                   while (1) {
-                    switch (_context11.prev = _context11.next) {
+                    switch (_context14.prev = _context14.next) {
                       case 0:
                         encrypted = _ref15.encrypted, nonce = _ref15.nonce;
-                        _context11.next = 3;
-                        return miscreant__WEBPACK_IMPORTED_MODULE_43__["SIV"].importKey(keyData, "AES-SIV");
+                        _context14.next = 3;
+                        return miscreant__WEBPACK_IMPORTED_MODULE_47__["SIV"].importKey(keyData, "AES-SIV");
 
                       case 3:
-                        key = _context11.sent;
-                        _encrypted = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._base64ToArrayBuffer(encrypted));
-                        _nonce = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._base64ToArrayBuffer(nonce));
-                        _context11.next = 8;
+                        key = _context14.sent;
+                        _encrypted = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._base64ToArrayBuffer(encrypted));
+                        _nonce = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._base64ToArrayBuffer(nonce));
+                        _context14.next = 8;
                         return key.open(_encrypted, _nonce);
 
                       case 8:
-                        k = _context11.sent;
-                        _context11.next = 11;
+                        k = _context14.sent;
+                        _context14.next = 11;
                         return new TextDecoder().decode(k);
 
                       case 11:
-                        decrypted = _context11.sent;
-                        return _context11.abrupt("return", decrypted);
+                        decrypted = _context14.sent;
+                        return _context14.abrupt("return", decrypted);
 
                       case 13:
                       case "end":
-                        return _context11.stop();
+                        return _context14.stop();
                     }
                   }
-                }, _callee11);
+                }, _callee14);
               }));
 
-              return function decrypt(_x20, _x21) {
+              return function decrypt(_x24, _x25) {
                 return _ref14.apply(this, arguments);
               };
             }();
 
             encrypt = /*#__PURE__*/function () {
-              var _ref16 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee12(text, keyData) {
+              var _ref16 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee15(text, keyData) {
                 var key, plaintext, nonce, ciphertext, encrypted;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee12$(_context12) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee15$(_context15) {
                   while (1) {
-                    switch (_context12.prev = _context12.next) {
+                    switch (_context15.prev = _context15.next) {
                       case 0:
-                        _context12.next = 2;
-                        return miscreant__WEBPACK_IMPORTED_MODULE_43__["SIV"].importKey(keyData, "AES-SIV");
+                        _context15.next = 2;
+                        return miscreant__WEBPACK_IMPORTED_MODULE_47__["SIV"].importKey(keyData, "AES-SIV");
 
                       case 2:
-                        key = _context12.sent;
+                        key = _context15.sent;
                         plaintext = new Uint8Array(new TextEncoder().encode(text));
                         nonce = new Uint8Array(32);
                         window.crypto.getRandomValues(nonce);
-                        _context12.next = 8;
+                        _context15.next = 8;
                         return key.seal(plaintext, nonce);
 
                       case 8:
-                        ciphertext = _context12.sent;
+                        ciphertext = _context15.sent;
                         encrypted = {
-                          encrypted: _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._arrayBufferToBase64(ciphertext.buffer),
-                          nonce: _application_functions__WEBPACK_IMPORTED_MODULE_42__[/* default */ "a"]._arrayBufferToBase64(nonce.buffer)
+                          encrypted: _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._arrayBufferToBase64(ciphertext.buffer),
+                          nonce: _application_functions__WEBPACK_IMPORTED_MODULE_46__[/* default */ "a"]._arrayBufferToBase64(nonce.buffer)
                         };
-                        return _context12.abrupt("return", encrypted);
+                        return _context15.abrupt("return", encrypted);
 
                       case 11:
                       case "end":
-                        return _context12.stop();
+                        return _context15.stop();
                     }
                   }
-                }, _callee12);
+                }, _callee15);
               }));
 
-              return function encrypt(_x22, _x23) {
+              return function encrypt(_x26, _x27) {
                 return _ref16.apply(this, arguments);
               };
             }();
 
-            return _context13.abrupt("return", self);
+            return _context16.abrupt("return", self);
 
           case 40:
           case "end":
-            return _context13.stop();
+            return _context16.stop();
         }
       }
-    }, _callee13, this);
+    }, _callee16, this);
   }));
 
-  return function PcryptoRoom(_x, _x2, _x3) {
+  return function PcryptoRoom(_x5, _x6, _x7) {
     return _ref.apply(this, arguments);
   };
 }();
@@ -122082,40 +122244,40 @@ var Pcrypto = function Pcrypto(core, p) {
     return pretry(function () {
       return core.user.private && core.user.private.length == 12;
     }).then( /*#__PURE__*/function () {
-      var _ref17 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee14(r) {
+      var _ref17 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee17(r) {
         var room;
-        return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee14$(_context14) {
+        return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee17$(_context17) {
           while (1) {
-            switch (_context14.prev = _context14.next) {
+            switch (_context17.prev = _context17.next) {
               case 0:
                 if (!self.rooms[chat.roomId]) {
-                  _context14.next = 2;
+                  _context17.next = 2;
                   break;
                 }
 
-                return _context14.abrupt("return", self.rooms[chat.roomId].prepare());
+                return _context17.abrupt("return", self.rooms[chat.roomId].prepare());
 
               case 2:
-                _context14.next = 4;
+                _context17.next = 4;
                 return new PcryptoRoom(self, chat, {
                   ls: ls,
                   lse: lse
                 });
 
               case 4:
-                room = _context14.sent;
+                room = _context17.sent;
                 self.rooms[chat.roomId] = room;
-                return _context14.abrupt("return", room.prepare());
+                return _context17.abrupt("return", room.prepare());
 
               case 7:
               case "end":
-                return _context14.stop();
+                return _context17.stop();
             }
           }
-        }, _callee14);
+        }, _callee17);
       }));
 
-      return function (_x24) {
+      return function (_x28) {
         return _ref17.apply(this, arguments);
       };
     }());
@@ -142763,20 +142925,6 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ "ae08":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, "#matrix-root[theme=black] .removeRoom[data-v-0e963fec]{background:#ff0c39}#matrix-root[theme=black] .removeRoom i[data-v-0e963fec]{color:#fff}#matrix-root[theme=black] .generatekeys .generatekeysButton[data-v-0e963fec],#matrix-root[theme=black] .generatekeys .inviteButton[data-v-0e963fec],#matrix-root[theme=black] .inviteUserDiv .generatekeysButton[data-v-0e963fec],#matrix-root[theme=black] .inviteUserDiv .inviteButton[data-v-0e963fec]{background-color:#ff4800;color:#fff}#matrix-root[theme=black] .selectedForShare[data-v-0e963fec]{background:rgba(0,0,0,.8)!important}#matrix-root[theme=black] .selectedForShare .paddingwrapper .chatwrapper[data-v-0e963fec]{background:#fff}#matrix-root[theme=black] .previewWrapper[data-v-0e963fec]:last-child{border-bottom:0}#matrix-root[theme=black] .swipeout-action>div.action-panel-right>div[data-v-0e963fec]{background-color:#1e90ff;color:#fff}#matrix-root[theme=black] .swipeout-action>div.action-panel-right>div[data-v-0e963fec]:hover{background-color:#0583ff}#matrix-root[theme=black] .swipeout-action.action-panel-left[data-v-0e963fec]{background-color:#9932cc;background-color:#1e90ff;color:#fff}#matrix-root[theme=black] .swipeout-action.action-panel-left[data-v-0e963fec]:hover{background-color:#8a2db8;background-color:#0583ff}#matrix-root[theme=black] .swipeout-list-item[data-v-0e963fec]:last-of-type{border-bottom:none}#matrix-root[theme=black] .inviteUserDivWrapper[data-v-0e963fec]{transition:.3s}", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "ae18":
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -156204,6 +156352,18 @@ EventContext.prototype.addEvents = function (events, atStart) {
     this._timeline = this._timeline.concat(events);
   }
 };
+
+/***/ }),
+
+/***/ "bb8b":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("8da9");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
 
 /***/ }),
 
@@ -169838,6 +169998,18 @@ module.exports.__inject__ = function (shadowRoot) {
 
 /***/ }),
 
+/***/ "c89a":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("1b6a");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_index_sass_vue_type_style_index_0_id_5adb389a_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "c8af":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -181863,18 +182035,6 @@ exports.PassThrough = __webpack_require__("780f");
 
 /***/ }),
 
-/***/ "e3a8":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("00d7");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_9_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_9_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_9_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_9_oneOf_1_4_theme_white_sass_vue_type_style_index_2_id_0e963fec_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "e3db":
 /***/ (function(module, exports) {
 
@@ -189403,6 +189563,20 @@ module.exports = __webpack_require__.p + "img/default-skin.b257fa9c.svg";
 
 /***/ }),
 
+/***/ "f33a":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, "#matrix-root[theme=white] .removeRoom[data-v-5adb389a]{background:#ff0c69}#matrix-root[theme=white] .removeRoom i[data-v-5adb389a]{color:#fff}#matrix-root[theme=white] .generatekeys .generatekeysButton[data-v-5adb389a],#matrix-root[theme=white] .generatekeys .inviteButton[data-v-5adb389a],#matrix-root[theme=white] .inviteUserDiv .generatekeysButton[data-v-5adb389a],#matrix-root[theme=white] .inviteUserDiv .inviteButton[data-v-5adb389a]{background-color:#ff4800;color:#fff}#matrix-root[theme=white] .selectedForShare[data-v-5adb389a]{background:rgba(0,0,0,.8)!important}#matrix-root[theme=white] .selectedForShare .paddingwrapper .chatwrapper[data-v-5adb389a]{background:#fff}#matrix-root[theme=white] .previewWrapper[data-v-5adb389a]:last-child{border-bottom:0}#matrix-root[theme=white] .swipeout-action>div.action-panel-right>div[data-v-5adb389a]{background-color:#1e90ff;color:#fff}#matrix-root[theme=white] .swipeout-action>div.action-panel-right>div[data-v-5adb389a]:hover{background-color:#0583ff}#matrix-root[theme=white] .swipeout-action.action-panel-left[data-v-5adb389a]{background-color:#9932cc;background-color:#1e90ff;color:#fff}#matrix-root[theme=white] .swipeout-action.action-panel-left[data-v-5adb389a]:hover{background-color:#8a2db8;background-color:#0583ff}#matrix-root[theme=white] .swipeout-list-item[data-v-5adb389a]:last-of-type{border-bottom:none}#matrix-root[theme=white] .inviteUserDivWrapper[data-v-5adb389a]{transition:.3s}", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "f3a3":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -191285,6 +191459,20 @@ var requireObjectCoercible = __webpack_require__("1d80");
 module.exports = function (it) {
   return IndexedObject(requireObjectCoercible(it));
 };
+
+
+/***/ }),
+
+/***/ "fc77":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, "#matrix-root[theme=black] .removeRoom[data-v-5adb389a]{background:#ff0c39}#matrix-root[theme=black] .removeRoom i[data-v-5adb389a]{color:#fff}#matrix-root[theme=black] .generatekeys .generatekeysButton[data-v-5adb389a],#matrix-root[theme=black] .generatekeys .inviteButton[data-v-5adb389a],#matrix-root[theme=black] .inviteUserDiv .generatekeysButton[data-v-5adb389a],#matrix-root[theme=black] .inviteUserDiv .inviteButton[data-v-5adb389a]{background-color:#ff4800;color:#fff}#matrix-root[theme=black] .selectedForShare[data-v-5adb389a]{background:rgba(0,0,0,.8)!important}#matrix-root[theme=black] .selectedForShare .paddingwrapper .chatwrapper[data-v-5adb389a]{background:#fff}#matrix-root[theme=black] .previewWrapper[data-v-5adb389a]:last-child{border-bottom:0}#matrix-root[theme=black] .swipeout-action>div.action-panel-right>div[data-v-5adb389a]{background-color:#1e90ff;color:#fff}#matrix-root[theme=black] .swipeout-action>div.action-panel-right>div[data-v-5adb389a]:hover{background-color:#0583ff}#matrix-root[theme=black] .swipeout-action.action-panel-left[data-v-5adb389a]{background-color:#9932cc;background-color:#1e90ff;color:#fff}#matrix-root[theme=black] .swipeout-action.action-panel-left[data-v-5adb389a]:hover{background-color:#8a2db8;background-color:#0583ff}#matrix-root[theme=black] .swipeout-list-item[data-v-5adb389a]:last-of-type{border-bottom:none}#matrix-root[theme=black] .inviteUserDivWrapper[data-v-5adb389a]{transition:.3s}", ""]);
+// Exports
+module.exports = exports;
 
 
 /***/ }),
