@@ -76823,7 +76823,7 @@ var application_Core = /*#__PURE__*/function () {
     Object(defineProperty["a" /* default */])(this, "destroy", function () {
       this.store.commit('clearall');
       this.removeEvents();
-      if (!this.vm.$route.name != 'chats') this.vm.$router.push('/chats');
+      if (this.vm.$route.name != 'chats') this.vm.$router.push('/chats');
       this.user.destroy();
       this.mtrx.destroy();
       this.pcrypto.destroy();
