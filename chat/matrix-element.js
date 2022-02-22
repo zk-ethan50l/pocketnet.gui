@@ -69441,6 +69441,9 @@ var axios_Axios = function Axios() {
 };
 
 /* harmony default export */ var application_axios = (axios_Axios);
+// EXTERNAL MODULE: ./src/application/chatstorage.js
+var chatstorage = __webpack_require__("6129");
+
 // CONCATENATED MODULE: ./src/application/api.js
 
 
@@ -69448,18 +69451,37 @@ var axios_Axios = function Axios() {
 var api_require = __webpack_require__("d854"),
     api_error = api_require.error;
 
+
+
 var api_ApiWrapper = function ApiWrapper(core) {
   var self = this;
   var a = new application_axios();
   var cache = {};
   var loading = {};
+  var storages = {};
   var apis = {
     pocketnet: null
   };
 
-  var scasheAct = function scasheAct(ids, key, resultsKey, reload) {
-    var waitLoading = {};
+  var ep = function ep() {
+    return Promise.resolve();
+  };
+
+  var getstorage = function getstorage(p) {
+    if (!storages[p.storage]) {
+      return Object(chatstorage["a" /* default */])(p.storage, p.version || 1, p.time).then(function (storage) {
+        storages[p.storage] = storage;
+        console.log('storage', storage);
+        return Promise.resolve(storage);
+      });
+    }
+
+    return Promise.resolve(storages[p.storage]);
+  };
+
+  var scasheAct = function scasheAct(ids, key, resultsKey, reload, storageparameters) {
     if (!_.isArray(ids)) ids = [ids];
+    var waitLoading = {};
     if (!resultsKey) resultsKey = key;
 
     if (!cache[key]) {
@@ -69470,52 +69492,81 @@ var api_ApiWrapper = function ApiWrapper(core) {
       loading[key] = {};
     }
 
-    var idtoloadPrev = _.uniq(_.filter(ids, function (id) {
-      return reload || !cache[key][id] || cache[key][id].nocache;
-    }));
-
-    var idtoload = _.filter(idtoloadPrev, function (id) {
-      if (!loading[key][id]) {
-        loading[key][id] = true;
-        return true;
+    return (storageparameters ? getstorage(storageparameters) : ep()).then(function (storage) {
+      if (storage) {
+        return Promise.all(_.map(ids, function (id) {
+          return storage.get(id).then(function (stored) {
+            cache[key][stored[resultsKey]] = stored;
+            return Promise.resolve();
+          }).catch(function (e) {
+            return Promise.resolve();
+          });
+        }));
       }
 
-      waitLoading[id] = true;
-    });
+      return Promise.resolve();
+    }).then(function (r) {
+      var idtoloadPrev = _.uniq(_.filter(ids, function (id) {
+        return reload || !cache[key][id] || cache[key][id].nocache;
+      }));
 
-    var handleResults = function handleResults(result, _ids) {
-      _.each(result, function (row) {
-        if (row[resultsKey]) {
-          cache[key][row[resultsKey]] = row;
+      var idtoload = _.filter(idtoloadPrev, function (id) {
+        if (!loading[key][id]) {
+          loading[key][id] = true;
+          return true;
         }
+
+        waitLoading[id] = true;
       });
 
-      _.each(_ids, function (id) {
-        delete loading[key][id];
-        delete waitLoading[id];
-        if (!cache[key][id]) cache[key][id] = 'error';
-      });
+      var handleResults = function handleResults(result, _ids) {
+        return (storageparameters ? getstorage(storageparameters) : ep()).then(function (storage) {
+          if (storage) {
+            return Promise.all(_.map(result, function (row) {
+              if (!row[resultsKey]) {
+                return Promise.resolve();
+              }
 
-      var nresult = {};
-      return functions["a" /* default */].pretry(function () {
-        _.each(ids, function (id) {
-          if (cache[key][id]) {
-            if (cache[key][id] != 'error') nresult[id] = cache[key][id];
+              return storage.set(row[resultsKey], row);
+            }));
+          }
+
+          return Promise.resolve();
+        }).then(function () {
+          _.each(result, function (row) {
+            if (row[resultsKey]) {
+              cache[key][row[resultsKey]] = row;
+            }
+          });
+
+          _.each(_ids, function (id) {
             delete loading[key][id];
             delete waitLoading[id];
-          }
+            if (!cache[key][id]) cache[key][id] = 'error';
+          });
+
+          var nresult = {};
+          return functions["a" /* default */].pretry(function () {
+            _.each(ids, function (id) {
+              if (cache[key][id]) {
+                if (cache[key][id] != 'error') nresult[id] = cache[key][id];
+                delete loading[key][id];
+                delete waitLoading[id];
+              }
+            });
+
+            return _.toArray(waitLoading).length == 0;
+          }).then(function () {
+            return Promise.resolve(nresult);
+          });
         });
+      };
 
-        return _.toArray(waitLoading).length == 0;
-      }).then(function () {
-        return Promise.resolve(nresult);
+      return Promise.resolve({
+        id: idtoload,
+        handle: handleResults
       });
-    };
-
-    return {
-      id: idtoload,
-      handle: handleResults
-    };
+    });
   };
 
   var waitonline = function waitonline() {
@@ -69526,14 +69577,14 @@ var api_ApiWrapper = function ApiWrapper(core) {
     return core.waitonline();
   };
 
-  var crequest = function crequest(ids, key, rkey, reload) {
-    var sh = scasheAct(ids, key, rkey, reload);
+  var crequest = function crequest(ids, key, rkey, reload, storageparameters) {
+    return scasheAct(ids, key, rkey, reload, storageparameters).then(function (sh) {
+      if (!sh.id.length) {
+        return sh.handle([]);
+      }
 
-    if (!sh.id.length) {
-      return sh.handle([]);
-    }
-
-    return Promise.reject(sh);
+      return Promise.reject(sh);
+    });
   };
 
   var request = function request(data, to) {
@@ -69614,7 +69665,15 @@ var api_ApiWrapper = function ApiWrapper(core) {
       });
     },
     userInfo: function userInfo(addresses, reload) {
-      return crequest(addresses, 'pocketnet_userInfo', 'address', reload).catch(function (sh) {
+      return crequest(addresses, 'pocketnet_userInfo', 'address', reload, {
+        storage: 'userInfo',
+        time: 60 * 60 * 2
+      }).catch(function (sh) {
+        if (!sh || !sh.id) {
+          console.error(sh);
+          return Promise.reject(sh);
+        }
+
         var parameters = [sh.id, '1'];
         return self.pocketnet.common({
           parameters: parameters
@@ -75074,6 +75133,413 @@ module.exports.__inject__ = function (shadowRoot) {
 
 })));
 
+
+/***/ }),
+
+/***/ "6129":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("1da1");
+/* harmony import */ var _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__("a34a");
+/* harmony import */ var _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__("d9e2");
+/* harmony import */ var core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_2__);
+
+
+
+
+var ChatStorage = function ChatStorage(storageName, version, time) {
+  /** Set this flag to TRUE if debug logs needed */
+  var DebugFlag = false;
+  var DebugForceLocalStorage = false;
+
+  var debugLog = function debugLog() {};
+
+  if (DebugFlag) {
+    debugLog = console.log;
+  }
+  /** Time constants */
+
+
+  var SecondsInHour = 60 * 60;
+  var SecondsInDay = SecondsInHour * 24;
+  var SecondsInMonth = SecondsInDay * 30;
+  var cacheTime = time || SecondsInMonth;
+  /**
+   * Function generates UNIX timestamp
+   * floored to current hour.
+   *
+   * @return {number}
+   */
+
+  function getHourUnixtime() {
+    var dateNow = Math.floor(Date.now() / 1000);
+    var hourUnix = dateNow - dateNow % SecondsInHour;
+    return hourUnix;
+  }
+  /**
+   * Using IndexedDB initializer
+   * if it is supported.
+   */
+
+
+  function initIndexedDb() {
+    var db;
+    var openRequest = indexedDB.open(storageName, version);
+
+    openRequest.onupgradeneeded = function (e) {
+      var db = openRequest.result;
+      var isVersionChanged = e.oldVersion !== e.newVersion;
+      var didExistBefore = e.oldVersion === 0;
+      /**
+       * If PCryptoStorage version is changed,
+       * then ObjectStore could be removed.
+       */
+
+      if (isVersionChanged && !didExistBefore) {
+        if (!db.objectStoreNames.contains('items')) {
+          db.deleteObjectStore('items');
+        }
+      }
+      /**
+       * Here PCryptoStorage creates ObjectStore
+       * needed to function correctly.
+       */
+
+
+      if (!db.objectStoreNames.contains('items')) {
+        db.createObjectStore('items', {
+          keyPath: 'id'
+        });
+      }
+    };
+    /**
+     * Function removes items cached
+     * in IndexedDB 30 days ago
+     */
+
+
+    function clearOldItems() {
+      var timeFromCurrent = getHourUnixtime() - cacheTime;
+      var transaction = db.transaction('items', 'readwrite');
+      var items = transaction.objectStore('items');
+      var req = items.openCursor();
+
+      req.onsuccess = function (data) {
+        var cursor = data.target.result;
+
+        if (cursor) {
+          if (timeFromCurrent >= cursor.value.cachedAt) {
+            debugLog('PCryptoStorage CLEAR OUTDATED log', data);
+            cursor.delete();
+          }
+
+          cursor.continue();
+        }
+      };
+
+      req.onerror = function (data) {
+        debugLog('PCryptoStorage CLEAR OUTDATED error', data);
+      };
+    }
+    /**
+     * Function opens IDBDatabase transaction.
+     *
+     * @param {string} name - Name of IDBDatabase store
+     * @param {boolean} writeMode - Enable write mode
+     *
+     * @return {IDBTransaction}
+     */
+
+
+    function openTransaction(name) {
+      var writeMode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+      var transaction = db.transaction('items', 'readwrite');
+
+      transaction.onsuccess = function (data) {
+        debugLog('PCryptoStorage TRANSACTION finished', data);
+      };
+
+      transaction.onabort = function (data) {
+        debugLog('PCryptoStorage TRANSACTION abort', data.target.error);
+      };
+
+      transaction.onerror = function (data) {
+        debugLog('PCryptoStorage TRANSACTION error', data.target.error);
+      };
+
+      return transaction;
+    }
+
+    var instanceFunctions = {
+      clear: function clear(itemId) {
+        debugLog('PCryptoStorage clearing', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items', true);
+          var items = transaction.objectStore('items');
+          var req = items.delete(itemId);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage CLEAR log', data);
+            resolve(true);
+          };
+
+          req.onerror = function (data) {
+            debugLog('PCryptoStorage CLEAR error', data.target.error);
+            reject(data.target.error);
+          };
+        }
+
+        return new Promise(executor);
+      },
+      set: function set(itemId, message) {
+        debugLog('PCryptoStorage writing', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items', true);
+          var items = transaction.objectStore('items');
+          var unixtime = getHourUnixtime();
+          var item = {
+            id: itemId,
+            message: message,
+            cachedAt: unixtime
+          };
+          /**
+           * FIXME: It is not the best practice to use
+           *        here put() instead of add(), but it
+           *        solves vue.js repeating decryption
+           *        requests as it doesn't throw Error
+           *        on data update...
+           */
+
+          var req = items.put(item);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage SET log', data);
+            resolve(true);
+          };
+
+          req.onerror = function (data) {
+            debugLog('PCryptoStorage SET error', data.target.error);
+            reject(data.target.error);
+          };
+        }
+
+        return new Promise(executor);
+      },
+      get: function get(itemId) {
+        debugLog('PCryptoStorage reading', itemId);
+
+        function executor(resolve, reject) {
+          var transaction = openTransaction('items');
+          var items = transaction.objectStore('items');
+          var req = items.get(itemId);
+
+          req.onsuccess = function (data) {
+            debugLog('PCryptoStorage GET log', data, req.result);
+
+            if (!req.result) {
+              reject('Data does not exist');
+              return;
+            }
+
+            var foundMessage = ('message' in req.result);
+
+            if (!foundMessage) {
+              reject('Message property does not exist');
+              return;
+            }
+
+            resolve(req.result.message);
+          };
+
+          req.onerror = function (data) {
+            console.log('PCryptoStorage GET error', data);
+            reject(data.target.error);
+          };
+        }
+
+        return new Promise(executor);
+      }
+    };
+
+    function executor(resolve, reject) {
+      openRequest.onerror = function (err) {
+        debugLog('PCryptoStorage error occurred:', err);
+        reject('PCryptoStorage error initiating IndexedDB');
+      };
+
+      openRequest.onsuccess = function () {
+        db = openRequest.result;
+        clearOldItems();
+        resolve(instanceFunctions);
+      };
+    }
+
+    return new Promise(executor);
+  }
+  /**
+   * Using LocalStorage initializer
+   * if IndexedDB is not supported.
+   */
+
+
+  function initLocalStorage() {
+    /**
+     * Function removes items cached
+     * in LocalStorage 7 days ago
+     */
+    function clearOldItems() {
+      var timeFromCurrent = getHourUnixtime() - SecondsInDay * 7;
+      var k = Object.keys(localStorage);
+      var msgItems = k.filter(function (item) {
+        return item.includes(storageName);
+      });
+      msgItems.forEach(function (msgItem) {
+        var msg = JSON.parse(localStorage[msgItem]);
+        console.log(msg);
+
+        if (timeFromCurrent >= msg.cachedAt) {
+          console.log('PCryptoStorage CLEAR OUTDATED log', msg);
+          delete localStorage[msgItem];
+        }
+      });
+    }
+
+    var instanceFunctions = {
+      clear: function () {
+        var _clear = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee(itemId) {
+          var itemName, isItemSet, foundMessage;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee$(_context) {
+            while (1) {
+              switch (_context.prev = _context.next) {
+                case 0:
+                  debugLog('PCryptoStorage clearing localstorage', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  isItemSet = itemName in localStorage;
+
+                  if (isItemSet) {
+                    _context.next = 5;
+                    break;
+                  }
+
+                  throw Error('Data does not exist');
+
+                case 5:
+                  foundMessage = 'message' in localStorage[itemName];
+
+                  if (foundMessage) {
+                    _context.next = 8;
+                    break;
+                  }
+
+                  throw Error('Message property does not exist');
+
+                case 8:
+                  delete localStorage[itemName];
+                  return _context.abrupt("return", new Promise(executor));
+
+                case 10:
+                case "end":
+                  return _context.stop();
+              }
+            }
+          }, _callee);
+        }));
+
+        function clear(_x) {
+          return _clear.apply(this, arguments);
+        }
+
+        return clear;
+      }(),
+      set: function () {
+        var _set = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee2(itemId, message) {
+          var itemName, unixtime, item;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee2$(_context2) {
+            while (1) {
+              switch (_context2.prev = _context2.next) {
+                case 0:
+                  debugLog('PCryptoStorage writing localstorage', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  unixtime = getHourUnixtime();
+                  item = {
+                    message: message,
+                    cachedAt: unixtime
+                  };
+                  localStorage[itemName] = JSON.stringify(item);
+
+                case 5:
+                case "end":
+                  return _context2.stop();
+              }
+            }
+          }, _callee2);
+        }));
+
+        function set(_x2, _x3) {
+          return _set.apply(this, arguments);
+        }
+
+        return set;
+      }(),
+      get: function () {
+        var _get = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee3(itemId) {
+          var itemName, isItemSet;
+          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee3$(_context3) {
+            while (1) {
+              switch (_context3.prev = _context3.next) {
+                case 0:
+                  debugLog('PCryptoStorage reading', itemId);
+                  itemName = "".concat(storageName, "_").concat(itemId);
+                  isItemSet = itemName in localStorage;
+
+                  if (isItemSet) {
+                    _context3.next = 5;
+                    break;
+                  }
+
+                  throw Error('Data does not exist');
+
+                case 5:
+                  return _context3.abrupt("return", localStorage[itemName]);
+
+                case 6:
+                case "end":
+                  return _context3.stop();
+              }
+            }
+          }, _callee3);
+        }));
+
+        function get(_x4) {
+          return _get.apply(this, arguments);
+        }
+
+        return get;
+      }()
+    };
+    /** Clearing old items on init */
+
+    clearOldItems();
+    return instanceFunctions;
+  }
+  /**
+   * Is IndexedDB supported?
+   */
+
+
+  if (!window.indexedDB || DebugForceLocalStorage) {
+    debugLog('PCryptoStorage LOCALSTORAGE_FALLBACK');
+    return initLocalStorage();
+  }
+
+  return initIndexedDb();
+};
+
+/* harmony default export */ __webpack_exports__["a"] = (ChatStorage);
 
 /***/ }),
 
@@ -110165,19 +110631,21 @@ exports.f = DESCRIPTORS ? V8_PROTOTYPE_DEFINE_BUG ? function defineProperty(O, P
 /* WEBPACK VAR INJECTION */(function(Buffer) {/* harmony import */ var C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("1da1");
 /* harmony import */ var _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__("a34a");
 /* harmony import */ var _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__("d9e2");
-/* harmony import */ var core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var core_js_modules_es_typed_array_at_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__("907a");
-/* harmony import */ var core_js_modules_es_typed_array_at_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_at_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var core_js_modules_es_typed_array_at_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__("907a");
+/* harmony import */ var core_js_modules_es_typed_array_at_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_typed_array_at_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__("d9e2");
+/* harmony import */ var core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_error_cause_js__WEBPACK_IMPORTED_MODULE_3__);
 /* harmony import */ var _application_functions__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__("3139");
-/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("3db6");
-/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(miscreant__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var _chatstorage__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__("6129");
+/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__("3db6");
+/* harmony import */ var miscreant__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(miscreant__WEBPACK_IMPORTED_MODULE_6__);
 
 
 
 
 
 var _ = __webpack_require__("c46f");
+
 
 
 
@@ -110202,401 +110670,12 @@ var secp256k1CurveN = null;
  *    new releases of this object.
  */
 
-var PcryptoStorage = function PcryptoStorage(storageName, version) {
-  /** Set this flag to TRUE if debug logs needed */
-  var DebugFlag = false;
-  var DebugForceLocalStorage = false;
-
-  var debugLog = function debugLog() {};
-
-  if (DebugFlag) {
-    debugLog = console.log;
-  }
-  /** Time constants */
-
-
-  var SecondsInHour = 60 * 60;
-  var SecondsInDay = SecondsInHour * 24;
-  var SecondsInMonth = SecondsInDay * 30;
-  /**
-   * Function generates UNIX timestamp
-   * floored to current hour.
-   *
-   * @return {number}
-   */
-
-  function getHourUnixtime() {
-    var dateNow = Math.floor(Date.now() / 1000);
-    var hourUnix = dateNow - dateNow % SecondsInHour;
-    return hourUnix;
-  }
-  /**
-   * Using IndexedDB initializer
-   * if it is supported.
-   */
-
-
-  function initIndexedDb() {
-    var db;
-    var openRequest = indexedDB.open(storageName, version);
-
-    openRequest.onupgradeneeded = function (e) {
-      var db = openRequest.result;
-      var isVersionChanged = e.oldVersion !== e.newVersion;
-      var didExistBefore = e.oldVersion === 0;
-      /**
-       * If PCryptoStorage version is changed,
-       * then ObjectStore could be removed.
-       */
-
-      if (isVersionChanged && !didExistBefore) {
-        if (!db.objectStoreNames.contains('items')) {
-          db.deleteObjectStore('items');
-        }
-      }
-      /**
-       * Here PCryptoStorage creates ObjectStore
-       * needed to function correctly.
-       */
-
-
-      if (!db.objectStoreNames.contains('items')) {
-        db.createObjectStore('items', {
-          keyPath: 'id'
-        });
-      }
-    };
-    /**
-     * Function removes items cached
-     * in IndexedDB 30 days ago
-     */
-
-
-    function clearOldItems() {
-      var timeFromCurrent = getHourUnixtime() - SecondsInMonth;
-      var transaction = db.transaction('items', 'readwrite');
-      var items = transaction.objectStore('items');
-      var req = items.openCursor();
-
-      req.onsuccess = function (data) {
-        var cursor = data.target.result;
-
-        if (cursor) {
-          if (timeFromCurrent >= cursor.value.cachedAt) {
-            debugLog('PCryptoStorage CLEAR OUTDATED log', data);
-            cursor.delete();
-          }
-
-          cursor.continue();
-        }
-      };
-
-      req.onerror = function (data) {
-        debugLog('PCryptoStorage CLEAR OUTDATED error', data);
-      };
-    }
-    /**
-     * Function opens IDBDatabase transaction.
-     *
-     * @param {string} name - Name of IDBDatabase store
-     * @param {boolean} writeMode - Enable write mode
-     *
-     * @return {IDBTransaction}
-     */
-
-
-    function openTransaction(name) {
-      var writeMode = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
-      var transaction = db.transaction('items', 'readwrite');
-
-      transaction.onsuccess = function (data) {
-        debugLog('PCryptoStorage TRANSACTION finished', data);
-      };
-
-      transaction.onabort = function (data) {
-        debugLog('PCryptoStorage TRANSACTION abort', data.target.error);
-      };
-
-      transaction.onerror = function (data) {
-        debugLog('PCryptoStorage TRANSACTION error', data.target.error);
-      };
-
-      return transaction;
-    }
-
-    var instanceFunctions = {
-      clear: function clear(itemId) {
-        debugLog('PCryptoStorage clearing', itemId);
-
-        function executor(resolve, reject) {
-          var transaction = openTransaction('items', true);
-          var items = transaction.objectStore('items');
-          var req = items.delete(itemId);
-
-          req.onsuccess = function (data) {
-            debugLog('PCryptoStorage CLEAR log', data);
-            resolve(true);
-          };
-
-          req.onerror = function (data) {
-            debugLog('PCryptoStorage CLEAR error', data.target.error);
-            reject(data.target.error);
-          };
-        }
-
-        return new Promise(executor);
-      },
-      set: function set(itemId, message) {
-        debugLog('PCryptoStorage writing', itemId);
-
-        function executor(resolve, reject) {
-          var transaction = openTransaction('items', true);
-          var items = transaction.objectStore('items');
-          var unixtime = getHourUnixtime();
-          var item = {
-            id: itemId,
-            message: message,
-            cachedAt: unixtime
-          };
-          /**
-           * FIXME: It is not the best practice to use
-           *        here put() instead of add(), but it
-           *        solves vue.js repeating decryption
-           *        requests as it doesn't throw Error
-           *        on data update...
-           */
-
-          var req = items.put(item);
-
-          req.onsuccess = function (data) {
-            debugLog('PCryptoStorage SET log', data);
-            resolve(true);
-          };
-
-          req.onerror = function (data) {
-            debugLog('PCryptoStorage SET error', data.target.error);
-            reject(data.target.error);
-          };
-        }
-
-        return new Promise(executor);
-      },
-      get: function get(itemId) {
-        debugLog('PCryptoStorage reading', itemId);
-
-        function executor(resolve, reject) {
-          var transaction = openTransaction('items');
-          var items = transaction.objectStore('items');
-          var req = items.get(itemId);
-
-          req.onsuccess = function (data) {
-            debugLog('PCryptoStorage GET log', data, req.result);
-
-            if (!req.result) {
-              reject('Data does not exist');
-              return;
-            }
-
-            var foundMessage = ('message' in req.result);
-
-            if (!foundMessage) {
-              reject('Message property does not exist');
-              return;
-            }
-
-            resolve(req.result.message);
-          };
-
-          req.onerror = function (data) {
-            console.log('PCryptoStorage GET error', data);
-            reject(data.target.error);
-          };
-        }
-
-        return new Promise(executor);
-      }
-    };
-
-    function executor(resolve, reject) {
-      openRequest.onerror = function (err) {
-        debugLog('PCryptoStorage error occurred:', err);
-        reject('PCryptoStorage error initiating IndexedDB');
-      };
-
-      openRequest.onsuccess = function () {
-        db = openRequest.result;
-        clearOldItems();
-        resolve(instanceFunctions);
-      };
-    }
-
-    return new Promise(executor);
-  }
-  /**
-   * Using LocalStorage initializer
-   * if IndexedDB is not supported.
-   */
-
-
-  function initLocalStorage() {
-    /**
-     * Function removes items cached
-     * in LocalStorage 7 days ago
-     */
-    function clearOldItems() {
-      var timeFromCurrent = getHourUnixtime() - SecondsInDay * 7;
-      var k = Object.keys(localStorage);
-      var msgItems = k.filter(function (item) {
-        return item.includes(storageName);
-      });
-      msgItems.forEach(function (msgItem) {
-        var msg = JSON.parse(localStorage[msgItem]);
-        console.log(msg);
-
-        if (timeFromCurrent >= msg.cachedAt) {
-          console.log('PCryptoStorage CLEAR OUTDATED log', msg);
-          delete localStorage[msgItem];
-        }
-      });
-    }
-
-    var instanceFunctions = {
-      clear: function () {
-        var _clear = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee(itemId) {
-          var itemName, isItemSet, foundMessage;
-          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee$(_context) {
-            while (1) {
-              switch (_context.prev = _context.next) {
-                case 0:
-                  debugLog('PCryptoStorage clearing localstorage', itemId);
-                  itemName = "".concat(storageName, "_").concat(itemId);
-                  isItemSet = itemName in localStorage;
-
-                  if (isItemSet) {
-                    _context.next = 5;
-                    break;
-                  }
-
-                  throw Error('Data does not exist');
-
-                case 5:
-                  foundMessage = 'message' in localStorage[itemName];
-
-                  if (foundMessage) {
-                    _context.next = 8;
-                    break;
-                  }
-
-                  throw Error('Message property does not exist');
-
-                case 8:
-                  delete localStorage[itemName];
-                  return _context.abrupt("return", new Promise(executor));
-
-                case 10:
-                case "end":
-                  return _context.stop();
-              }
-            }
-          }, _callee);
-        }));
-
-        function clear(_x) {
-          return _clear.apply(this, arguments);
-        }
-
-        return clear;
-      }(),
-      set: function () {
-        var _set = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee2(itemId, message) {
-          var itemName, unixtime, item;
-          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee2$(_context2) {
-            while (1) {
-              switch (_context2.prev = _context2.next) {
-                case 0:
-                  debugLog('PCryptoStorage writing localstorage', itemId);
-                  itemName = "".concat(storageName, "_").concat(itemId);
-                  unixtime = getHourUnixtime();
-                  item = {
-                    message: message,
-                    cachedAt: unixtime
-                  };
-                  localStorage[itemName] = JSON.stringify(item);
-
-                case 5:
-                case "end":
-                  return _context2.stop();
-              }
-            }
-          }, _callee2);
-        }));
-
-        function set(_x2, _x3) {
-          return _set.apply(this, arguments);
-        }
-
-        return set;
-      }(),
-      get: function () {
-        var _get = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee3(itemId) {
-          var itemName, isItemSet;
-          return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee3$(_context3) {
-            while (1) {
-              switch (_context3.prev = _context3.next) {
-                case 0:
-                  debugLog('PCryptoStorage reading', itemId);
-                  itemName = "".concat(storageName, "_").concat(itemId);
-                  isItemSet = itemName in localStorage;
-
-                  if (isItemSet) {
-                    _context3.next = 5;
-                    break;
-                  }
-
-                  throw Error('Data does not exist');
-
-                case 5:
-                  return _context3.abrupt("return", localStorage[itemName]);
-
-                case 6:
-                case "end":
-                  return _context3.stop();
-              }
-            }
-          }, _callee3);
-        }));
-
-        function get(_x4) {
-          return _get.apply(this, arguments);
-        }
-
-        return get;
-      }()
-    };
-    /** Clearing old items on init */
-
-    clearOldItems();
-    return instanceFunctions;
-  }
-  /**
-   * Is IndexedDB supported?
-   */
-
-
-  if (!window.indexedDB || DebugForceLocalStorage) {
-    debugLog('PCryptoStorage LOCALSTORAGE_FALLBACK');
-    return initLocalStorage();
-  }
-
-  return initIndexedDb();
-};
-
 var PcryptoRoom = /*#__PURE__*/function () {
-  var _ref = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee16(pcrypto, chat, _ref2) {
+  var _ref = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee13(pcrypto, chat, _ref2) {
     var ls, lse, self, hashes, users, m, usersinfo, usershistory, pcryptoFile, lcachekey, ecachekey, cache, getusersinfo, getuserseventshistory, period, getusershistory, getusersinfobytime, getusersbytime, convert, eaac, eaa, decrypt, encrypt;
-    return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee16$(_context16) {
+    return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee13$(_context13) {
       while (1) {
-        switch (_context16.prev = _context16.next) {
+        switch (_context13.prev = _context13.next) {
           case 0:
             ls = _ref2.ls, lse = _ref2.lse;
             self = this;
@@ -110805,37 +110884,37 @@ var PcryptoRoom = /*#__PURE__*/function () {
                     keys: keysPrepared,
                     k: k
                   };
-                }).catch( /*#__PURE__*/Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee4() {
+                }).catch( /*#__PURE__*/Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee() {
                   var keysPrepared, itemId;
-                  return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee4$(_context4) {
+                  return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee$(_context) {
                     while (1) {
-                      switch (_context4.prev = _context4.next) {
+                      switch (_context.prev = _context.next) {
                         case 0:
                           keysPrepared = eaac.aeskeys(time, block);
 
                           if (!(self.preparedUsers(time).length > 1)) {
-                            _context4.next = 5;
+                            _context.next = 5;
                             break;
                           }
 
                           itemId = "".concat(lcachekey + pcrypto.user.userinfo.id, "-").concat(k);
-                          _context4.next = 5;
+                          _context.next = 5;
                           return ls.set(itemId, convert.aeskeys.inp(keysPrepared)).catch(function () {
                             console.error('Error writing item on LS.SET');
                           });
 
                         case 5:
-                          return _context4.abrupt("return", {
+                          return _context.abrupt("return", {
                             keys: keysPrepared,
                             k: k
                           });
 
                         case 6:
                         case "end":
-                          return _context4.stop();
+                          return _context.stop();
                       }
                     }
-                  }, _callee4);
+                  }, _callee);
                 })));
               },
               aeskeys: function aeskeys(time, block) {
@@ -110939,52 +111018,52 @@ var PcryptoRoom = /*#__PURE__*/function () {
             };
 
             self.decrypt = /*#__PURE__*/function () {
-              var _ref4 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee5(userid, _ref5, time, block) {
+              var _ref4 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee2(userid, _ref5, time, block) {
                 var encrypted, nonce, _yield$eaac$aeskeysls, keys, k, error;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee5$(_context5) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee2$(_context2) {
                   while (1) {
-                    switch (_context5.prev = _context5.next) {
+                    switch (_context2.prev = _context2.next) {
                       case 0:
                         encrypted = _ref5.encrypted, nonce = _ref5.nonce;
-                        _context5.next = 3;
+                        _context2.next = 3;
                         return eaac.aeskeysls(time, block);
 
                       case 3:
-                        _yield$eaac$aeskeysls = _context5.sent;
+                        _yield$eaac$aeskeysls = _context2.sent;
                         keys = _yield$eaac$aeskeysls.keys;
                         k = _yield$eaac$aeskeysls.k;
                         error = null;
 
                         if (!keys[userid]) {
-                          _context5.next = 19;
+                          _context2.next = 19;
                           break;
                         }
 
-                        _context5.prev = 8;
-                        _context5.next = 11;
+                        _context2.prev = 8;
+                        _context2.next = 11;
                         return decrypt(keys[userid], {
                           encrypted: encrypted,
                           nonce: nonce
                         });
 
                       case 11:
-                        return _context5.abrupt("return", _context5.sent);
+                        return _context2.abrupt("return", _context2.sent);
 
                       case 14:
-                        _context5.prev = 14;
-                        _context5.t0 = _context5["catch"](8);
-                        error = _context5.t0;
+                        _context2.prev = 14;
+                        _context2.t0 = _context2["catch"](8);
+                        error = _context2.t0;
 
                       case 17:
-                        _context5.next = 20;
+                        _context2.next = 20;
                         break;
 
                       case 19:
                         error = 'emptykey';
 
                       case 20:
-                        _context5.next = 22;
+                        _context2.next = 22;
                         return ls.clear("".concat(lcachekey + pcrypto.user.userinfo.id, "-").concat(k)).catch(function (err) {
                           console.error('Error clearing item on LS.CLEAR');
                         });
@@ -110994,68 +111073,68 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 23:
                       case "end":
-                        return _context5.stop();
+                        return _context2.stop();
                     }
                   }
-                }, _callee5, null, [[8, 14]]);
+                }, _callee2, null, [[8, 14]]);
               }));
 
-              return function (_x8, _x9, _x10, _x11) {
+              return function (_x4, _x5, _x6, _x7) {
                 return _ref4.apply(this, arguments);
               };
             }();
 
             self.encrypt = /*#__PURE__*/function () {
-              var _ref6 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee6(userid, text) {
+              var _ref6 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee3(userid, text) {
                 var _yield$eaac$aeskeysls2, keys;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee6$(_context6) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee3$(_context3) {
                   while (1) {
-                    switch (_context6.prev = _context6.next) {
+                    switch (_context3.prev = _context3.next) {
                       case 0:
-                        _context6.next = 2;
+                        _context3.next = 2;
                         return eaac.aeskeysls();
 
                       case 2:
-                        _yield$eaac$aeskeysls2 = _context6.sent;
+                        _yield$eaac$aeskeysls2 = _context3.sent;
                         keys = _yield$eaac$aeskeysls2.keys;
 
                         if (!keys[userid]) {
-                          _context6.next = 8;
+                          _context3.next = 8;
                           break;
                         }
 
-                        _context6.next = 7;
+                        _context3.next = 7;
                         return encrypt(text, keys[userid]);
 
                       case 7:
-                        return _context6.abrupt("return", _context6.sent);
+                        return _context3.abrupt("return", _context3.sent);
 
                       case 8:
                         throw new Error('emptykey');
 
                       case 9:
                       case "end":
-                        return _context6.stop();
+                        return _context3.stop();
                     }
                   }
-                }, _callee6);
+                }, _callee3);
               }));
 
-              return function (_x12, _x13) {
+              return function (_x8, _x9) {
                 return _ref6.apply(this, arguments);
               };
             }();
 
             self.decryptEvent = /*#__PURE__*/function () {
-              var _ref7 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee8(event) {
+              var _ref7 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee5(event) {
                 var dpromise;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee8$(_context8) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee5$(_context5) {
                   while (1) {
-                    switch (_context8.prev = _context8.next) {
+                    switch (_context5.prev = _context5.next) {
                       case 0:
                         if (pcrypto.user.userinfo) {
-                          _context8.next = 2;
+                          _context5.next = 2;
                           break;
                         }
 
@@ -111063,21 +111142,21 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 2:
                         if (!event.decrypting) {
-                          _context8.next = 4;
+                          _context5.next = 4;
                           break;
                         }
 
-                        return _context8.abrupt("return", event.decrypting);
+                        return _context5.abrupt("return", event.decrypting);
 
                       case 4:
                         dpromise = lse.get("".concat(ecachekey + pcrypto.user.userinfo.id, "-").concat(event.event_id)).then(function (stored) {
                           return stored;
                         }).catch( /*#__PURE__*/function () {
-                          var _ref8 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee7(err) {
+                          var _ref8 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee4(err) {
                             var sender, me, keyindex, bodyindex, body, time, block;
-                            return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee7$(_context7) {
+                            return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee4$(_context4) {
                               while (1) {
-                                switch (_context7.prev = _context7.next) {
+                                switch (_context4.prev = _context4.next) {
                                   case 0:
                                     sender = _application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"].getmatrixid(event.sender);
                                     me = pcrypto.user.userinfo.id;
@@ -111099,24 +111178,24 @@ var PcryptoRoom = /*#__PURE__*/function () {
                                     }
 
                                     if (body[bodyindex]) {
-                                      _context7.next = 8;
+                                      _context4.next = 8;
                                       break;
                                     }
 
                                     throw new Error('emptyforme');
 
                                   case 8:
-                                    return _context7.abrupt("return", self.decrypt(keyindex, body[bodyindex], time, block));
+                                    return _context4.abrupt("return", self.decrypt(keyindex, body[bodyindex], time, block));
 
                                   case 9:
                                   case "end":
-                                    return _context7.stop();
+                                    return _context4.stop();
                                 }
                               }
-                            }, _callee7);
+                            }, _callee4);
                           }));
 
-                          return function (_x15) {
+                          return function (_x11) {
                             return _ref8.apply(this, arguments);
                           };
                         }()).then(function (decrypted) {
@@ -111128,43 +111207,43 @@ var PcryptoRoom = /*#__PURE__*/function () {
                           delete event.decrypting;
                         });
                         event.decrypting = dpromise;
-                        return _context8.abrupt("return", dpromise);
+                        return _context5.abrupt("return", dpromise);
 
                       case 7:
                       case "end":
-                        return _context8.stop();
+                        return _context5.stop();
                     }
                   }
-                }, _callee8);
+                }, _callee5);
               }));
 
-              return function (_x14) {
+              return function (_x10) {
                 return _ref7.apply(this, arguments);
               };
             }();
 
             self.encryptFile = /*#__PURE__*/function () {
-              var _ref9 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee9(file, p) {
+              var _ref9 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee6(file, p) {
                 var secret, secrets, result;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee9$(_context9) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee6$(_context6) {
                   while (1) {
-                    switch (_context9.prev = _context9.next) {
+                    switch (_context6.prev = _context6.next) {
                       case 0:
-                        _context9.next = 2;
+                        _context6.next = 2;
                         return pcryptoFile.randomkey();
 
                       case 2:
-                        secret = _context9.sent;
-                        _context9.next = 5;
+                        secret = _context6.sent;
+                        _context6.next = 5;
                         return self.encryptKey(secret);
 
                       case 5:
-                        secrets = _context9.sent;
+                        secrets = _context6.sent;
                         result = {
                           file: null,
                           secrets: secrets
                         };
-                        return _context9.abrupt("return", pcryptoFile.encryptFile(file, secret, p).then(function (file) {
+                        return _context6.abrupt("return", pcryptoFile.encryptFile(file, secret, p).then(function (file) {
                           result.file = file;
                           return Promise.resolve(result);
                         }).catch(function (e) {
@@ -111174,46 +111253,46 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 8:
                       case "end":
-                        return _context9.stop();
+                        return _context6.stop();
                     }
                   }
-                }, _callee9);
+                }, _callee6);
               }));
 
-              return function (_x16, _x17) {
+              return function (_x12, _x13) {
                 return _ref9.apply(this, arguments);
               };
             }();
 
             self.decryptFile = /*#__PURE__*/function () {
-              var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee10(file, secret, p) {
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee10$(_context10) {
+              var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee7(file, secret, p) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee7$(_context7) {
                   while (1) {
-                    switch (_context10.prev = _context10.next) {
+                    switch (_context7.prev = _context7.next) {
                       case 0:
-                        return _context10.abrupt("return", pcryptoFile.decryptFile(file, secret, p).then(function (file) {
+                        return _context7.abrupt("return", pcryptoFile.decryptFile(file, secret, p).then(function (file) {
                           return Promise.resolve(file);
                         }));
 
                       case 1:
                       case "end":
-                        return _context10.stop();
+                        return _context7.stop();
                     }
                   }
-                }, _callee10);
+                }, _callee7);
               }));
 
-              return function (_x18, _x19, _x20) {
+              return function (_x14, _x15, _x16) {
                 return _ref10.apply(this, arguments);
               };
             }();
 
             self.encryptKey = /*#__PURE__*/function () {
-              var _ref11 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee11(key) {
+              var _ref11 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee8(key) {
                 var users, encrypted, i, user;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee11$(_context11) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee8$(_context8) {
                   while (1) {
-                    switch (_context11.prev = _context11.next) {
+                    switch (_context8.prev = _context8.next) {
                       case 0:
                         users = self.preparedUsers();
                         encrypted = {
@@ -111224,54 +111303,54 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 3:
                         if (!(i < users.length)) {
-                          _context11.next = 12;
+                          _context8.next = 12;
                           break;
                         }
 
                         user = users[i];
 
                         if (!(user.id != pcrypto.user.userinfo.id || users.length <= 1)) {
-                          _context11.next = 9;
+                          _context8.next = 9;
                           break;
                         }
 
-                        _context11.next = 8;
+                        _context8.next = 8;
                         return self.encrypt(user.id, key);
 
                       case 8:
-                        encrypted.keys[user.id] = _context11.sent;
+                        encrypted.keys[user.id] = _context8.sent;
 
                       case 9:
                         i++;
-                        _context11.next = 3;
+                        _context8.next = 3;
                         break;
 
                       case 12:
                         encrypted.keys = _application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"].Base64.encode(JSON.stringify(encrypted.keys));
-                        return _context11.abrupt("return", encrypted);
+                        return _context8.abrupt("return", encrypted);
 
                       case 14:
                       case "end":
-                        return _context11.stop();
+                        return _context8.stop();
                     }
                   }
-                }, _callee11);
+                }, _callee8);
               }));
 
-              return function (_x21) {
+              return function (_x17) {
                 return _ref11.apply(this, arguments);
               };
             }();
 
             self.decryptKey = /*#__PURE__*/function () {
-              var _ref12 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee12(event) {
+              var _ref12 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee9(event) {
                 var secrets, block, sender, me, keyindex, bodyindex, body, time, decryptedKey;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee12$(_context12) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee9$(_context9) {
                   while (1) {
-                    switch (_context12.prev = _context12.next) {
+                    switch (_context9.prev = _context9.next) {
                       case 0:
                         if (pcrypto.user.userinfo) {
-                          _context12.next = 2;
+                          _context9.next = 2;
                           break;
                         }
 
@@ -111282,7 +111361,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                         block = _application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"].deep(event, 'content.info.secrets.block') || _application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"].deep(event, 'content.pbody.secrets.block');
 
                         if (secrets) {
-                          _context12.next = 6;
+                          _context9.next = 6;
                           break;
                         }
 
@@ -111290,7 +111369,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 6:
                         if (block) {
-                          _context12.next = 8;
+                          _context9.next = 8;
                           break;
                         }
 
@@ -111317,39 +111396,39 @@ var PcryptoRoom = /*#__PURE__*/function () {
                         }
 
                         if (body[bodyindex]) {
-                          _context12.next = 16;
+                          _context9.next = 16;
                           break;
                         }
 
                         throw new Error('emptyforme');
 
                       case 16:
-                        _context12.next = 18;
+                        _context9.next = 18;
                         return self.decrypt(keyindex, body[bodyindex], time, block);
 
                       case 18:
-                        decryptedKey = _context12.sent;
-                        return _context12.abrupt("return", decryptedKey);
+                        decryptedKey = _context9.sent;
+                        return _context9.abrupt("return", decryptedKey);
 
                       case 20:
                       case "end":
-                        return _context12.stop();
+                        return _context9.stop();
                     }
                   }
-                }, _callee12);
+                }, _callee9);
               }));
 
-              return function (_x22) {
+              return function (_x18) {
                 return _ref12.apply(this, arguments);
               };
             }();
 
             self.encryptEvent = /*#__PURE__*/function () {
-              var _ref13 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee13(text) {
+              var _ref13 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee10(text) {
                 var users, encryptedEvent, i, user;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee13$(_context13) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee10$(_context10) {
                   while (1) {
-                    switch (_context13.prev = _context13.next) {
+                    switch (_context10.prev = _context10.next) {
                       case 0:
                         users = self.preparedUsers();
                         encryptedEvent = {
@@ -111362,136 +111441,136 @@ var PcryptoRoom = /*#__PURE__*/function () {
 
                       case 3:
                         if (!(i < users.length)) {
-                          _context13.next = 12;
+                          _context10.next = 12;
                           break;
                         }
 
                         user = users[i];
 
                         if (!(user.id != pcrypto.user.userinfo.id || users.length <= 1)) {
-                          _context13.next = 9;
+                          _context10.next = 9;
                           break;
                         }
 
-                        _context13.next = 8;
+                        _context10.next = 8;
                         return self.encrypt(user.id, text);
 
                       case 8:
-                        encryptedEvent.body[user.id] = _context13.sent;
+                        encryptedEvent.body[user.id] = _context10.sent;
 
                       case 9:
                         i++;
-                        _context13.next = 3;
+                        _context10.next = 3;
                         break;
 
                       case 12:
                         encryptedEvent.body = _application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"].Base64.encode(JSON.stringify(encryptedEvent.body));
-                        return _context13.abrupt("return", encryptedEvent);
+                        return _context10.abrupt("return", encryptedEvent);
 
                       case 14:
                       case "end":
-                        return _context13.stop();
+                        return _context10.stop();
                     }
                   }
-                }, _callee13);
+                }, _callee10);
               }));
 
-              return function (_x23) {
+              return function (_x19) {
                 return _ref13.apply(this, arguments);
               };
             }();
 
             decrypt = /*#__PURE__*/function () {
-              var _ref14 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee14(keyData, _ref15) {
+              var _ref14 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee11(keyData, _ref15) {
                 var encrypted, nonce, key, _encrypted, _nonce, k, decrypted;
 
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee14$(_context14) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee11$(_context11) {
                   while (1) {
-                    switch (_context14.prev = _context14.next) {
+                    switch (_context11.prev = _context11.next) {
                       case 0:
                         encrypted = _ref15.encrypted, nonce = _ref15.nonce;
-                        _context14.next = 3;
-                        return miscreant__WEBPACK_IMPORTED_MODULE_5__["SIV"].importKey(keyData, "AES-SIV");
+                        _context11.next = 3;
+                        return miscreant__WEBPACK_IMPORTED_MODULE_6__["SIV"].importKey(keyData, "AES-SIV");
 
                       case 3:
-                        key = _context14.sent;
+                        key = _context11.sent;
                         _encrypted = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"]._base64ToArrayBuffer(encrypted));
                         _nonce = new Uint8Array(_application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"]._base64ToArrayBuffer(nonce));
-                        _context14.next = 8;
+                        _context11.next = 8;
                         return key.open(_encrypted, _nonce);
 
                       case 8:
-                        k = _context14.sent;
-                        _context14.next = 11;
+                        k = _context11.sent;
+                        _context11.next = 11;
                         return new TextDecoder().decode(k);
 
                       case 11:
-                        decrypted = _context14.sent;
-                        return _context14.abrupt("return", decrypted);
+                        decrypted = _context11.sent;
+                        return _context11.abrupt("return", decrypted);
 
                       case 13:
                       case "end":
-                        return _context14.stop();
+                        return _context11.stop();
                     }
                   }
-                }, _callee14);
+                }, _callee11);
               }));
 
-              return function decrypt(_x24, _x25) {
+              return function decrypt(_x20, _x21) {
                 return _ref14.apply(this, arguments);
               };
             }();
 
             encrypt = /*#__PURE__*/function () {
-              var _ref16 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee15(text, keyData) {
+              var _ref16 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee12(text, keyData) {
                 var key, plaintext, nonce, ciphertext, encrypted;
-                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee15$(_context15) {
+                return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee12$(_context12) {
                   while (1) {
-                    switch (_context15.prev = _context15.next) {
+                    switch (_context12.prev = _context12.next) {
                       case 0:
-                        _context15.next = 2;
-                        return miscreant__WEBPACK_IMPORTED_MODULE_5__["SIV"].importKey(keyData, "AES-SIV");
+                        _context12.next = 2;
+                        return miscreant__WEBPACK_IMPORTED_MODULE_6__["SIV"].importKey(keyData, "AES-SIV");
 
                       case 2:
-                        key = _context15.sent;
+                        key = _context12.sent;
                         plaintext = new Uint8Array(new TextEncoder().encode(text));
                         nonce = new Uint8Array(32);
                         window.crypto.getRandomValues(nonce);
-                        _context15.next = 8;
+                        _context12.next = 8;
                         return key.seal(plaintext, nonce);
 
                       case 8:
-                        ciphertext = _context15.sent;
+                        ciphertext = _context12.sent;
                         encrypted = {
                           encrypted: _application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"]._arrayBufferToBase64(ciphertext.buffer),
                           nonce: _application_functions__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"]._arrayBufferToBase64(nonce.buffer)
                         };
-                        return _context15.abrupt("return", encrypted);
+                        return _context12.abrupt("return", encrypted);
 
                       case 11:
                       case "end":
-                        return _context15.stop();
+                        return _context12.stop();
                     }
                   }
-                }, _callee15);
+                }, _callee12);
               }));
 
-              return function encrypt(_x26, _x27) {
+              return function encrypt(_x22, _x23) {
                 return _ref16.apply(this, arguments);
               };
             }();
 
-            return _context16.abrupt("return", self);
+            return _context13.abrupt("return", self);
 
           case 40:
           case "end":
-            return _context16.stop();
+            return _context13.stop();
         }
       }
-    }, _callee16, this);
+    }, _callee13, this);
   }));
 
-  return function PcryptoRoom(_x5, _x6, _x7) {
+  return function PcryptoRoom(_x, _x2, _x3) {
     return _ref.apply(this, arguments);
   };
 }();
@@ -111653,40 +111732,40 @@ var Pcrypto = function Pcrypto(core, p) {
     return pretry(function () {
       return core.user.private && core.user.private.length == 12;
     }).then( /*#__PURE__*/function () {
-      var _ref17 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee17(r) {
+      var _ref17 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])( /*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.mark(function _callee14(r) {
         var room;
-        return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee17$(_context17) {
+        return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_1___default.a.wrap(function _callee14$(_context14) {
           while (1) {
-            switch (_context17.prev = _context17.next) {
+            switch (_context14.prev = _context14.next) {
               case 0:
                 if (!self.rooms[chat.roomId]) {
-                  _context17.next = 2;
+                  _context14.next = 2;
                   break;
                 }
 
-                return _context17.abrupt("return", self.rooms[chat.roomId].prepare());
+                return _context14.abrupt("return", self.rooms[chat.roomId].prepare());
 
               case 2:
-                _context17.next = 4;
+                _context14.next = 4;
                 return new PcryptoRoom(self, chat, {
                   ls: ls,
                   lse: lse
                 });
 
               case 4:
-                room = _context17.sent;
+                room = _context14.sent;
                 self.rooms[chat.roomId] = room;
-                return _context17.abrupt("return", room.prepare());
+                return _context14.abrupt("return", room.prepare());
 
               case 7:
               case "end":
-                return _context17.stop();
+                return _context14.stop();
             }
           }
-        }, _callee17);
+        }, _callee14);
       }));
 
-      return function (_x28) {
+      return function (_x24) {
         return _ref17.apply(this, arguments);
       };
     }());
@@ -111730,7 +111809,7 @@ var Pcrypto = function Pcrypto(core, p) {
   };
 
   self.prepare = function () {
-    return Promise.all([PcryptoStorage('messages', 1), PcryptoStorage('events', 1)]).then(function (r) {
+    return Promise.all([Object(_chatstorage__WEBPACK_IMPORTED_MODULE_5__[/* default */ "a"])('messages', 1), Object(_chatstorage__WEBPACK_IMPORTED_MODULE_5__[/* default */ "a"])('events', 1)]).then(function (r) {
       ls = r[0];
       lse = r[1];
       return Promise.resolve();
