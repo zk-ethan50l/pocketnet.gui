@@ -69651,7 +69651,7 @@ var api_ApiWrapper = function ApiWrapper(core) {
     userInfo: function userInfo(addresses, reload) {
       return crequest(addresses, 'pocketnet_userInfo', 'address', reload, {
         storage: 'userInfo',
-        time: 60 * 60 * 2
+        time: 60 * 60 * 24
       }).catch(function (sh) {
         if (!sh || !sh.id) {
           console.error(sh);
