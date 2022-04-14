@@ -57753,8 +57753,6 @@ var store_store = new vuex_esm["a" /* default */].Store({
           timeline: timeline
         });
       });
-
-      console.log('state.events', state.events);
     },
     SET_TYPING_TO_STORE: function SET_TYPING_TO_STORE(state, data) {
       state.typing[data.room] || (state.typing[data.room] = {});
@@ -75270,7 +75268,6 @@ var ChatStorage = function ChatStorage(storageName, version, time) {
             });
           }
 
-          console.log('memorystorage', storageName);
           resolve();
         };
 
@@ -75433,7 +75430,6 @@ var ChatStorage = function ChatStorage(storageName, version, time) {
           };
 
           req.onerror = function (data) {
-            console.log('PCryptoStorage GET error', data);
             reject(data.target.error);
           };
         }
@@ -75481,7 +75477,6 @@ var ChatStorage = function ChatStorage(storageName, version, time) {
         var msg = JSON.parse(localStorage[msgItem]);
 
         if (timeFromCurrent >= msg.cachedAt) {
-          console.log('PCryptoStorage CLEAR OUTDATED log', msg);
           delete localStorage[msgItem];
         }
       });
@@ -111318,7 +111313,6 @@ var PcryptoRoom = /*#__PURE__*/function () {
                                     throw new Error('emptyforme');
 
                                   case 8:
-                                    console.log('decrypt event');
                                     return _context4.abrupt("return", self.decrypt(keyindex, body[bodyindex], time, block).then(function (decrypted) {
                                       var data = {
                                         body: decrypted,
@@ -111328,7 +111322,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                                       return data;
                                     }));
 
-                                  case 10:
+                                  case 9:
                                   case "end":
                                     return _context4.stop();
                                 }
@@ -111748,7 +111742,6 @@ var PcryptoFile = function PcryptoFile() {
     return new Promise(function (resolve) {
       var array = new Uint32Array(24);
       var token = window.crypto.getRandomValues(array).toString('hex');
-      console.log('token', token);
       resolve(token);
       /*ncrypto.randomBytes(24, function(err, buffer) {
           var token = buffer.toString('hex');
@@ -111946,7 +111939,6 @@ var Pcrypto = function Pcrypto(core, p) {
 
   self.prepare = function () {
     return Promise.all([Object(_chatstorage__WEBPACK_IMPORTED_MODULE_5__[/* default */ "a"])('messages', 1), Object(_chatstorage__WEBPACK_IMPORTED_MODULE_5__[/* default */ "a"])('events', 1)]).then(function (r) {
-      console.log("PRC", r);
       ls = r[0];
       lse = r[1];
       return Promise.resolve();
