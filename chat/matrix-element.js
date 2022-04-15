@@ -62005,7 +62005,6 @@ var simpleMenu_component = Object(componentNormalizer["a" /* default */])(
     menuItemClick: function menuItemClick(item) {
       if (this.menu) {
         this.last = this.menu;
-        console.log(item);
         this.menu.handler(item, this.menu.item, {
           hidePopup: this.hidePopup,
           showPopup: this.showPopup
@@ -70790,15 +70789,12 @@ var dropdownMenuvue_type_template_id_e4f39dca_scoped_true_staticRenderFns = []
     },
     onClickHandler: function onClickHandler() {
       this.menuIsVisible = !this.menuIsVisible;
-      console.log("showPopuphidePopup");
     },
     hidePopup: function hidePopup() {
       this.menuIsVisible = false;
-      console.log("hidePopup");
     },
     showPopup: function showPopup() {
       this.menuIsVisible = true;
-      console.log("showPopup");
     }
   }
 });
@@ -70969,8 +70965,7 @@ var maincontentvue_type_template_id_25bc2816_scoped_true_staticRenderFns = [func
     mouseleave: function mouseleave() {
       if (this.$store.state.autohide) {
         this.$store.commit('active', false);
-      } // console.log("MEOW")
-
+      }
 
       this.$store.commit('blockactive', {
         value: false,
@@ -161509,7 +161504,7 @@ module.exports = {
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, ".userpic[data-v-616ddbc0]{width:100%;border-radius:50%;background:rgb(var(--background-main));line-height:44px;text-align:center;font-size:.8em;color:rgb(var(--color-bg-ac-2));position:relative}.userpic[data-v-616ddbc0] .bgimage{width:100%;height:100%;border-radius:50%}.userpic .userpicSquareWrapper[data-v-616ddbc0]{padding-top:100%;position:relative}.userpic .userpicSquareInnerWrapper[data-v-616ddbc0]{position:absolute;left:0;right:0;top:0;bottom:0}.icon[data-v-616ddbc0]{position:absolute;right:70%;top:70%;font-size:1em;width:20px;height:20px;line-height:20px;background:transparent;border-radius:20px;color:rgb(var(--color-txt-gray));opacity:.8;z-index:3}.icon.active[data-v-616ddbc0]{color:rgb(var(--color-txt-ac))}.charAvatar[data-v-616ddbc0]{text-transform:uppercase}.charAvatar[data-v-616ddbc0],.statusIcon[data-v-616ddbc0]{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;text-align:center;z-index:2;font-size:1.5em;opacity:.7}.charAvatar i[data-v-616ddbc0],.charAvatar span[data-v-616ddbc0],.statusIcon i[data-v-616ddbc0],.statusIcon span[data-v-616ddbc0]{flex-grow:1;color:rgb(var(--text-on-bg-ac-color))}.invite[data-v-616ddbc0]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(var(--color-txt-ac-1),.7);border-radius:50%}.invite i[data-v-616ddbc0]{display:flex;height:100%;justify-content:center;align-items:center}.ban[data-v-616ddbc0]:after,.blocked[data-v-616ddbc0]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgb(var(--neutral-grad-2))!important;opacity:.7;border-radius:50%}", ""]);
+exports.push([module.i, ".userpic[data-v-616ddbc0]{width:100%;border-radius:50%;background:rgb(var(--neutral-grad-1));line-height:44px;text-align:center;font-size:.8em;color:rgb(var(--neutral-grad-2));position:relative}.userpic[data-v-616ddbc0] .bgimage{width:100%;height:100%;border-radius:50%}.userpic .userpicSquareWrapper[data-v-616ddbc0]{padding-top:100%;position:relative}.userpic .userpicSquareInnerWrapper[data-v-616ddbc0]{position:absolute;left:0;right:0;top:0;bottom:0}.icon[data-v-616ddbc0]{position:absolute;right:70%;top:70%;font-size:1em;width:20px;height:20px;line-height:20px;background:transparent;border-radius:20px;color:rgb(var(--color-txt-gray));opacity:.8;z-index:3}.icon.active[data-v-616ddbc0]{color:rgb(var(--color-txt-ac))}.charAvatar[data-v-616ddbc0]{text-transform:uppercase}.charAvatar[data-v-616ddbc0],.statusIcon[data-v-616ddbc0]{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;text-align:center;z-index:2;font-size:1.5em;opacity:.7}.charAvatar i[data-v-616ddbc0],.charAvatar span[data-v-616ddbc0],.statusIcon i[data-v-616ddbc0],.statusIcon span[data-v-616ddbc0]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.invite[data-v-616ddbc0]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(var(--color-txt-ac-1),.7);border-radius:50%}.invite i[data-v-616ddbc0]{display:flex;height:100%;justify-content:center;align-items:center}.ban[data-v-616ddbc0]:after,.blocked[data-v-616ddbc0]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgb(var(--neutral-grad-2))!important;opacity:.7;border-radius:50%}", ""]);
 // Exports
 module.exports = exports;
 
