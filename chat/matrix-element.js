@@ -69267,7 +69267,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
         position = 'top-left';
       }
 
-      console.log("HH@");
       this.core.vm.$message({
         event: info.event,
         title: info.title,
@@ -69373,7 +69372,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
       var _this2 = this;
 
       var state = this.core.vm.$store.state;
-      console.log('here');
       if (this.showed[event.event.event_id]) return;
       this.addshowed(event.event.event_id);
       var external = functions["a" /* default */].deep(this, 'core.external.clbks.NOTIFICATION') || {};
@@ -69387,7 +69385,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
       if (functions["a" /* default */].deep(event, 'event.content.msgtype') == 'm.encrypted') ctype = 'encrypted';
 
       var c = function c() {
-        console.log('encrypted!');
         var msg = {
           title: user.name,
           event: event,
@@ -69412,8 +69409,6 @@ var notifier_Notifier = /*#__PURE__*/function () {
         _this2.show(msg, '/chat?id=' + event.event.room_id);
       };
 
-      console.log('encrypted?');
-
       if (ctype == 'encrypted') {
         this.decrypt(event, chat).then(c);
       } else {
@@ -69430,21 +69425,13 @@ var notifier_Notifier = /*#__PURE__*/function () {
 
       var date = moment_default()(moment_default.a.utc(_event.event.origin_server_ts).toDate()).local().toDate();
       var iftime = functions["a" /* default */].date.addseconds(date, 10) > moment_default()().toDate();
-      console.log('iftime', iftime);
       if (!iftime) return;
       this.core.mtrx.isReaded(_event, true).then(function (r) {
-        console.log('r', r);
         if (r) return;
 
         if (!_this3.core.mtrx.me(_event.getSender()) && _event.getSender() && _event.getSender() !== _this3.core.mtrx.client.credentials.userId) {
-          console.log('next');
-
           _this3.core.user.usersInfo([functions["a" /* default */].getmatrixid(_event.getSender())]).then(function (info) {
-            console.log('message0');
-
             if (info && info[0]) {
-              console.log('message');
-
               _this3.message(_event, info[0], chat);
             }
           });
