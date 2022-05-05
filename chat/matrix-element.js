@@ -35310,11 +35310,13 @@ f.readFile = function (file) {
 };
 
 f.fetchLocal = function (url) {
+  console.log('fetchLocal', url);
   return new Promise(function (resolve, reject) {
     var xhr = new XMLHttpRequest();
 
     xhr.onload = function () {
       var type = xhr.getResponseHeader('content-type');
+      console.log('xhr', xhr);
       resolve({
         data: new Blob([xhr.response], {
           type: type,
@@ -35323,7 +35325,8 @@ f.fetchLocal = function (url) {
       }); // resolve()
     };
 
-    xhr.onerror = function () {
+    xhr.onerror = function (e) {
+      console.error(e);
       reject(new TypeError('Local request failed'));
     };
 
@@ -35333,12 +35336,13 @@ f.fetchLocal = function (url) {
   });
 };
 
-f.saveFileCordova = function (file, name, clbk) {
+f.saveFileCordova = function (file, name, clbk, todownloads) {
   var storageLocation = "";
 
   switch (device.platform) {
     case "Android":
-      storageLocation = 'file:///storage/emulated/0/';
+      storageLocation = 'file:///storage/emulated/0/'; //LocalFileSystem.PERSISTENT
+
       break;
 
     case "iOS":
@@ -35346,49 +35350,65 @@ f.saveFileCordova = function (file, name, clbk) {
       break;
   }
 
-  var blob = new Blob([file], {
-    type: file.type
-  });
-  window.resolveLocalFileSystemURL(storageLocation, function (fileSystem) {
+  var onsuccess = function onsuccess(fileSystem) {
     fileSystem.getDirectory('Download', {
-      create: true,
       exclusive: false
     }, function (directory) {
       directory.getFile(name, {
         create: true,
         exclusive: false
       }, function (entry) {
+        // After you save the file, you can access it with this URL
         var myFileUrl = entry.toURL();
         entry.createWriter(function (writer) {
           writer.onwriteend = function (evt) {
-            cordova.plugins.fileOpener2.open(myFileUrl, file.type, {
-              error: function error() {},
-              success: function success() {}
-            });
-            /*if (window.galleryRefresh){
-                window.galleryRefresh.refresh(myFileUrl, function (msg) {}, function (err) {})
-            }*/
+            //sitemessage("File " + name + " successfully downloaded");
+            if (window.galleryRefresh) {
+              window.galleryRefresh.refresh(myFileUrl, function (msg) {}, function (err) {});
+            }
 
-            if (clbk) clbk(myFileUrl);
+            if (clbk) clbk({
+              name: name,
+              url: myFileUrl
+            });
           };
 
+          writer.onerror = function (e) {
+            if (clbk) clbk(null, e);
+          }; // Write to the file
+
+
           writer.seek(0);
-          writer.write(blob);
+          writer.write(file);
         }, function (error) {
+          /*dialog({
+              html : "Error: Could not create file writer, " + error.code,
+              class : "one"
+          })*/
           if (clbk) clbk(null, error);
         });
       }, function (error) {
+        /*dialog({
+            html : "Error: Could not create file, " + error.code,
+            class : "one"
+        })*/
         if (clbk) clbk(null, error);
       });
-    }, function (error) {
-      if (clbk) clbk(null, error);
     });
-  }, function (evt) {
-    dialog({
-      html: "Error: Could not create file, " + evt.target.error.code,
-      class: "one"
-    });
-  });
+  };
+
+  var onerror = function onerror(evt) {
+    if (clbk) clbk(null, evt);
+  };
+
+  if (todownloads) {
+    window.requestFileSystem(LocalFileSystem.PERSISTENT, 0, function (fileSystem) {
+      console.log(fileSystem);
+      onsuccess(fileSystem.root);
+    }, onerror);
+  } else {
+    window.resolveLocalFileSystemURL(storageLocation, onsuccess, onerror);
+  }
 };
 
 f.isios = function () {
@@ -68602,7 +68622,8 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "download",
     value: function download(url) {
-      // Function to download the file
+      console.log('url', url); // Function to download the file
+
       var dlFile = function dlFile() {
         return functions["a" /* default */].fetchLocal(url).then(function (response) {
           // Update the storage before returning
@@ -68884,20 +68905,32 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       });
     }
   }, {
+    key: "sendFileBase64",
+    value: function sendFileBase64(chat, base64, meta, p) {
+      var _this11 = this;
+
+      if (!p) p = {};
+      var method = 'toFileFetch';
+      if (base64.indexOf('data:') > -1) method = 'toFile';
+      return functions["a" /* default */].Base64[method](base64).then(function (file) {
+        return _this11.sendFile(chat, file, meta, p);
+      });
+    }
+  }, {
     key: "sendImageBase64",
     value: function sendImageBase64(chat, base64, meta, p) {
-      var _this11 = this;
+      var _this12 = this;
 
       var method = 'toFileFetch';
       if (base64.indexOf('data:') > -1) method = 'toFile';
       return functions["a" /* default */].Base64[method](base64).then(function (file) {
-        return _this11.sendImage(chat, base64, file, meta, p);
+        return _this12.sendImage(chat, base64, file, meta, p);
       });
     }
   }, {
     key: "sendImage",
     value: function sendImage(chat, base64, file, meta) {
-      var _this12 = this;
+      var _this13 = this;
 
       var _ref3 = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : {},
           relation = _ref3.relation,
@@ -68920,13 +68953,13 @@ var mtrx_MTRX = /*#__PURE__*/function () {
 
         return Promise.resolve(file);
       }).then(function (file) {
-        var promise = _this12.core.mtrx.uploadContent(file);
+        var promise = _this13.core.mtrx.uploadContent(file);
 
         if (promise.abort) meta.abort = promise.abort;
         return promise;
       }).then(function (image) {
         if (meta.aborted) return Promise.reject('aborted');
-        return _this12.client.sendImageMessage(chat.roomId, image, info, 'Image');
+        return _this13.client.sendImageMessage(chat.roomId, image, info, 'Image');
       });
     }
   }, {
@@ -68996,7 +69029,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                         }
 
                         if (!e) resolve();else reject('unable');
-                      });
+                      }, true);
                     });
                   }
 
@@ -69077,7 +69110,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "shareInChat",
     value: function shareInChat(id, share) {
-      var _this13 = this;
+      var _this14 = this;
 
       var m_chat = this.client.getRoom(id); //// share.openwithItems []
       //// https://github.com/j3k0/cordova-plugin-openwith (item.type ---> resize)
@@ -69086,7 +69119,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         var promises = []; //// todo resize images.resize.fit
 
         mtrx_.each(share.images, function (base64) {
-          var promise = _this13.sendImageBase64(m_chat, base64, {}, {
+          var promise = _this14.sendImageBase64(m_chat, base64, {}, {
             from: share.from
           });
 
@@ -69094,19 +69127,20 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         });
 
         mtrx_.each(share.files, function (file) {
-          promises.push(_this13.sendFile(m_chat, file, {}, {
+          console.log('file', file);
+          promises.push(_this14.sendFileBase64(m_chat, file, {
             from: share.from
           }));
         });
 
         mtrx_.each(share.urls, function (url) {
-          promises.push(_this13.sendtext(m_chat, url, {
+          promises.push(_this14.sendtext(m_chat, url, {
             from: share.from
           }));
         });
 
         mtrx_.each(share.messages, function (text) {
-          promises.push(_this13.sendtext(m_chat, text, {
+          promises.push(_this14.sendtext(m_chat, text, {
             from: share.from
           }));
         });
@@ -69191,10 +69225,10 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "anotherChatUsers",
     value: function anotherChatUsers(roomId) {
-      var _this14 = this;
+      var _this15 = this;
 
       return mtrx_.filter(this.chatUsers(roomId), function (user) {
-        return user.userId != _this14.core.user.userinfo.id;
+        return user.userId != _this15.core.user.userinfo.id;
       });
     }
   }]);
@@ -77230,11 +77264,15 @@ var moment_default = /*#__PURE__*/__webpack_require__.n(moment);
         click: "reply",
         title: this.$i18n.t("button.reply"),
         icon: "fas fa-reply"
-      }, {
-        click: "share",
-        title: this.$i18n.t("button.share"),
-        icon: "fas fa-share-alt"
       }];
+
+      if (!this.file) {
+        menu.push({
+          click: "share",
+          title: this.$i18n.t("button.share"),
+          icon: "fas fa-share-alt"
+        });
+      }
 
       if (this.my) {
         menu.push({
@@ -109955,6 +109993,7 @@ var index_all = __webpack_require__("c46f");
             message: "",
             manual: true
           });
+          console.log('_share', _share);
           this.core.mtrx.shareInChat(chat.roomId, _share).then(function (r) {
             _this3.$store.commit('icon', {
               icon: 'success',
@@ -109963,6 +110002,8 @@ var index_all = __webpack_require__("c46f");
 
             _this3.$router.push(_share.route || 'chat?id=' + chat.roomId);
           }).catch(function (e) {
+            console.error(e);
+
             _this3.$store.commit('icon', {
               icon: 'error',
               message: ""
