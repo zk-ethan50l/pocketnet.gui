@@ -11691,7 +11691,7 @@ const createAudioWorkletNodeConstructor = (addUnrenderedAudioWorkletNode, audioN
 };
 //# sourceMappingURL=audio-worklet-node-constructor.js.map
 // CONCATENATED MODULE: ./node_modules/standardized-audio-context/build/es2019/helpers/copy-from-channel.js
-function copyFromChannel(audioBuffer, 
+function copyFromChannel(audioBuffer,
 // @todo There is currently no way to define something like { [ key: number | string ]: Float32Array }
 parent, key, channelNumber, bufferOffset) {
     if (typeof audioBuffer.copyFromChannel === 'function') {
@@ -11889,7 +11889,7 @@ const createAudioWorkletNodeRendererFactory = (connectAudioParam, connectMultipl
                     const numberOfParameters = processorConstructor.parameterDescriptors === undefined ? 0 : processorConstructor.parameterDescriptors.length;
                     const numberOfChannels = numberOfInputChannels + numberOfParameters;
                     const renderBuffer = async () => {
-                        const partialOfflineAudioContext = new nativeOfflineAudioContextConstructor(numberOfChannels, 
+                        const partialOfflineAudioContext = new nativeOfflineAudioContextConstructor(numberOfChannels,
                         // Ceil the length to the next full render quantum.
                         // Bug #17: Safari does not yet expose the length.
                         Math.ceil(proxy.context.length / 128) * 128, nativeOfflineAudioContext.sampleRate);
@@ -11969,14 +11969,14 @@ const createAudioWorkletNodeRendererFactory = (connectAudioParam, connectMultipl
             }
             if (!nativeAudioWorkletNodeIsOwnedByContext) {
                 for (const [nm, audioParam] of proxy.parameters.entries()) {
-                    await renderAutomation(nativeOfflineAudioContext, audioParam, 
+                    await renderAutomation(nativeOfflineAudioContext, audioParam,
                     // @todo The definition that TypeScript uses of the AudioParamMap is lacking many methods.
                     nativeAudioWorkletNode.parameters.get(nm));
                 }
             }
             else {
                 for (const [nm, audioParam] of proxy.parameters.entries()) {
-                    await connectAudioParam(nativeOfflineAudioContext, audioParam, 
+                    await connectAudioParam(nativeOfflineAudioContext, audioParam,
                     // @todo The definition that TypeScript uses of the AudioParamMap is lacking many methods.
                     nativeAudioWorkletNode.parameters.get(nm));
                 }
@@ -13456,7 +13456,7 @@ const createIIRFilterNodeRendererFactory = (createNativeAudioBufferSourceNode, g
                     }
                     const partialOfflineAudioContext = new nativeOfflineAudioContextConstructor(
                     // Bug #47: The AudioDestinationNode in Safari gets not initialized correctly.
-                    proxy.context.destination.channelCount, 
+                    proxy.context.destination.channelCount,
                     // Bug #17: Safari does not yet expose the length.
                     proxy.context.length, nativeOfflineAudioContext.sampleRate);
                     filteredBufferPromise = (async () => {
@@ -14535,7 +14535,7 @@ const createNativeAudioWorkletNodeFakerFactory = (connectMultipleOutputs, create
             numberOfInputs: Math.max(1, numberOfInputChannels + numberOfParameters)
         });
         const bufferSize = computeBufferSize(baseLatency, nativeContext.sampleRate);
-        const scriptProcessorNode = createNativeScriptProcessorNode(nativeContext, bufferSize, numberOfInputChannels + numberOfParameters, 
+        const scriptProcessorNode = createNativeScriptProcessorNode(nativeContext, bufferSize, numberOfInputChannels + numberOfParameters,
         // Bug #87: Only Firefox will fire an AudioProcessingEvent if there is no connected output.
         Math.max(1, numberOfOutputChannels));
         const outputChannelSplitterNode = createNativeChannelSplitterNode(nativeContext, {
@@ -16649,7 +16649,7 @@ const createPannerNodeRendererFactory = (connectAudioParam, createNativeChannelM
                     if (nativeOfflineAudioContextConstructor === null) {
                         throw new Error('Missing the native OfflineAudioContext constructor.');
                     }
-                    const partialOfflineAudioContext = new nativeOfflineAudioContextConstructor(6, 
+                    const partialOfflineAudioContext = new nativeOfflineAudioContextConstructor(6,
                     // Bug #17: Safari does not yet expose the length.
                     proxy.context.length, nativeOfflineAudioContext.sampleRate);
                     const nativeChannelMergerNode = createNativeChannelMergerNode(partialOfflineAudioContext, {
@@ -20105,7 +20105,7 @@ const backupOfflineAudioContextStore = new WeakMap();
 const module_getOrCreateBackupOfflineAudioContext = createGetOrCreateBackupOfflineAudioContext(backupOfflineAudioContextStore, module_nativeOfflineAudioContextConstructor);
 // The addAudioWorkletModule() function is only available in a SecureContext.
 const addAudioWorkletModule = isSecureContext
-    ? createAddAudioWorkletModule(module_cacheTestResult, factories_not_supported_error_createNotSupportedError, createEvaluateSource(es2019_module_window), module_exposeCurrentFrameAndCurrentTime, createFetchSource(createAbortError), module_getNativeContext, module_getOrCreateBackupOfflineAudioContext, module_isNativeOfflineAudioContext, module_nativeAudioWorkletNodeConstructor, new WeakMap(), new WeakMap(), createTestAudioWorkletProcessorPostMessageSupport(module_nativeAudioWorkletNodeConstructor, module_nativeOfflineAudioContextConstructor), 
+    ? createAddAudioWorkletModule(module_cacheTestResult, factories_not_supported_error_createNotSupportedError, createEvaluateSource(es2019_module_window), module_exposeCurrentFrameAndCurrentTime, createFetchSource(createAbortError), module_getNativeContext, module_getOrCreateBackupOfflineAudioContext, module_isNativeOfflineAudioContext, module_nativeAudioWorkletNodeConstructor, new WeakMap(), new WeakMap(), createTestAudioWorkletProcessorPostMessageSupport(module_nativeAudioWorkletNodeConstructor, module_nativeOfflineAudioContextConstructor),
     // @todo window is guaranteed to be defined because isSecureContext checks that as well.
     es2019_module_window)
     : undefined;
@@ -48879,11 +48879,13 @@ f.readFile = function (file) {
 };
 
 f.fetchLocal = function (url) {
+  console.log('fetchLocal', url);
   return new Promise(function (resolve, reject) {
     var xhr = new XMLHttpRequest();
 
     xhr.onload = function () {
       var type = xhr.getResponseHeader('content-type');
+      console.log('xhr', xhr);
       resolve({
         data: new Blob([xhr.response], {
           type: type,
@@ -48892,7 +48894,8 @@ f.fetchLocal = function (url) {
       }); // resolve()
     };
 
-    xhr.onerror = function () {
+    xhr.onerror = function (e) {
+      console.error(e);
       reject(new TypeError('Local request failed'));
     };
 
@@ -48902,12 +48905,13 @@ f.fetchLocal = function (url) {
   });
 };
 
-f.saveFileCordova = function (file, name, clbk) {
+f.saveFileCordova = function (file, name, clbk, todownloads) {
   var storageLocation = "";
 
   switch (device.platform) {
     case "Android":
-      storageLocation = 'file:///storage/emulated/0/';
+      storageLocation = 'file:///storage/emulated/0/'; //LocalFileSystem.PERSISTENT
+
       break;
 
     case "iOS":
@@ -48915,49 +48919,65 @@ f.saveFileCordova = function (file, name, clbk) {
       break;
   }
 
-  var blob = new Blob([file], {
-    type: file.type
-  });
-  window.resolveLocalFileSystemURL(storageLocation, function (fileSystem) {
+  var onsuccess = function onsuccess(fileSystem) {
     fileSystem.getDirectory('Download', {
-      create: true,
       exclusive: false
     }, function (directory) {
       directory.getFile(name, {
         create: true,
         exclusive: false
       }, function (entry) {
+        // After you save the file, you can access it with this URL
         var myFileUrl = entry.toURL();
         entry.createWriter(function (writer) {
           writer.onwriteend = function (evt) {
-            cordova.plugins.fileOpener2.open(myFileUrl, file.type, {
-              error: function error() {},
-              success: function success() {}
-            });
-            /*if (window.galleryRefresh){
-                window.galleryRefresh.refresh(myFileUrl, function (msg) {}, function (err) {})
-            }*/
+            //sitemessage("File " + name + " successfully downloaded");
+            if (window.galleryRefresh) {
+              window.galleryRefresh.refresh(myFileUrl, function (msg) {}, function (err) {});
+            }
 
-            if (clbk) clbk(myFileUrl);
+            if (clbk) clbk({
+              name: name,
+              url: myFileUrl
+            });
           };
 
+          writer.onerror = function (e) {
+            if (clbk) clbk(null, e);
+          }; // Write to the file
+
+
           writer.seek(0);
-          writer.write(blob);
+          writer.write(file);
         }, function (error) {
+          /*dialog({
+              html : "Error: Could not create file writer, " + error.code,
+              class : "one"
+          })*/
           if (clbk) clbk(null, error);
         });
       }, function (error) {
+        /*dialog({
+            html : "Error: Could not create file, " + error.code,
+            class : "one"
+        })*/
         if (clbk) clbk(null, error);
       });
-    }, function (error) {
-      if (clbk) clbk(null, error);
     });
-  }, function (evt) {
-    dialog({
-      html: "Error: Could not create file, " + evt.target.error.code,
-      class: "one"
-    });
-  });
+  };
+
+  var onerror = function onerror(evt) {
+    if (clbk) clbk(null, evt);
+  };
+
+  if (todownloads) {
+    window.requestFileSystem(LocalFileSystem.PERSISTENT, 0, function (fileSystem) {
+      console.log(fileSystem);
+      onsuccess(fileSystem.root);
+    }, onerror);
+  } else {
+    window.resolveLocalFileSystemURL(storageLocation, onsuccess, onerror);
+  }
 };
 
 f.isios = function () {
@@ -82191,7 +82211,8 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "download",
     value: function download(url) {
-      // Function to download the file
+      console.log('url', url); // Function to download the file
+
       var dlFile = function dlFile() {
         return functions["a" /* default */].fetchLocal(url).then(function (response) {
           // Update the storage before returning
@@ -82469,14 +82490,26 @@ var mtrx_MTRX = /*#__PURE__*/function () {
       });
     }
   }, {
+    key: "sendFileBase64",
+    value: function sendFileBase64(chat, base64, meta, p) {
+      var _this11 = this;
+
+      if (!p) p = {};
+      var method = 'toFileFetch';
+      if (base64.indexOf('data:') > -1) method = 'toFile';
+      return functions["a" /* default */].Base64[method](base64).then(function (file) {
+        return _this11.sendFile(chat, file, meta, p);
+      });
+    }
+  }, {
     key: "sendImageBase64",
     value: function sendImageBase64(chat, base64, meta, p) {
-      var _this11 = this;
+      var _this12 = this;
 
       var method = 'toFileFetch';
       if (base64.indexOf('data:') > -1) method = 'toFile';
       return functions["a" /* default */].Base64[method](base64).then(function (file) {
-        return _this11.sendImage(chat, base64, file, meta, p);
+        return _this12.sendImage(chat, base64, file, meta, p);
       });
     }
   }, {
@@ -82623,7 +82656,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
                         }
 
                         if (!e) resolve();else reject('unable');
-                      });
+                      }, true);
                     });
                   }
 
@@ -82711,7 +82744,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "shareInChat",
     value: function shareInChat(id, share) {
-      var _this15 = this;
+      var _this14 = this;
 
       var m_chat = this.client.getRoom(id); //// share.openwithItems []
       //// https://github.com/j3k0/cordova-plugin-openwith (item.type ---> resize)
@@ -82720,7 +82753,7 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         var promises = []; //// todo resize images.resize.fit
 
         mtrx_.each(share.images, function (base64) {
-          var promise = _this15.sendImageBase64(m_chat, base64, {}, {
+          var promise = _this14.sendImageBase64(m_chat, base64, {}, {
             from: share.from
           });
 
@@ -82728,25 +82761,20 @@ var mtrx_MTRX = /*#__PURE__*/function () {
         });
 
         mtrx_.each(share.files, function (file) {
-          promises.push(_this15.sendFile(m_chat, file, {}, {
+          console.log('file', file);
+          promises.push(_this14.sendFileBase64(m_chat, file, {
             from: share.from
           }));
         });
 
         mtrx_.each(share.urls, function (url) {
-          promises.push(_this15.sendtext(m_chat, url, {
+          promises.push(_this14.sendtext(m_chat, url, {
             from: share.from
           }));
         });
 
         mtrx_.each(share.messages, function (text) {
-          promises.push(_this15.sendtext(m_chat, text, {
-            from: share.from
-          }));
-        });
-
-        mtrx_.each(share.audio, function (base64) {
-          promises.push(_this15.sendAudioBase64(m_chat, base64, {}, {
+          promises.push(_this14.sendtext(m_chat, text, {
             from: share.from
           }));
         });
@@ -82831,10 +82859,10 @@ var mtrx_MTRX = /*#__PURE__*/function () {
   }, {
     key: "anotherChatUsers",
     value: function anotherChatUsers(roomId) {
-      var _this16 = this;
+      var _this15 = this;
 
       return mtrx_.filter(this.chatUsers(roomId), function (user) {
-        return user.userId != _this16.core.user.userinfo.id;
+        return user.userId != _this15.core.user.userinfo.id;
       });
     }
   }]);
@@ -84673,13 +84701,13 @@ var recordVoicevue_type_template_id_58ca157a_scoped_true_staticRenderFns = []
   }
 });
 // CONCATENATED MODULE: ./src/components/assets/recordVoice?vue&type=script&lang=js&
- /* harmony default export */ var assets_recordVoice_vue_type_script_lang_js_ = (recordVoice_vue_type_script_lang_js_); 
+ /* harmony default export */ var assets_recordVoice_vue_type_script_lang_js_ = (recordVoice_vue_type_script_lang_js_);
 // CONCATENATED MODULE: ./src/components/assets/recordVoice/index.vue
 
 
 
 function recordVoice_injectStyles (context) {
-  
+
   var style0 = __webpack_require__("baab")
 if (style0.__inject__) style0.__inject__(context)
 
@@ -91245,13 +91273,13 @@ var VoiceMessagevue_type_template_id_696d1095_scoped_true_staticRenderFns = []
   }
 });
 // CONCATENATED MODULE: ./src/components/events/event/VoiceMessage/index.vue?vue&type=script&lang=js&
- /* harmony default export */ var event_VoiceMessagevue_type_script_lang_js_ = (VoiceMessagevue_type_script_lang_js_); 
+ /* harmony default export */ var event_VoiceMessagevue_type_script_lang_js_ = (VoiceMessagevue_type_script_lang_js_);
 // CONCATENATED MODULE: ./src/components/events/event/VoiceMessage/index.vue
 
 
 
 function VoiceMessage_injectStyles (context) {
-  
+
   var style0 = __webpack_require__("16a0")
 if (style0.__inject__) style0.__inject__(context)
 
@@ -91458,11 +91486,15 @@ var VoiceMessage_component = Object(componentNormalizer["a" /* default */])(
         click: "reply",
         title: this.$i18n.t("button.reply"),
         icon: "fas fa-reply"
-      }, {
-        click: "share",
-        title: this.$i18n.t("button.share"),
-        icon: "fas fa-share-alt"
       }];
+
+      if (!this.file) {
+        menu.push({
+          click: "share",
+          title: this.$i18n.t("button.share"),
+          icon: "fas fa-share-alt"
+        });
+      }
 
       if (this.my) {
         menu.push({
@@ -124332,6 +124364,7 @@ var index_all = __webpack_require__("c46f");
             message: "",
             manual: true
           });
+          console.log('_share', _share);
           this.core.mtrx.shareInChat(chat.roomId, _share).then(function (r) {
             _this3.$store.commit('icon', {
               icon: 'success',
@@ -124340,6 +124373,8 @@ var index_all = __webpack_require__("c46f");
 
             _this3.$router.push(_share.route || 'chat?id=' + chat.roomId);
           }).catch(function (e) {
+            console.error(e);
+
             _this3.$store.commit('icon', {
               icon: 'error',
               message: ""
