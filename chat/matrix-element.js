@@ -37778,8 +37778,8 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"614319e0-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=3f1a9ad8&shadow
-var Appvue_type_template_id_3f1a9ad8_shadow_render = function render() {
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"614319e0-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=d1cc904a&shadow
+var Appvue_type_template_id_d1cc904a_shadow_render = function render() {
   var _vm = this,
     _c = _vm._self._c;
   return _c('div', {
@@ -37981,7 +37981,7 @@ var Appvue_type_template_id_3f1a9ad8_shadow_render = function render() {
 };
 var staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=3f1a9ad8&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=d1cc904a&shadow
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.reduce.js
 var es_array_reduce = __webpack_require__("13d5");
@@ -38547,7 +38547,7 @@ var store = new vuex_esm["a" /* default */].Store({
     pocketnet: "",
     mobile: "",
     voiceMessagesEnabled: "",
-    isCallsEnabled: "",
+    isCallsEnabled: false,
     currentPlayingVoiceMessage: null,
     current_user: {},
     minimized: true,
@@ -38750,7 +38750,7 @@ var store = new vuex_esm["a" /* default */].Store({
       state.voiceMessagesEnabled = voiceMessagesEnabled;
     },
     setCallsEnabled(state, isCallsEnabled) {
-      state.isCallsEnabled = isCallsEnabled;
+      state.isCallsEnabled = isCallsEnabled == 'true' ? true : false;
     },
     ls(state) {
       if (typeof localStorage.getItem("pinchat") != "undefined") state.pinchat = localStorage.getItem("pinchat") ? true : false;
@@ -57053,7 +57053,7 @@ var scriptsadded = false;
     this.$store.commit("init");
   },
   created() {
-    //this.pocketnet = true;
+    //this.pocketnet = false;
     //this.mobile = !this.pocketnet;
     //this.recording = true;
     //this.iscallsenabled = true;
@@ -57062,7 +57062,6 @@ var scriptsadded = false;
     this.$store.commit("setPocketnet", this.pocketnet);
     this.$store.commit("setMobile", this.mobile);
     this.$store.commit("setVoiceMessagesEnabled", this.recording);
-    this.$store.commit("setCallsEnabled", this.iscallsenabled);
     this.$store.commit("pkoindisabled", this.pkoindisabled);
     this.$store.commit("clearall");
     this.$store.commit("ls");
@@ -57313,7 +57312,7 @@ function Appshadow_injectStyles (context) {
 if (style0.__inject__) style0.__inject__(context)
 var style1 = __webpack_require__("4171")
 if (style1.__inject__) style1.__inject__(context)
-var style2 = __webpack_require__("b7d4")
+var style2 = __webpack_require__("e722")
 if (style2.__inject__) style2.__inject__(context)
 
 }
@@ -57322,7 +57321,7 @@ if (style2.__inject__) style2.__inject__(context)
 
 var Appshadow_component = Object(componentNormalizer["a" /* default */])(
   src_Appvue_type_script_lang_js_shadow,
-  Appvue_type_template_id_3f1a9ad8_shadow_render,
+  Appvue_type_template_id_d1cc904a_shadow_render,
   staticRenderFns,
   false,
   Appshadow_injectStyles,
@@ -71195,7 +71194,7 @@ var contact = __webpack_require__("d3ff");
         },*/
 
     search(text) {
-      this.inputText = text;
+      this.inputText = text || "";
       this.searching = true;
       if (!this.inputText) {
         this.fromSearch = [];
@@ -84739,7 +84738,7 @@ var contacts_preview = __webpack_require__("92a6");
     if (this.process) this.process.stop();
   },
   computed: {
-    ...Object(vuex_esm["c" /* mapState */])(["contactsMap"]),
+    ...Object(vuex_esm["c" /* mapState */])(["contactsMap", "share"]),
     filteredListsEmpty: function () {
       return underscore_node_f["_"].reduce(this.filteredLists, (m, i) => {
         return m + i.items.length;
@@ -84821,6 +84820,7 @@ var contacts_preview = __webpack_require__("92a6");
       return chats;
     },
     filteredContacts() {
+      if (this.share) return [];
       /*Add my contacts*/
       this.contacts = underscore_node_f["_"].filter(this.contactsMap, contact => {
         return contact.name.toLowerCase().includes(this.search.toLowerCase());
@@ -84867,6 +84867,7 @@ var contacts_preview = __webpack_require__("92a6");
             message: "",
             manual: true
           });
+          console.log("_share", _share);
           this.core.mtrx.shareInChat(chat.roomId, _share).then(r => {
             this.$store.commit("icon", {
               icon: "success",
@@ -84907,6 +84908,7 @@ var contacts_preview = __webpack_require__("92a6");
       }
     },
     initSearchProcess() {
+      if (this.share) return;
       if (this.search.length > 2) {
         if (this.process) {
           this.process.updateText(this.search);
@@ -84938,6 +84940,7 @@ var contacts_preview = __webpack_require__("92a6");
       }
     },
     loadNewUsers() {
+      if (this.share) return;
       try {
         var txt = (this.search || "").replace(/[^a-z0-9]/g, '');
         if (txt.length > 3) {
@@ -102788,6 +102791,24 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
+/***/ "a794":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("e41a");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("01c93229", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "a799":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -111968,18 +111989,6 @@ function config (name) {
 
 /***/ }),
 
-/***/ "b7d4":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_3f1a9ad8_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("eeed");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_3f1a9ad8_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_3f1a9ad8_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_3f1a9ad8_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_3f1a9ad8_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "b7ef":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -113584,27 +113593,6 @@ function incrementCounter(counter) {
         carry >>>= 8;
     }
 }
-
-
-/***/ }),
-
-/***/ "be7b":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
-var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
-var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-exports.push([module.i, "@import url(https://use.fontawesome.com/releases/v5.2.0/css/all.css);"]);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
-// Module
-exports.push([module.i, "", ""]);
-// Exports
-module.exports = exports;
 
 
 /***/ }),
@@ -125159,6 +125147,27 @@ $({ target: 'Set', proto: true, real: true, forced: true }, {
 
 /***/ }),
 
+/***/ "e41a":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
+var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
+var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+exports.push([module.i, "@import url(https://use.fontawesome.com/releases/v5.2.0/css/all.css);"]);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
+// Module
+exports.push([module.i, "", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "e439":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -127559,6 +127568,18 @@ if (DESCRIPTORS) {
 
 /***/ }),
 
+/***/ "e722":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_d1cc904a_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("a794");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_d1cc904a_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_d1cc904a_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_d1cc904a_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_d1cc904a_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "e74c":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -129650,24 +129671,6 @@ $({ target: 'String', proto: true, name: 'trimStart', forced: ''.trimStart !== t
   trimStart: trimStart
 });
 
-
-/***/ }),
-
-/***/ "eeed":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("be7b");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("0685091b", content, shadowRoot)
-};
 
 /***/ }),
 
