@@ -16167,6 +16167,8 @@ class MatrixCall extends _events.EventEmitter {
           videoEl.muted = true;
           try {
             yield videoEl.play();
+            videoEl.muted = true;
+            console.log('local vid muted', videoEl.muted);
           } catch (e) {
             _logger.logger.info("Failed to play local video element", e);
           }
@@ -16198,6 +16200,8 @@ class MatrixCall extends _events.EventEmitter {
           localVidEl.muted = true;
           try {
             yield localVidEl.play();
+            localVidEl.muted = true;
+            console.log('local vid muted', videoEl.muted);
           } catch (e) {
             _logger.logger.info("Failed to play local video element", e);
           }
@@ -16223,7 +16227,7 @@ class MatrixCall extends _events.EventEmitter {
           _this.setState(CallState.Connecting); // Allow a short time for initial candidates to be gathered
 
           yield new Promise(resolve => {
-            setTimeout(resolve, 200);
+            setTimeout(resolve, 1500);
           });
           _this.sendAnswer();
         } catch (err) {
@@ -16287,6 +16291,12 @@ class MatrixCall extends _events.EventEmitter {
           // Allow a short time for initial candidates to be gathered
           yield new Promise(resolve => {
             setTimeout(resolve, 200);
+          });
+        }
+        if (_this.peerConn.iceGatheringState === 'new') {
+          // Allow a short time for initial candidates to be gathered
+          yield new Promise(resolve => {
+            setTimeout(resolve, 1500);
           });
         }
         if (_this.callHasEnded()) return;
