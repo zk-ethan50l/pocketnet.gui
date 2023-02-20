@@ -17202,6 +17202,7 @@ class MatrixCall extends _events.EventEmitter {
     return _asyncToGenerator(function* () {
       if (_this17.remoteVideoElement) _this17.remoteVideoElement.muted = true;
       _this17.remoteAudioElement.muted = false;
+      _this17.remoteAudioElement.volume = 1;
       _this17.remoteAudioElement.srcObject = _this17.remoteStream; // if audioOutput is non-default:
 
       try {
@@ -17238,6 +17239,8 @@ class MatrixCall extends _events.EventEmitter {
       _this18.remoteVideoElement.srcObject = _this18.remoteStream;
       _logger.logger.info("playing remote video. stream active? " + _this18.remoteStream.active);
       try {
+        _this18.remoteVideoElement.volume = 1;
+        _this18.remoteVideoElement.muted = false;
         _this18.remoteVideoElement.play();
       } catch (e) {
         _logger.logger.info("Failed to play remote video element", e);
