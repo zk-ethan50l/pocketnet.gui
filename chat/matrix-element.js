@@ -9390,7 +9390,7 @@ MatrixHttpApi.prototype = {
       }; // set an initial timeout of 30s; we'll advance it each time we get
       // a progress notification
 
-      xhr.timeout_timer = callbacks.setTimeout(timeout_fn, 30000);
+      xhr.timeout_timer = callbacks.setTimeout(timeout_fn, 10 * 30000);
       xhr.onreadystatechange = function () {
         let resp;
         switch (xhr.readyState) {
