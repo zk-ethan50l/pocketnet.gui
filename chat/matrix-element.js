@@ -8020,18 +8020,6 @@ $({ target: 'String', proto: true, forced: forcedStringHTMLMethod('anchor') }, {
 
 /***/ }),
 
-/***/ "18d2":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_7dc834f6_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("e3e9");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_7dc834f6_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_7dc834f6_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_7dc834f6_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_7dc834f6_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "18d5":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -10349,6 +10337,24 @@ exports.push([module.i, ".outer-div[data-v-7da73fce]{line-height:inherit;border-
 // Exports
 module.exports = exports;
 
+
+/***/ }),
+
+/***/ "1fb1":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("a60d");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("a9e549bc", content, shadowRoot)
+};
 
 /***/ }),
 
@@ -16138,6 +16144,10 @@ class MatrixCall extends _events.EventEmitter {
           }
         } // why do we enable audio (and only audio) tracks here? -- matthew
 
+        console.log('check peer gotUserMediaForInvite', _this.peerConn);
+        stream.getAudioTracks().forEach(st => {
+          console.log('audio track', st);
+        });
         setTracksEnabled(stream.getAudioTracks(), true);
         for (const audioTrack of stream.getAudioTracks()) {
           _logger.logger.info("Adding audio track with id " + audioTrack.id);
@@ -16173,7 +16183,9 @@ class MatrixCall extends _events.EventEmitter {
         _this.localAVStream = stream;
         _logger.logger.info("Got local AV stream with id " + _this.localAVStream.id);
         setTracksEnabled(stream.getAudioTracks(), true);
+        console.log('check peer gotUserMediaForAnswer', _this.peerConn);
         for (const track of stream.getTracks()) {
+          console.log('track', track);
           _this.peerConn.addTrack(track, stream);
         }
         _this.setState(CallState.CreateAnswer);
@@ -16756,9 +16768,6 @@ class MatrixCall extends _events.EventEmitter {
           const mediaStream = yield navigator.mediaDevices.getUserMedia(constraints);
           _this11.waitForLocalAVStream = false;
           _this11.gotUserMediaForAnswer(mediaStream);
-          mediaStream.getTracks().forEach(tra => {
-            console.log(tra.getCapabilities());
-          });
         } catch (e) {
           console.log('media failed');
           _this11.getUserMediaFailed(e);
@@ -17438,6 +17447,10 @@ class MatrixCall extends _events.EventEmitter {
       _this23.peerConn = _this23.createPeerConnection();
       try {
         const mediaStream = yield navigator.mediaDevices.getUserMedia(constraints);
+        console.log('init with devices', mediaStream.getTracks());
+        navigator.mediaDevices.enumerateDevices().then(dev => {
+          console.log('audio devices', dev.filter(i => i.kind.includes('audio')));
+        });
         _this23.gotUserMediaForInvite(mediaStream);
       } catch (e) {
         _this23.getUserMediaFailed(e);
@@ -17525,7 +17538,7 @@ function setTracksEnabled(tracks, enabled) {
   }
 }
 function getUserMediaContraints(type) {
-  const isWebkit = !!navigator.webkitGetUserMedia;
+  // const isWebkit = !!navigator.webkitGetUserMedia;
   let supported = navigator.mediaDevices.getSupportedConstraints();
   let included = {
     audio: {
@@ -17566,16 +17579,16 @@ function getUserMediaContraints(type) {
                instead
                XXX: Is this still true?
              */
-            width: isWebkit ? {
-              exact: 640
-            } : {
-              ideal: 640
-            },
-            height: isWebkit ? {
-              exact: 360
-            } : {
-              ideal: 360
-            },
+            // width: isWebkit ? {
+            //   exact: 640
+            // } : {
+            //   ideal: 640
+            // },
+            // height: isWebkit ? {
+            //   exact: 360
+            // } : {
+            //   ideal: 360
+            // },
             ...included.video
           }
         };
@@ -38925,8 +38938,8 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"614319e0-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=7dc834f6&shadow
-var Appvue_type_template_id_7dc834f6_shadow_render = function render() {
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"614319e0-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=1b993945&shadow
+var Appvue_type_template_id_1b993945_shadow_render = function render() {
   var _vm = this,
     _c = _vm._self._c;
   return _c('div', {
@@ -39128,7 +39141,7 @@ var Appvue_type_template_id_7dc834f6_shadow_render = function render() {
 };
 var staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=7dc834f6&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=1b993945&shadow
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.reduce.js
 var es_array_reduce = __webpack_require__("13d5");
@@ -58196,6 +58209,10 @@ var scriptsadded = false;
     pip: {
       type: Boolean,
       default: false
+    },
+    cssrules: {
+      type: Array,
+      default: []
     }
   },
   data: function () {
@@ -58633,6 +58650,20 @@ var scriptsadded = false;
     setInterval(() => {
       if (this.$store.state.autohide || !this.$store.state.iteraction) this.$store.commit("active", false);
     }, 3000);
+    (() => {
+      try {
+        return JSON.parse(this.cssrules || "[]");
+      } catch {
+        return [];
+      }
+    })().forEach(rule => {
+      this.$nextTick(() => {
+        const link = document.createElement("link");
+        link.setAttribute("rel", "stylesheet");
+        link.setAttribute("href", rule);
+        this.$root.$el.append(link);
+      });
+    });
     window.matrixchat = Appvue_type_script_lang_js_shadow_core;
   }
 });
@@ -58649,7 +58680,7 @@ function Appshadow_injectStyles (context) {
 if (style0.__inject__) style0.__inject__(context)
 var style1 = __webpack_require__("4171")
 if (style1.__inject__) style1.__inject__(context)
-var style2 = __webpack_require__("18d2")
+var style2 = __webpack_require__("6631")
 if (style2.__inject__) style2.__inject__(context)
 
 }
@@ -58658,7 +58689,7 @@ if (style2.__inject__) style2.__inject__(context)
 
 var Appshadow_component = Object(componentNormalizer["a" /* default */])(
   src_Appvue_type_script_lang_js_shadow,
-  Appvue_type_template_id_7dc834f6_shadow_render,
+  Appvue_type_template_id_1b993945_shadow_render,
   staticRenderFns,
   false,
   Appshadow_injectStyles,
@@ -66873,6 +66904,18 @@ $({ target: 'AsyncIterator', proto: true, real: true }, {
 
 /***/ }),
 
+/***/ "6631":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_1b993945_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("1fb1");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_1b993945_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_1b993945_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_1b993945_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_1b993945_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "664f":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -73966,27 +74009,6 @@ var add = __webpack_require__("35d6").default
 module.exports.__inject__ = function (shadowRoot) {
   add("8682c56e", content, shadowRoot)
 };
-
-/***/ }),
-
-/***/ "7488":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
-var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
-var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-exports.push([module.i, "@import url(https://use.fontawesome.com/releases/v5.2.0/css/all.css);"]);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
-// Module
-exports.push([module.i, "", ""]);
-// Exports
-module.exports = exports;
-
 
 /***/ }),
 
@@ -104729,6 +104751,26 @@ module.exports = function difference(other) {
   });
   return result;
 };
+
+
+/***/ }),
+
+/***/ "a60d":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
+var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
+var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
+// Module
+exports.push([module.i, "", ""]);
+// Exports
+module.exports = exports;
 
 
 /***/ }),
@@ -137676,24 +137718,6 @@ $({ target: 'Set', proto: true, real: true, forced: true }, {
   }
 });
 
-
-/***/ }),
-
-/***/ "e3e9":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("7488");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("23b92927", content, shadowRoot)
-};
 
 /***/ }),
 
