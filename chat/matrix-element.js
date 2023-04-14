@@ -136010,8 +136010,10 @@ class mtrx_MTRX {
   }
   uploadContent(file, save) {
     return this.client.uploadContent(file).then(src => {
+      console.log("SRC", src);
       return Promise.resolve(this.core.mtrx.client.mxcUrlToHttp(src.content_uri));
     }).then(url => {
+      console.log("URL", url);
       if (save) {
         return this.storeFileLocal(url, file).then(() => {
           return Promise.resolve(url);
@@ -136019,7 +136021,7 @@ class mtrx_MTRX {
           return Promise.resolve(url);
         });
       }
-      return Promise.resolve();
+      return Promise.resolve(url);
     });
   }
 
@@ -136098,7 +136100,7 @@ class mtrx_MTRX {
       return promise;
     }).then(src => {
       if (meta.aborted) return Promise.reject("aborted");
-      return Promise.resolve(this.client.mxcUrlToHttp(src));
+      return Promise.resolve(this.client.mxcUrlToHttp(src.content_uri));
     }).then(url => {
       fileInfo.url = url;
       let body = JSON.stringify(fileInfo);
