@@ -147560,6 +147560,7 @@ var request_component = Object(componentNormalizer["a" /* default */])(
     },
     imageUrl: function () {
       if (this.content.msgtype === "m.image") {
+        console.log('this.content', this.content, this.origin);
         if (this.encryptedData) {
           return this.decryptedInfo;
         } else {
@@ -187623,7 +187624,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
       var usershistory = [];
       var pcryptoFile = new PcryptoFile();
       chat.pcrypto = self;
-      self.version = 2;
+      self.version = 1;
       self.clear = function () {
         hashes = {};
         usersinfo = {};
@@ -188120,7 +188121,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
           } else {
             secrets = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.info.secrets.keys") || _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.pbody.secrets.keys");
             block = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.info.secrets.block") || _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.pbody.secrets.block");
-            v = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.info.secrets.version") || _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.pbody.secrets.version") || 1;
+            v = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.info.secrets.version") || _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.info.secrets.v") || _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.pbody.secrets.version") || _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].deep(event, "content.pbody.secrets.v") || 1;
           }
           if (!secrets) throw new Error("secrets");
           if (!block) throw new Error("block");
