@@ -147560,7 +147560,6 @@ var request_component = Object(componentNormalizer["a" /* default */])(
     },
     imageUrl: function () {
       if (this.content.msgtype === "m.image") {
-        console.log('this.content', this.content, this.origin);
         if (this.encryptedData) {
           return this.decryptedInfo;
         } else {
@@ -187624,7 +187623,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
       var usershistory = [];
       var pcryptoFile = new PcryptoFile();
       chat.pcrypto = self;
-      self.version = 1;
+      self.version = 2;
       self.clear = function () {
         hashes = {};
         usersinfo = {};
