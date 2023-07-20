@@ -123955,6 +123955,7 @@ class notifier_Notifier {
     if (r) return;
     if (!this.core.mtrx.me(event.getSender()) && event.getSender() && event.getSender() !== this.core.mtrx.client.credentials.userId) {
       this.core.user.usersInfo([functions["a" /* default */].getmatrixid(event.getSender())]).then(info => {
+        console.log('info', info, event.getSender(), functions["a" /* default */].getmatrixid(event.getSender()));
         if (info && info[0]) {
           this.message(event, info[0], chat);
         }
@@ -124292,6 +124293,9 @@ var ApiWrapper = function (core) {
       var psdk = functions["a" /* default */].deep(window, "POCKETNETINSTANCE.platform.psdk");
       if (psdk) {
         return psdk.userInfo.load(addresses, true, reload).then(result => {
+          result = _.filter(result, u => {
+            return u && u.address && addresses.indexOf(u.address) > -1;
+          });
           return _.toArray(result);
         });
       }
