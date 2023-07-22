@@ -111891,7 +111891,7 @@ var store = new vuex_esm["a" /* default */].Store({
         }
       });
       state.allnotifications = _.reduce(rooms, (s, chat) => {
-        return !chat.summary.stream ? s + (chat.getUnreadNotificationCount() || 0) : 0;
+        return s + (!chat.summary.stream ? chat.getUnreadNotificationCount() || 0 : 0);
       }, 0) + count.length;
       if (state.chats.length <= 3) {
         // Count notifications from pocketnet team room
@@ -123824,7 +123824,7 @@ class notifier_Notifier {
         position: position,
         type: "info",
         chat: info.chat,
-        duration: 5000
+        duration: 3000
       });
     });
     if (!p) p = {};
@@ -218374,7 +218374,6 @@ class PNUser extends _user_js__WEBPACK_IMPORTED_MODULE_2__[/* default */ "a"] {
         };
         let proxy = new Proxy(proxyData, {
           get: (p, i) => {
-            console.log('proxyData', proxyData);
             if (!proxyData.pair) {
               proxyData.pair = p.keyPair;
               proxyData.public = p.keyPair.publicKey.toString("hex");
