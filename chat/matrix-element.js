@@ -112223,9 +112223,10 @@ var store = new vuex_esm["a" /* default */].Store({
         r.summary.stream = (hv === null || hv === void 0 ? void 0 : (_hv$event = hv.event) === null || _hv$event === void 0 ? void 0 : (_hv$event$content = _hv$event.content) === null || _hv$event$content === void 0 ? void 0 : _hv$event$content.history_visibility) === "world_readable";
         return r.summary;
       });
-      commit("SET_PRECHATS_TO_STORE", chats);
+
+      //commit("SET_PRECHATS_TO_STORE", chats);
+      commit("SET_CHATS_TO_STORE", chats);
       return store._vm.core.mtrx.kit.allchatmembers(m_chats).then(r => {
-        commit("SET_CHATS_TO_STORE", chats);
         commit("SET_CHATS_USERS", store._vm.core.mtrx.kit.usersFromChats(m_chats));
         return store._vm.core.mtrx.kit.fillContacts(m_chats);
       });
@@ -123096,12 +123097,13 @@ class mtrx_MTRX {
       var userClient = _this3.createMtrxClient(userClientData);
       window.client = userClient;
       window.core = _this3.core;
+      _this3.client = userClient;
+      _this3.initEvents();
       yield userClient.startClient({
         pollTimeout: 60000,
         resolveInvitesToProfiles: true
       });
       _this3.access = userClientData;
-      _this3.client = userClient;
       return userClient;
     })();
   }
@@ -123257,13 +123259,10 @@ class mtrx_MTRX {
       this.core.store.dispatch("TYPING_EVENT", member);
     });
     this.client.on("sync", (state, prevState, res) => {
-      if (state === "PREPARED") {
-        this.setready();
-      }
-      this.core.store.dispatch("FETCH_CHATS").then(r => {
-        this.core.store.dispatch("FETCH_EVENTS");
-        this.core.store.commit("ALL_NOTIFICATIONS_COUNT", this.client.getRooms());
-      });
+      this.setready();
+      this.core.store.dispatch("FETCH_CHATS").then(r => {});
+      this.core.store.dispatch("FETCH_EVENTS");
+      this.core.store.commit("ALL_NOTIFICATIONS_COUNT", this.client.getRooms());
     });
   }
   setready() {
@@ -123287,7 +123286,8 @@ class mtrx_MTRX {
       }
       return this.initdb();
     }).then(() => {
-      this.initEvents();
+      //this.initEvents();
+
       return Promise.resolve();
     });
   }
@@ -123833,20 +123833,7 @@ class notifier_Notifier {
     if (!p) p = {};
     this.core = core;
     this.showed = JSON.parse(localStorage[this.key] || "{}");
-    this.ion = null;
-    if (typeof ion != "undefined") this.ion = ion;
-
-    /*ion.sound({
-      sounds: [
-    	{
-    	  name: "glass"
-    	}
-      ],
-      path: "sounds/",
-      preload: true
-    });*/
   }
-
   addshowed(id) {
     this.showed = JSON.parse(localStorage[this.key] || "{}");
     this.showed[id] = true;
@@ -123857,28 +123844,12 @@ class notifier_Notifier {
     localStorage[this.key] = JSON.stringify(this.showed);
   }
   playsound() {
-    // If cordova is available, use the media plugin to play a sound
-    if (window.Media && window.cordova && window.cordova.file && window.cordova.file.applicationDirectory) {
+    if (window.cordova) {
       return;
-      var soundSrc = window.cordova.file.applicationDirectory + "www/sounds/glass.mp3";
-      if (soundSrc.startsWith("file://")) soundSrc = soundSrc.substring(7);
-      var notificationSound = new Media(soundSrc);
-      // Play audio
-      notificationSound.play();
-    }
-
-    // Else, try to use the Howler sound plugin
-    else if (window.ion) {
+    } else if (window.ion) {
       ion.sound.play("glass");
-
-      /*var notificationSound = new Howl({
-      	src: ['sounds/glass.mp3'],
-      	html5: true
-      });
-      notificationSound.play();*/
     }
   }
-
   notifySoundOrAction() {
     var lastsounddate = localStorage["lastsounddate"] || null;
     if (lastsounddate) {
