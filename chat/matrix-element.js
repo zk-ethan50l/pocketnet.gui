@@ -115438,7 +115438,7 @@ const router = new VueRouter$1({
   }, {
     path: "/chatInfo",
     name: "chatInfo",
-    component: () => Promise.all(/* import() */[__webpack_require__.e(3), __webpack_require__.e(0), __webpack_require__.e(2), __webpack_require__.e(7)]).then(__webpack_require__.bind(null, "266d"))
+    component: () => Promise.all(/* import() */[__webpack_require__.e(3), __webpack_require__.e(0), __webpack_require__.e(2), __webpack_require__.e(6)]).then(__webpack_require__.bind(null, "266d"))
   }, {
     path: "/teamRoom",
     name: "teamRoom",
