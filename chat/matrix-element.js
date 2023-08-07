@@ -218361,7 +218361,6 @@ class PNUser extends _user_js__WEBPACK_IMPORTED_MODULE_2__[/* default */ "a"] {
         };
         let proxy = new Proxy(proxyData, {
           get: (p, i) => {
-            console.log('proxyData', proxyData);
             if (!proxyData.pair) {
               proxyData.pair = p.keyPair;
               proxyData.public = p.keyPair.publicKey.toString("hex");
