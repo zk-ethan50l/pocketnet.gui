@@ -9217,26 +9217,6 @@ module.exports = function spread(callback) {
 
 /***/ }),
 
-/***/ "0e87":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
-var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
-var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
-// Module
-exports.push([module.i, "", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "0f2c":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22029,6 +22009,7 @@ f.saveFileCordova = function (file, name, clbk, todownloads) {
       storageLocation = cordova.file.cacheDirectory;
       break;
   }
+  console.log('file, name', file, name, todownloads);
   var onsuccess = function (fileSystem) {
     fileSystem.getDirectory("Download", {
       exclusive: false
@@ -22039,8 +22020,12 @@ f.saveFileCordova = function (file, name, clbk, todownloads) {
       }, function (entry) {
         // After you save the file, you can access it with this URL
         var myFileUrl = entry.toURL();
+        var haserror = false;
         entry.createWriter(function (writer) {
+          console.log('myFileUrl', myFileUrl);
           writer.onwriteend = function (evt) {
+            if (haserror) return;
+            console.log('evt', evt);
             //sitemessage("File " + name + " successfully downloaded");
 
             if (window.galleryRefresh) {
@@ -22052,6 +22037,8 @@ f.saveFileCordova = function (file, name, clbk, todownloads) {
             });
           };
           writer.onerror = function (e) {
+            haserror = true;
+            console.error(e);
             if (clbk) clbk(null, e);
           };
 
@@ -22059,19 +22046,9 @@ f.saveFileCordova = function (file, name, clbk, todownloads) {
           writer.seek(0);
           writer.write(file);
         }, function (error) {
-          /*dialog({
-                          html : "Error: Could not create file writer, " + error.code,
-                          class : "one"
-                      })*/
-
           if (clbk) clbk(null, error);
         });
       }, function (error) {
-        /*dialog({
-                      html : "Error: Could not create file, " + error.code,
-                      class : "one"
-                  })*/
-
         if (clbk) clbk(null, error);
       });
     });
@@ -22082,7 +22059,10 @@ f.saveFileCordova = function (file, name, clbk, todownloads) {
   if (todownloads) {
     window.requestFileSystem(LocalFileSystem.PERSISTENT, 0, function (fileSystem) {
       onsuccess(fileSystem.root);
-    }, onerror);
+    }, function (e) {
+      console.log('er', e);
+      f.saveFileCordova(file, name, clbk);
+    });
   } else {
     window.resolveLocalFileSystemURL(storageLocation, onsuccess, onerror);
   }
@@ -35157,18 +35137,6 @@ module.exports = (
       };
     })()
 );
-
-
-/***/ }),
-
-/***/ "3954":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_98d869ac_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("b23e");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_98d869ac_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_98d869ac_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_98d869ac_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_98d869ac_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -110886,7 +110854,7 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=98d869ac&shadow
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=f63eba90&shadow
 var render = function render() {
   var _vm = this,
     _c = _vm._self._c;
@@ -111089,7 +111057,7 @@ var render = function render() {
 };
 var staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=98d869ac&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=f63eba90&shadow
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.reduce.js
 var es_array_reduce = __webpack_require__("13d5");
@@ -123424,6 +123392,7 @@ class mtrx_MTRX {
     if (!meta) meta = {};
     var fileInfo = {};
     fileInfo.name = file.name;
+    fileInfo.type = file.type;
     fileInfo.size = file.size;
     var encpromise = (() => Promise.resolve(file))();
     var promise = null;
@@ -123570,8 +123539,10 @@ class mtrx_MTRX {
         return Promise.reject(e);
       }
       return _this5.download(event.event.content.pbody.url).then(blob => {
-        return chat.pcrypto.decryptFile(blob, decryptKey);
+        console.log("DOWNLOADED BLOB", blob, event.event.content.pbody);
+        return chat.pcrypto.decryptFile(blob, decryptKey, null, event.event.content.pbody);
       }).then(r => {
+        console.log("R", r, event);
         return Promise.resolve({
           file: r,
           name: event.event.content.pbody.name
@@ -123694,9 +123665,7 @@ class mtrx_MTRX {
         var promise = this.core.mtrx.kit.prepareChat(chat).then(() => {
           return this.core.mtrx.getFile(chat, event);
         }).then(r => {
-          return r.file;
-        }).then(r => {
-          return this.sendFile(m_chat, r, {}, {
+          return this.sendFile(m_chat, r.file, {}, {
             from: share.from
           });
         });
@@ -127296,6 +127265,10 @@ var scriptsadded = false;
     mobile: function () {
       this.$store.commit("setMobile", this.mobile);
       this.$store.commit("minimize");
+      setTimeout(() => {
+        this.$router.push("/chats").catch(e => {});
+      }, 300);
+      this.clearMatches();
     },
     pocketnet: function () {
       this.$store.commit("setPocketnet", this.pocketnet);
@@ -127727,7 +127700,7 @@ function Appshadow_injectStyles (context) {
 if (style0.__inject__) style0.__inject__(context)
 var style1 = __webpack_require__("4171")
 if (style1.__inject__) style1.__inject__(context)
-var style2 = __webpack_require__("3954")
+var style2 = __webpack_require__("7da0")
 if (style2.__inject__) style2.__inject__(context)
 
 }
@@ -133810,6 +133783,24 @@ function debuglog(...args) {
   }
 }
 //# sourceMappingURL=scheduler.js.map
+
+/***/ }),
+
+/***/ "6c90":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("f466");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("48074182", content, shadowRoot)
+};
 
 /***/ }),
 
@@ -147025,6 +147016,18 @@ hash.sha224 = hash.sha.sha224;
 hash.sha384 = hash.sha.sha384;
 hash.sha512 = hash.sha.sha512;
 hash.ripemd160 = hash.ripemd.ripemd160;
+
+
+/***/ }),
+
+/***/ "7da0":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_f63eba90_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("6c90");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_f63eba90_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_f63eba90_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_f63eba90_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_f63eba90_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -161586,12 +161589,12 @@ var PcryptoRoom = /*#__PURE__*/function () {
         };
       }();
       self.decryptFile = /*#__PURE__*/function () {
-        var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(function* (file, secret, p) {
-          return pcryptoFile.decryptFile(file, secret, p).then(file => {
+        var _ref10 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(function* (file, secret, p, additionalFinfo) {
+          return pcryptoFile.decryptFile(file, secret, p, additionalFinfo).then(file => {
             return Promise.resolve(file);
           });
         });
-        return function (_x18, _x19, _x20) {
+        return function (_x18, _x19, _x20, _x21) {
           return _ref10.apply(this, arguments);
         };
       }();
@@ -161614,7 +161617,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
           encrypted.keys = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].Base64.encode(JSON.stringify(encrypted.keys));
           return encrypted;
         });
-        return function (_x21) {
+        return function (_x22) {
           return _ref11.apply(this, arguments);
         };
       }();
@@ -161664,7 +161667,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
           var decryptedKey = yield self.decrypt(keyindex, body[bodyindex], time, block, users, v);
           return decryptedKey;
         });
-        return function (_x22) {
+        return function (_x23) {
           return _ref12.apply(this, arguments);
         };
       }();
@@ -161689,7 +161692,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
           encryptedEvent.body = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].Base64.encode(JSON.stringify(encryptedEvent.body));
           return encryptedEvent;
         });
-        return function (_x23) {
+        return function (_x24) {
           return _ref13.apply(this, arguments);
         };
       }();
@@ -161833,7 +161836,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
             });
           });
         });
-        return function (_x24) {
+        return function (_x25) {
           return _ref14.apply(this, arguments);
         };
       }();
@@ -161852,7 +161855,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
             return decrypted;
           }();
         });
-        return function decrypt(_x25, _x26) {
+        return function decrypt(_x26, _x27) {
           return _ref15.apply(this, arguments);
         };
       }();
@@ -161869,7 +161872,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
           };
           return encrypted;
         });
-        return function encrypt(_x27, _x28) {
+        return function encrypt(_x28, _x29) {
           return _ref17.apply(this, arguments);
         };
       }();
@@ -161897,15 +161900,20 @@ var PcryptoFile = function () {
     });
   };
   var convertFile = function (blob, file) {
+    console.log('blob, file', blob, file);
     return new (window.wFile || window.File)([blob], "encrypted", {
       type: "encrypted/" + file.type,
       name: file.name
     });
   };
   var convertDecryptedFile = function (blob, file) {
-    return new (window.wFile || window.File)([blob], "decrypted", {
-      type: (file.type || "").replace("encrypted/", ""),
-      name: "Unnamed"
+    let additionalFinfo = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
+    console.log('blob, file', blob, file, additionalFinfo);
+    var name = file.name || additionalFinfo.name || "decrypted";
+    var type = (file.type || "").replace("encrypted/", "") || (additionalFinfo.type || "").replace("encrypted/", "");
+    return new (window.wFile || window.File)([blob], name, {
+      type,
+      name
     });
   };
   self.randomkey = function () {
@@ -161939,11 +161947,11 @@ var PcryptoFile = function () {
       return Promise.resolve(convertFile(encrypted, file));
     });
   };
-  self.decryptFile = function (file, secret, p) {
+  self.decryptFile = function (file, secret, p, additionalFinfo) {
     return readFile(file).then(r => {
       return self.decrypt(r, secret, p);
     }).then(decrypted => {
-      return Promise.resolve(convertDecryptedFile(decrypted, file));
+      return Promise.resolve(convertDecryptedFile(decrypted, file, additionalFinfo));
     });
   };
   self.encrypt = function (strBytes, secret, p) {
@@ -162028,7 +162036,7 @@ var Pcrypto = function (core, p) {
         self.rooms[chat.roomId] = room;
         return room.prepare();
       });
-      return function (_x29) {
+      return function (_x30) {
         return _ref18.apply(this, arguments);
       };
     }());
@@ -188370,24 +188378,6 @@ Object.defineProperty(Duplex.prototype, 'destroyed', {
   }
 });
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__("4362")))
-
-/***/ }),
-
-/***/ "b23e":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("0e87");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("2ea2b6e2", content, shadowRoot)
-};
 
 /***/ }),
 
@@ -223114,6 +223104,26 @@ function setState(eventMap, event) {
   eventMap[event.type][event.state_key] = event;
 }
 //# sourceMappingURL=sync-accumulator.js.map
+
+/***/ }),
+
+/***/ "f466":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
+var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
+var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
+// Module
+exports.push([module.i, "", ""]);
+// Exports
+module.exports = exports;
+
 
 /***/ }),
 
