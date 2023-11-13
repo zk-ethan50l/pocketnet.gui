@@ -123887,6 +123887,7 @@ class notifier_Notifier {
     }
   }
   event(event, chat) {
+    var _chat$summary;
     let pushAction = this.core.mtrx.client.getPushActionsForEvent(event);
     if (!pushAction.notify && event.event.type !== "m.room.request_calls_access") return;
     //let timeFromNow = moment(moment.utc(event.event.origin_server_ts).toDate()).local().fromNow()
@@ -123895,6 +123896,7 @@ class notifier_Notifier {
     var iftime = functions["a" /* default */].date.addseconds(date, 10) > moment().toDate();
     if (!iftime) return;
     var r = this.core.mtrx.isReaded(event, true);
+    if (chat !== null && chat !== void 0 && (_chat$summary = chat.summary) !== null && _chat$summary !== void 0 && _chat$summary.stream) return;
     if (r) return;
     if (!this.core.mtrx.me(event.getSender()) && event.getSender() && event.getSender() !== this.core.mtrx.client.credentials.userId) {
       this.core.user.usersInfo([functions["a" /* default */].getmatrixid(event.getSender())]).then(info => {
