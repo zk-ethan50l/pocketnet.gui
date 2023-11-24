@@ -123127,6 +123127,7 @@ class mtrx_MTRX {
         _this4.store = _this4.client.store;
         _this4.ready = true;
       } catch (e) {
+        console.error(e);
         _this4.error = e;
       }
       return true;
@@ -161199,7 +161200,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
       };
       var lcachekey = "pcrypto8_" + chat.roomId + "_";
       var ecachekey = "e_pcrypto8_";
-      var usershashVersion = 11;
+      var usershashVersion = 12;
       var cache = {};
       self.preparedUsers = function (time, v) {
         if (!v || v <= 1) {
@@ -161591,6 +161592,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
                 keyindex = sender;
               }
               if (!body[bodyindex]) {
+                console.log('body', body, bodyindex);
                 throw new Error("emptyforme");
               }
               return self.decrypt(keyindex, body[bodyindex], time, block, null, version).then(decrypted => {
@@ -161714,7 +161716,10 @@ var PcryptoRoom = /*#__PURE__*/function () {
             bodyindex = me;
             keyindex = sender;
           }
-          if (!body[bodyindex]) throw new Error("emptyforme");
+          if (!body[bodyindex]) {
+            console.log('body', body, bodyindex, event);
+            throw new Error("emptyforme");
+          }
           var decryptedKey = yield self.decrypt(keyindex, body[bodyindex], time, block, users, v);
           return decryptedKey;
         });
@@ -161748,7 +161753,8 @@ var PcryptoRoom = /*#__PURE__*/function () {
         };
       }();
       var usershash = function () {
-        var users = self.preparedUsers();
+        var users = self.preparedUsers(undefined, self.version);
+        console.log("users", users);
         var hash = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].md5(_.filter(_.map(users, user => {
           return user.id;
         }), uid => {
