@@ -112217,8 +112217,6 @@ var store = new vuex_esm["a" /* default */].Store({
         } else {
           r.summary.lastModified = r.getLastActiveTimestamp();
         }
-        console.log("ROOOMM", r);
-        console.log('r.getCanonicalAlias()', r.getCanonicalAlias());
         r.summary.info = {
           title: r.name
         };
@@ -122943,7 +122941,6 @@ class mtrx_MTRX {
     this.backup = {};
     this.db = null;
     this.device = p.device;
-    console.log('this.device', core, this.device);
     this.customrequest = true;
     this.devicekey = "m8_device";
     this.searchEngine = new searchEngine(this);
@@ -123067,7 +123064,6 @@ class mtrx_MTRX {
         opts.deviceId = _this3.device;
       }
       if (_this3.customrequest) opts.request = _this3.request;
-      console.log('opts', opts);
       var client = _this3.createMtrxClient(opts);
       try {
         var userData = yield client.login("m.login.password", {
@@ -123583,10 +123579,8 @@ class mtrx_MTRX {
         return Promise.reject(e);
       }
       return _this5.download(event.event.content.pbody.url).then(blob => {
-        console.log("DOWNLOADED BLOB", blob, event.event.content.pbody);
         return chat.pcrypto.decryptFile(blob, decryptKey, null, event.event.content.pbody);
       }).then(r => {
-        console.log("R", r, event);
         return Promise.resolve({
           file: r,
           name: event.event.content.pbody.name
@@ -123609,7 +123603,6 @@ class mtrx_MTRX {
                 console.error(e);
               }
               if (!e) {
-                console.log("Rfile", r, i);
                 i.type = r.type;
                 resolve(i);
               } else reject("unable");
@@ -161625,7 +161618,6 @@ var PcryptoRoom = /*#__PURE__*/function () {
                 keyindex = sender;
               }
               if (!body[bodyindex]) {
-                console.log('body', body, bodyindex);
                 throw new Error("emptyforme");
               }
               return self.decrypt(keyindex, body[bodyindex], time, block, null, version).then(decrypted => {
@@ -161750,7 +161742,6 @@ var PcryptoRoom = /*#__PURE__*/function () {
             keyindex = sender;
           }
           if (!body[bodyindex]) {
-            console.log('body', body, bodyindex, event);
             throw new Error("emptyforme");
           }
           var decryptedKey = yield self.decrypt(keyindex, body[bodyindex], time, block, users, v);
@@ -161787,7 +161778,6 @@ var PcryptoRoom = /*#__PURE__*/function () {
       }();
       var usershash = function () {
         var users = self.preparedUsers(undefined, self.version);
-        console.log("users", users);
         var hash = _application_functions__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"].md5(_.filter(_.map(users, user => {
           return user.id;
         }), uid => {
@@ -161990,7 +161980,6 @@ var PcryptoFile = function () {
     });
   };
   var convertFile = function (blob, file) {
-    console.log('blob, file', blob, file);
     return new (window.wFile || window.File)([blob], "encrypted", {
       type: "encrypted/" + file.type,
       name: file.name
@@ -161998,7 +161987,6 @@ var PcryptoFile = function () {
   };
   var convertDecryptedFile = function (blob, file) {
     let additionalFinfo = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
-    console.log('blob, file', blob, file, additionalFinfo);
     var name = file.name || additionalFinfo.name || "decrypted";
     var type = (additionalFinfo.type || "").replace("encrypted/", "") || (file.type || "").replace("encrypted/", "");
     return new (window.wFile || window.File)([blob], name, {
