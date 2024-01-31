@@ -111831,6 +111831,7 @@ var store = new vuex_esm["a" /* default */].Store({
           state.iteraction = false;
         }
         state.active = value;
+        store._vm.core.activeChange(state.active);
         if (!state.active) {
           state.share = null;
           delete state.activeBlock.share;
@@ -111851,6 +111852,7 @@ var store = new vuex_esm["a" /* default */].Store({
       if (state.minimized) {
         state.activeBlock = {};
         state.active = false;
+        store._vm.core.activeChange(state.active);
       }
       state.minimized = true;
     },
@@ -112062,6 +112064,7 @@ var store = new vuex_esm["a" /* default */].Store({
       if (!state.mobile) {
         state.activeBlock.share = true;
         state.active = true;
+        store._vm.core.activeChange(state.active);
       }
     },
     CONNECT(state, v) {
@@ -125380,6 +125383,9 @@ class application_Core {
     this.mtrx.wait().then(() => {
       this.vm.$router.push(route).catch(e => {});
     });
+  }
+  activeChange(value) {
+    if (this.activeState) this.activeState(value);
   }
   updateUser() {
     return this.user.userInfo(true).then(r => {
