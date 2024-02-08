@@ -21698,6 +21698,17 @@ var getUrl = function (data) {
 var getTxt = function (data) {
   return data.replace(/\b((?:[a-z][\w-]+:(?:\/{1,3}|[a-z0-9%])|www\d{0,3}[.]|[a-z0-9.\-]+[.][a-z]{2,4}\/)(?:[^\s()<>]+|\(([^\s()<>]+|(\([^\s()<>]+\)))*\))+(?:\(([^\s()<>]+|(\([^\s()<>]+\)))*\)|[^\s`!()\[\]{};:'".,<>?«»“”‘’]))/g, "");
 };
+var getminiappid = function () {
+  let str = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : '';
+  var a = getmatrixidFA(str);
+  if (!a) return '';
+  var ap = a.split("@");
+  if (ap[1]) return ap[1];
+  return '';
+};
+var getmatrixidFA = function (str) {
+  return str === null || str === void 0 ? void 0 : str.split(":")[0];
+};
 var getmatrixid = function (str) {
   var _str$split$;
   return str === null || str === void 0 ? void 0 : (_str$split$ = str.split(":")[0]) === null || _str$split$ === void 0 ? void 0 : _str$split$.replace("@", "");
@@ -22362,6 +22373,7 @@ f.ObjDiff = ObjDiff;
 f._arrayBufferToBase64 = _arrayBufferToBase64;
 f._base64ToArrayBuffer = _base64ToArrayBuffer;
 f.Base64 = Base64;
+f.getmatrixidFA = getmatrixidFA;
 f.getmatrixid = getmatrixid;
 f.getMatrixIdFull = getMatrixIdFull;
 f.formatBytes = formatBytes;
@@ -22400,6 +22412,7 @@ f.copytext = copytext;
 f.md5 = md5;
 f.knsite = knsite;
 f.stringify = stringify;
+f.getminiappid = getminiappid;
 /* harmony default export */ __webpack_exports__["a"] = (f);
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__("b639").Buffer))
 
@@ -111784,7 +111797,7 @@ var store = new vuex_esm["a" /* default */].Store({
     },
     icon(state, value) {
       state.icon = value;
-      var mv = functions["a" /* default */].deep(window, "window.POCKETNETINSTANCE.mobile.vibration");
+      var mv = functions["a" /* default */].deep(window, "POCKETNETINSTANCE.mobile.vibration");
       if (mv) {
         mv.small();
       }
@@ -112222,6 +112235,11 @@ var store = new vuex_esm["a" /* default */].Store({
         };
         r.summary.key = r.summary.roomId + ':' + r.summary.lastModified;
         r.summary.stream = (hv === null || hv === void 0 ? void 0 : (_hv$event = hv.event) === null || _hv$event === void 0 ? void 0 : (_hv$event$content = _hv$event.content) === null || _hv$event$content === void 0 ? void 0 : _hv$event$content.history_visibility) === "world_readable";
+        r.summary.miniappchat = null;
+        var mnid = functions["a" /* default */].getminiappid(r.getCanonicalAlias());
+        if (mnid && window.POCKETNETINSTANCE && window.POCKETNETINSTANCE.apps) {
+          r.summary.miniappchat = window.POCKETNETINSTANCE.apps.get.installed()[mnid] || null;
+        }
         return r.summary;
       });
 
@@ -119442,7 +119460,8 @@ class mtrxkit_MTRXKIT {
     var users = this.core.mtrx.chatUsersInfo(m_chat.roomId);
     var tt = false;
     if (users.length == 2) {
-      tt = m_chat.name == "#" + this.tetatetid(users[0], users[1]);
+      var tid = this.tetatetid(users[0], users[1]);
+      tt = m_chat.name == "#" + tid || (m_chat.getCanonicalAlias() || "").indexOf(tid) > -1;
     }
     if (users.length > 1) m_chat.tetatet = tt;
     return tt;
@@ -119451,6 +119470,28 @@ class mtrxkit_MTRXKIT {
     var seed = 2;
     if (user1.id == user2.id) return null;
     var id = parseInt(user1.id, 16) * parseInt(user2.id, 16) * seed;
+    if (cachestorage[id]) return cachestorage[id];
+    var hash = functions["a" /* default */].sha224(id.toString()).toString("hex");
+    cachestorage[id] = hash;
+    return hash;
+  }
+  groupideq(users) {
+    var seed = 2;
+    var id = 1 * seed;
+    _.each(users, u => {
+      id = id * parseInt(u.id, 16);
+    });
+    if (cachestorage[id]) return cachestorage[id];
+    var hash = functions["a" /* default */].sha224(id.toString()).toString("hex");
+    cachestorage[id] = hash;
+    return hash;
+  }
+  groupid(users, owner) {
+    var seed = 2;
+    var id = users.reduce((s, u) => {
+      s += parseInt(u.id, 16);
+      return s;
+    }, 0) * parseInt(owner.id, 16) * seed;
     if (cachestorage[id]) return cachestorage[id];
     var hash = functions["a" /* default */].sha224(id.toString()).toString("hex");
     cachestorage[id] = hash;
@@ -123690,12 +123731,13 @@ class mtrx_MTRX {
 
     //// https://github.com/j3k0/cordova-plugin-openwith (item.type ---> resize)
 
+    if (!m_chat) return Promise.reject("chat:notfound");
     return this.core.mtrx.kit.prepareChat(m_chat).then(r => {
       var promises = [];
 
       //// todo resize images.resize.fit
       _.each(share.images, base64 => {
-        var promise = this.sendImageBase64(m_chat, base64, {}, {
+        var promise = () => this.sendImageBase64(m_chat, base64, {}, {
           from: share.from
         });
         promises.push(promise);
@@ -123705,7 +123747,7 @@ class mtrx_MTRX {
           event,
           chat
         } = _ref3;
-        var promise = this.core.mtrx.kit.prepareChat(chat).then(() => {
+        var promise = () => this.core.mtrx.kit.prepareChat(chat).then(() => {
           return this.core.mtrx.getFile(chat, event);
         }).then(r => {
           return this.sendFile(m_chat, r.file, {}, {
@@ -123717,25 +123759,28 @@ class mtrx_MTRX {
         promises.push(promise);
       });
       _.each(share.files, file => {
-        promises.push(this.sendFile(m_chat, file, {}, {
+        promises.push(() => this.sendFile(m_chat, file, {}, {
           from: share.from
         }));
       });
       _.each(share.urls, url => {
-        promises.push(this.sendtext(m_chat, url, {
+        promises.push(() => this.sendtext(m_chat, url, {
           from: share.from
         }));
       });
       _.each(share.messages, text => {
-        promises.push(this.sendtext(m_chat, text, {
+        promises.push(() => this.sendtext(m_chat, text, {
           from: share.from
         }));
       });
       _.each(share.audio, arraybuffer => {
         var base64 = "data:audio/mpeg;base64," + functions["a" /* default */]._arrayBufferToBase64(arraybuffer);
-        promises.push(this.sendAudioBase64(m_chat, base64, {}, {
+        promises.push(() => this.sendAudioBase64(m_chat, base64, {}, {
           from: share.from
         }));
+      });
+      return functions["a" /* default */].processArray(promises, promise => {
+        return promise();
       });
       return Promise.all(promises);
     });
@@ -125438,6 +125483,115 @@ class application_Core {
       this.sitemessage("The error was occuried");
     }
   }
+  getOrCreateRoom(_ref3) {
+    let {
+      users = [],
+      alliasSuffix = '',
+      parameters = {}
+    } = _ref3;
+    var tetatet = false;
+    var roomid = null;
+    if (!users.length) {
+      return Promise.reject('users:empty');
+    }
+    if (users.length > 10) {
+      return Promise.reject('users:max:10');
+    }
+
+    //var cryptoenabled = true
+
+    /*if (users.length == 1){
+    	cryptoenabled = true
+    }*/
+
+    this.vm.$store.state.globalpreloader = true;
+    return this.user.usersInfo(users, true).then(info => {
+      console.log('info', info, users);
+      if (info.length != users.length) return Promise.reject('users:info:notloaded');
+      var room_alias_name = null;
+      if (users.length == 1) {
+        room_alias_name = this.mtrx.kit.tetatetid(info[0], this.user.userinfo);
+        tetatet = true;
+      } else {
+        room_alias_name = this.mtrx.kit.groupideq(info.concat(this.user.userinfo));
+      }
+      var inviteids = _.map(info, i => {
+        return this.user.matrixId(i.id);
+      });
+      var initialstate = [{
+        type: "m.set.encrypted",
+        state_key: "",
+        content: {
+          encrypted: true
+        }
+      }];
+      var commonAliasName = room_alias_name + (alliasSuffix ? '@' + alliasSuffix : '');
+      var existingroom = _.find(this.mtrx.client.getRooms(), r => {
+        return functions["a" /* default */].getmatrixidFA(r.getCanonicalAlias()) == '#' + commonAliasName;
+      });
+      if (existingroom) {
+        roomid = existingroom.roomId;
+        return Promise.resolve();
+      }
+      var name = (parameters.name || tetatet ? "#" : "@") + (parameters.name || functions["a" /* default */].makeid());
+      return this.mtrx.client.createRoom({
+        room_alias_name: commonAliasName,
+        visibility: "private",
+        invite: inviteids,
+        name: name,
+        initial_state: initialstate
+      }).then(r => {
+        roomid = r.room_id;
+        var chat = this.mtrx.client.getRoom(roomid);
+        if (!chat) return Promise.reject('chat:notfound');
+        console.log('chat', chat);
+        if (tetatet || parameters.equal) {
+          let event = chat.currentState.getStateEvents("m.room.power_levels");
+          if (event) {
+            return Promise.all(_.map(inviteids, id => {
+              return this.mtrx.client.setPowerLevel(chat.roomId, id, 100, event[0]).catch(e => {});
+            }));
+          }
+        }
+      });
+    }).then(() => {
+      return {
+        roomid
+      };
+    }).finally(() => {
+      this.vm.$store.state.globalpreloader = false;
+    });
+  }
+  sendMessage(_ref4) {
+    let {
+      roomid,
+      content,
+      alliasSuffix
+    } = _ref4;
+    var chat = this.mtrx.client.getRoom(roomid);
+    if (!chat) {
+      return Promise.reject("chat:notfound");
+    }
+
+    /*if (alliasSuffix && chat.getCanonicalAlias().indexOf(alliasSuffix) == -1){
+    	return Promise.reject("alliasSuffix:notmatch")
+    }*/
+
+    return this.mtrx.shareInChat(roomid, content).then(r => {
+      this.vm.$store.commit("icon", {
+        icon: "success",
+        message: ""
+      });
+      return Promise.resolve(r);
+    }).catch(e => {
+      console.error(e);
+      this.vm.$store.commit("icon", {
+        icon: "error",
+        message: ""
+      });
+      return Promise.reject(e);
+    });
+  }
   convertAudioToBase64(blob) {
     return Object(asyncToGenerator["a" /* default */])(function* () {
       const reader = new FileReader();
@@ -125543,6 +125697,9 @@ class application_Core {
    */
   removeStreamRoom(roomId) {
     return this.mtrx.client.removeRoom(roomId);
+  }
+  getNotificationsCount() {
+    return this.vm.$store.state.allnotifications;
   }
 }
 /* harmony default export */ var application = (application_Core);
@@ -161581,6 +161738,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
       }();
       self.decryptEvent = /*#__PURE__*/function () {
         var _ref7 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(function* (event) {
+          console.log('event', event);
           if (event.content.hash) return self.decryptEventGroup(event);
           if (!pcrypto.user.userinfo) {
             throw new Error("userinfo");
