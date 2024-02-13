@@ -112194,6 +112194,20 @@ var store = new vuex_esm["a" /* default */].Store({
       } = _ref7;
       if (!index) index = 0;
       if (!images) images = [];
+      var externalGallery = functions["a" /* default */].deep(window, 'POCKETNETINSTANCE.platform.ui.images');
+      if (externalGallery) {
+        if (images.length) {
+          images = _.map(images, v => {
+            return v.src;
+          });
+          var iv = images[index];
+          console.log('iv', iv, images, index);
+          externalGallery(images, iv, null, {
+            removeWhenShare: true
+          });
+        }
+        return;
+      }
       if (images.length) {
         commit("GALLERY", {
           images: images,
@@ -118571,8 +118585,8 @@ var message_templatevue_type_template_id_7da7e992_staticRenderFns = [];
 
 // CONCATENATED MODULE: ./src/editedplugins/vue-m-message/src/message-template.vue?vue&type=template&id=7da7e992&
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/editedplugins/vue-m-message/src/mmessage.vue?vue&type=template&id=03371e2c&
-var mmessagevue_type_template_id_03371e2c_render = function render() {
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/editedplugins/vue-m-message/src/mmessage.vue?vue&type=template&id=6132718c&
+var mmessagevue_type_template_id_6132718c_render = function render() {
   var _vm = this,
     _c = _vm._self._c;
   return _c('div', {
@@ -118611,11 +118625,18 @@ var mmessagevue_type_template_id_03371e2c_render = function render() {
     }
   }) : _c('div', {
     staticClass: "m-message--body"
-  }, [_vm._t("message")], 2)], 1)]);
+  }, [_vm._t("message")], 2)], 1), _c('div', {
+    staticClass: "close",
+    on: {
+      "click": _vm.handleClose
+    }
+  }, [_c('i', {
+    staticClass: "fas fa-times"
+  })])]);
 };
-var mmessagevue_type_template_id_03371e2c_staticRenderFns = [];
+var mmessagevue_type_template_id_6132718c_staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/editedplugins/vue-m-message/src/mmessage.vue?vue&type=template&id=03371e2c&
+// CONCATENATED MODULE: ./src/editedplugins/vue-m-message/src/mmessage.vue?vue&type=template&id=6132718c&
 
 // CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/editedplugins/vue-m-message/src/mmessage.vue?vue&type=script&lang=js&
 /* harmony default export */ var mmessagevue_type_script_lang_js_ = ({
@@ -118672,8 +118693,8 @@ var mmessagevue_type_template_id_03371e2c_staticRenderFns = [];
 
 var mmessage_component = Object(componentNormalizer["a" /* default */])(
   src_mmessagevue_type_script_lang_js_,
-  mmessagevue_type_template_id_03371e2c_render,
-  mmessagevue_type_template_id_03371e2c_staticRenderFns,
+  mmessagevue_type_template_id_6132718c_render,
+  mmessagevue_type_template_id_6132718c_staticRenderFns,
   false,
   null,
   null,
@@ -125418,6 +125439,11 @@ class application_Core {
   }
   gotoRoute(route) {
     this.cancelDefaultRoute = true;
+    this.mtrx.wait().then(() => {
+      this.vm.$router.push(route).catch(e => {});
+    });
+  }
+  gopage(route) {
     this.mtrx.wait().then(() => {
       this.vm.$router.push(route).catch(e => {});
     });
