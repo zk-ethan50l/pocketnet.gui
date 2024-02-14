@@ -591,20 +591,6 @@ if (true) {
 
 /***/ }),
 
-/***/ "0097":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, ".manyavatars[data-v-61e00b1a]{display:flex;justify-content:center;align-items:center;flex-wrap:wrap}.manyavatars .useravatar[data-v-61e00b1a]{margin:.125em;width:44px;height:44px}.swiperWrapper[data-v-61e00b1a]{padding-bottom:0;display:flex;overflow-x:scroll;scrollbar-width:none}.swiperWrapper[data-v-61e00b1a]::-webkit-scrollbar{width:0!important;height:0!important}.swiperWrapperFlex[data-v-61e00b1a]{display:flex;flex-wrap:nowrap;height:100%;align-items:center}.swiperWrapperFlex .imageSwiper[data-v-61e00b1a]{width:33px;min-width:33px}.aboutRoomAvatar[data-v-61e00b1a]{font-size:.5em}.userwrapper[data-v-61e00b1a]{border-radius:50%}.userinfopicwrapper[data-v-61e00b1a]{padding-bottom:100%;position:relative;background:none;margin:0 auto;border-radius:50%;overflow:hidden}.userinfopicwrapper .userwrapper[data-v-61e00b1a]{width:50%}.threeAvatars .userwrapper[data-v-61e00b1a]:first-child{position:absolute;left:50%;top:0;transform:translate(-50%,6.5%)}.threeAvatars .userwrapper[data-v-61e00b1a]:nth-child(2){position:absolute;right:0;bottom:0;transform:translateY(-6.5%)}.threeAvatars .userwrapper[data-v-61e00b1a]:nth-child(3){position:absolute;left:0;bottom:0;transform:translateY(-6.5%)}.twoAvatars .userwrapper[data-v-61e00b1a]:first-child{position:absolute;top:0;left:0;transform:translate(6.5%,6.5%)}.twoAvatars .userwrapper[data-v-61e00b1a]:last-child{position:absolute;right:0;bottom:0;transform:translate(-6.5%,-6.5%)}.fourAvatars .userwrapper[data-v-61e00b1a]:first-child{position:absolute;top:0;left:0}.fourAvatars .userwrapper[data-v-61e00b1a]:nth-child(2){position:absolute;right:0;top:0}.fourAvatars .userwrapper[data-v-61e00b1a]:nth-child(3){position:absolute;left:0;bottom:0}.fourAvatars .userwrapper[data-v-61e00b1a]:nth-child(4){position:absolute;right:0;bottom:0}.fourMore[data-v-61e00b1a]{background:none}.fourMore[data-v-61e00b1a],.imageSwiper[data-v-61e00b1a]{margin:0 auto}.imageSwiper img[data-v-61e00b1a]{display:block;border-radius:50%;width:100%;height:100%;-o-object-fit:cover;object-fit:cover}.invited[data-v-61e00b1a]{opacity:.5}", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "00ce":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -9958,6 +9944,24 @@ module.exports = __webpack_require__("b4e8")
 
 /***/ }),
 
+/***/ "11bf":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("6be6");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("418e53d2", content, shadowRoot)
+};
+
+/***/ }),
+
 /***/ "11dc":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -10715,18 +10719,6 @@ class RustCrypto {
 }
 exports.RustCrypto = RustCrypto;
 //# sourceMappingURL=rust-crypto.js.map
-
-/***/ }),
-
-/***/ "1a1a":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_61e00b1a_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("95af");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_61e00b1a_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_61e00b1a_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_61e00b1a_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_61e00b1a_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
 
 /***/ }),
 
@@ -30134,6 +30126,18 @@ exports.EventTimelineSet = EventTimelineSet;
 
 /***/ }),
 
+/***/ "37da":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("11bf");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "37e6":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -43018,6 +43022,20 @@ Object.defineProperty(exports, "__esModule", {
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__("faa1").EventEmitter;
+
+
+/***/ }),
+
+/***/ "42f4":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, ".manyavatars[data-v-247a0b11]{display:flex;justify-content:center;align-items:center;flex-wrap:wrap}.manyavatars .useravatar[data-v-247a0b11]{margin:.125em;width:44px;height:44px}.swiperWrapper[data-v-247a0b11]{padding-bottom:0;display:flex;overflow-x:scroll;scrollbar-width:none}.swiperWrapper[data-v-247a0b11]::-webkit-scrollbar{width:0!important;height:0!important}.swiperWrapperFlex[data-v-247a0b11]{display:flex;flex-wrap:nowrap;height:100%;align-items:center}.swiperWrapperFlex .imageSwiper[data-v-247a0b11]{width:33px;min-width:33px}.userwrapper[data-v-247a0b11]{border-radius:50%}.userinfopicwrapper[data-v-247a0b11]{padding-bottom:100%;position:relative;background:none;margin:0 auto;border-radius:50%;overflow:hidden}.userinfopicwrapper .userwrapper[data-v-247a0b11]{width:50%}.threeAvatars[data-v-247a0b11]{font-size:.5em}.threeAvatars .userwrapper[data-v-247a0b11]:first-child{position:absolute;left:50%;top:0;transform:translate(-50%,6.5%)}.threeAvatars .userwrapper[data-v-247a0b11]:nth-child(2){position:absolute;right:0;bottom:0;transform:translateY(-6.5%)}.threeAvatars .userwrapper[data-v-247a0b11]:nth-child(3){position:absolute;left:0;bottom:0;transform:translateY(-6.5%)}.twoAvatars[data-v-247a0b11]{font-size:.5em}.twoAvatars .userwrapper[data-v-247a0b11]:first-child{position:absolute;top:0;left:0;transform:translate(6.5%,6.5%)}.twoAvatars .userwrapper[data-v-247a0b11]:last-child{position:absolute;right:0;bottom:0;transform:translate(-6.5%,-6.5%)}.fourAvatars[data-v-247a0b11]{font-size:.5em}.fourAvatars .userwrapper[data-v-247a0b11]:first-child{position:absolute;top:0;left:0}.fourAvatars .userwrapper[data-v-247a0b11]:nth-child(2){position:absolute;right:0;top:0}.fourAvatars .userwrapper[data-v-247a0b11]:nth-child(3){position:absolute;left:0;bottom:0}.fourAvatars .userwrapper[data-v-247a0b11]:nth-child(4){position:absolute;right:0;bottom:0}.fourMore[data-v-247a0b11]{background:none}.fourMore[data-v-247a0b11],.imageSwiper[data-v-247a0b11]{margin:0 auto}.imageSwiper img[data-v-247a0b11]{display:block;border-radius:50%;width:100%;height:100%;-o-object-fit:cover;object-fit:cover}.invited[data-v-247a0b11]{opacity:.5}", ""]);
+// Exports
+module.exports = exports;
 
 
 /***/ }),
@@ -106181,24 +106199,6 @@ module.exports.__inject__ = function (shadowRoot) {
 
 /***/ }),
 
-/***/ "4a78":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("6b6b");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("d7e1752c", content, shadowRoot)
-};
-
-/***/ }),
-
 /***/ "4a7b":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -111261,8 +111261,8 @@ var component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var footerChat = (component.exports);
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/gallery/index.vue?vue&type=template&id=0242114b&
-var galleryvue_type_template_id_0242114b_render = function render() {
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/gallery/index.vue?vue&type=template&id=5b42976d&
+var galleryvue_type_template_id_5b42976d_render = function render() {
   var _vm = this,
     _c = _vm._self._c;
   return _vm.images && _vm.images.length ? _c('v-photoswipe', {
@@ -111277,9 +111277,9 @@ var galleryvue_type_template_id_0242114b_render = function render() {
     }
   }) : _vm._e();
 };
-var galleryvue_type_template_id_0242114b_staticRenderFns = [];
+var galleryvue_type_template_id_5b42976d_staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/components/gallery/index.vue?vue&type=template&id=0242114b&
+// CONCATENATED MODULE: ./src/components/gallery/index.vue?vue&type=template&id=5b42976d&
 
 // CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/gallery/index.vue?vue&type=script&lang=js&
 //import {PhotoSwipe, PhotoSwipeGallery} from "@/editedplugins/v-photoswipe/src/index.js";
@@ -111329,6 +111329,7 @@ var galleryvue_type_template_id_0242114b_staticRenderFns = [];
     },
     sharecordova: function (src) {
       if (window.plugins && window.plugins.socialsharing) {
+        console.log('src', src);
         window.plugins.socialsharing.shareWithOptions({
           files: [src]
         });
@@ -111348,8 +111349,8 @@ var galleryvue_type_template_id_0242114b_staticRenderFns = [];
 
 var gallery_component = Object(componentNormalizer["a" /* default */])(
   components_galleryvue_type_script_lang_js_,
-  galleryvue_type_template_id_0242114b_render,
-  galleryvue_type_template_id_0242114b_staticRenderFns,
+  galleryvue_type_template_id_5b42976d_render,
+  galleryvue_type_template_id_5b42976d_staticRenderFns,
   false,
   null,
   null,
@@ -125980,8 +125981,8 @@ var date_component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var assets_date = (date_component.exports);
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/assets/userpic/index.vue?vue&type=template&id=25199d97&scoped=true&functional=true&
-var userpicvue_type_template_id_25199d97_scoped_true_functional_true_render = function render(_c, _vm) {
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/assets/userpic/index.vue?vue&type=template&id=36bbed8b&scoped=true&functional=true&
+var userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_render = function render(_c, _vm) {
   return _c('div', {
     staticClass: "userpic"
   }, [_c('div', {
@@ -125997,7 +125998,7 @@ var userpicvue_type_template_id_25199d97_scoped_true_functional_true_render = fu
     attrs: {
       "src": _vm.props.userinfo.image
     }
-  }) : _vm._e(), !_vm.props.userinfo.image && _vm.props.userinfo.name && _vm.props.status != 'blocked' && _vm.props.status != 'invite' && _vm.props.status != 'ban' ? _c('div', {
+  }) : _vm._e(), !_vm.props.userinfo.image && _vm.props.userinfo.name && _vm.props.status != 'blocked' && _vm.props.status != 'ban' ? _c('div', {
     staticClass: "charAvatar"
   }, [_c('span', [_vm._v(_vm._s(_vm.props.userinfo.name.charAt(0)))])]) : _vm._e(), _vm.props.status == 'blocked' || _vm.props.status == 'ban' || _vm.props.status == 'invite' ? _c('div', {
     staticClass: "statusIcon"
@@ -126007,9 +126008,9 @@ var userpicvue_type_template_id_25199d97_scoped_true_functional_true_render = fu
     staticClass: "fas fa-user-plus"
   }) : _vm._e()]) : _vm._e()]], 2)])]);
 };
-var userpicvue_type_template_id_25199d97_scoped_true_functional_true_staticRenderFns = [];
+var userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/components/assets/userpic/index.vue?vue&type=template&id=25199d97&scoped=true&functional=true&
+// CONCATENATED MODULE: ./src/components/assets/userpic/index.vue?vue&type=template&id=36bbed8b&scoped=true&functional=true&
 
 // CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./src/components/assets/userpic?vue&type=script&lang=js&
 /* harmony default export */ var userpic_vue_type_script_lang_js_ = ({
@@ -126031,7 +126032,7 @@ var userpicvue_type_template_id_25199d97_scoped_true_functional_true_staticRende
 
 function userpic_injectStyles (context) {
   
-  var style0 = __webpack_require__("78df")
+  var style0 = __webpack_require__("37da")
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -126040,11 +126041,11 @@ if (style0.__inject__) style0.__inject__(context)
 
 var userpic_component = Object(componentNormalizer["a" /* default */])(
   assets_userpic_vue_type_script_lang_js_,
-  userpicvue_type_template_id_25199d97_scoped_true_functional_true_render,
-  userpicvue_type_template_id_25199d97_scoped_true_functional_true_staticRenderFns,
+  userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_render,
+  userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_staticRenderFns,
   true,
   userpic_injectStyles,
-  "25199d97",
+  "36bbed8b",
   null
   ,true
 )
@@ -128851,6 +128852,18 @@ var add = __webpack_require__("35d6").default
 module.exports.__inject__ = function (shadowRoot) {
   add("1cad231d", content, shadowRoot)
 };
+
+/***/ }),
+
+/***/ "5f6d":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_247a0b11_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("9e75");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_247a0b11_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_247a0b11_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_247a0b11_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_many_vue_vue_type_style_index_0_id_247a0b11_prod_lang_sass_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
 
 /***/ }),
 
@@ -133726,20 +133739,6 @@ var component = Object(componentNormalizer["a" /* default */])(
 
 /***/ }),
 
-/***/ "6b6b":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, ".userpic[data-v-25199d97]{width:100%;border-radius:50%;background:rgb(var(--neutral-grad-1));line-height:44px;text-align:center;font-size:.8em;color:rgb(var(--neutral-grad-2));position:relative}.userpic .bgimage[data-v-25199d97],.userpic[data-v-25199d97] .bgimage{width:100%;height:100%;border-radius:50%;position:relative;z-index:1}.userpic .userpicSquareWrapper[data-v-25199d97]{padding-top:100%;position:relative}.userpic .userpicSquareInnerWrapper[data-v-25199d97]{position:absolute;left:0;right:0;top:0;bottom:0}.icon[data-v-25199d97]{position:absolute;right:70%;top:70%;font-size:1em;width:20px;height:20px;line-height:20px;background:transparent;border-radius:20px;color:rgb(var(--color-txt-gray));opacity:.8;z-index:3}.icon.active[data-v-25199d97]{color:rgb(var(--color-txt-ac))}.charAvatar[data-v-25199d97]{text-transform:uppercase}.charAvatar[data-v-25199d97],.statusIcon[data-v-25199d97]{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;text-align:center;z-index:2;font-size:1.5em;opacity:.7}.charAvatar i[data-v-25199d97],.charAvatar span[data-v-25199d97],.statusIcon i[data-v-25199d97],.statusIcon span[data-v-25199d97]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.invite[data-v-25199d97]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(var(--color-txt-ac-1),.3);border-radius:50%}.invite i[data-v-25199d97]{display:flex;height:100%;justify-content:center;align-items:center}.ban[data-v-25199d97]:after,.blocked[data-v-25199d97]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgb(var(--neutral-grad-2))!important;opacity:.7;border-radius:50%}", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "6ba6":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -133749,6 +133748,20 @@ module.exports = exports;
 Object.defineProperty(exports, "__esModule", {
   value: true
 });
+
+/***/ }),
+
+/***/ "6be6":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, ".userpic[data-v-36bbed8b]{width:100%;border-radius:50%;background:rgb(var(--neutral-grad-1));line-height:44px;text-align:center;color:rgb(var(--neutral-grad-2));position:relative}.userpic .bgimage[data-v-36bbed8b],.userpic[data-v-36bbed8b] .bgimage{width:100%;height:100%;border-radius:50%;position:relative;z-index:1}.userpic .userpicSquareWrapper[data-v-36bbed8b]{padding-top:100%;position:relative}.userpic .userpicSquareInnerWrapper[data-v-36bbed8b]{position:absolute;left:0;right:0;top:0;bottom:0}.icon[data-v-36bbed8b]{position:absolute;right:70%;top:70%;font-size:1em;width:20px;height:20px;line-height:20px;background:transparent;border-radius:20px;color:rgb(var(--color-txt-gray));opacity:.8;z-index:3}.icon.active[data-v-36bbed8b]{color:rgb(var(--color-txt-ac))}.charAvatar[data-v-36bbed8b]{text-transform:uppercase;position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;text-align:center;z-index:2;opacity:.9}.charAvatar i[data-v-36bbed8b],.charAvatar span[data-v-36bbed8b]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.statusIcon[data-v-36bbed8b]{position:absolute;right:-10%;bottom:-10%;display:flex;align-items:center;text-align:center;z-index:2;border-radius:50%;background:rgba(var(--neutral-grad-4),1);width:2em;height:2em;font-size:.6em}.statusIcon i[data-v-36bbed8b],.statusIcon span[data-v-36bbed8b]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.invite i[data-v-36bbed8b]{display:flex;height:100%;justify-content:center;align-items:center}.ban[data-v-36bbed8b]:after,.blocked[data-v-36bbed8b]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgb(var(--neutral-grad-2))!important;opacity:.7;border-radius:50%}", ""]);
+// Exports
+module.exports = exports;
+
 
 /***/ }),
 
@@ -139956,18 +139969,6 @@ exports = ___CSS_LOADER_API_IMPORT___(false);
 exports.push([module.i, "/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */html{-webkit-text-size-adjust:100%}body{margin:0}main{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0;overflow:visible}pre{font-family:monospace,monospace;font-size:1em}a{background-color:transparent}abbr[title]{border-bottom:none;text-decoration:underline;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}b,strong{font-weight:bolder}code,kbd,samp{font-family:monospace,monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}img{border-style:none}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;margin:0}button,input,select,textarea{background-color:transparent;border-style:none;color:inherit;outline:none}button,input{overflow:visible}button,select{text-transform:none}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:1px dotted ButtonText}fieldset{padding:.35em .75em .625em}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal}progress{vertical-align:baseline}textarea{overflow:auto}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}details{display:block}summary{display:list-item}[hidden],template{display:none}", ""]);
 // Exports
 module.exports = exports;
-
-
-/***/ }),
-
-/***/ "78df":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_25199d97_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("4a78");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_25199d97_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_25199d97_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_25199d97_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_25199d97_prod_scoped_true_lang_sass___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -159391,24 +159392,6 @@ function assertPresent(obj, key) {
 
 /***/ }),
 
-/***/ "95af":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("0097");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("25fbf778", content, shadowRoot)
-};
-
-/***/ }),
-
 /***/ "95e8":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -163958,6 +163941,24 @@ class IgnoredInvites {
 }
 exports.IgnoredInvites = IgnoredInvites;
 //# sourceMappingURL=invites-ignorer.js.map
+
+/***/ }),
+
+/***/ "9e75":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("42f4");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("4ddd65a4", content, shadowRoot)
+};
 
 /***/ }),
 
@@ -219886,7 +219887,7 @@ module.exports = {
 
 "use strict";
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/assets/userspic/many.vue?vue&type=template&id=61e00b1a&scoped=true&
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"ac3d8d66-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/assets/userspic/many.vue?vue&type=template&id=247a0b11&scoped=true&
 var render = function render() {
   var _vm = this,
     _c = _vm._self._c;
@@ -219925,7 +219926,7 @@ var render = function render() {
 };
 var staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/components/assets/userspic/many.vue?vue&type=template&id=61e00b1a&scoped=true&
+// CONCATENATED MODULE: ./src/components/assets/userspic/many.vue?vue&type=template&id=247a0b11&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/assets/userspic/many.vue?vue&type=script&lang=js&
 /* harmony default export */ var manyvue_type_script_lang_js_ = ({
@@ -219952,7 +219953,7 @@ var componentNormalizer = __webpack_require__("2877");
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__("1a1a")
+  var style0 = __webpack_require__("5f6d")
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -219965,7 +219966,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "61e00b1a",
+  "247a0b11",
   null
   ,true
 )
