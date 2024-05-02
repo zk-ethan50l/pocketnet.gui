@@ -123154,7 +123154,7 @@ class mtrx_MTRX {
       localStorage.accessToken = userData.access_token;
       var store = new sdk.IndexedDBStore({
         indexedDB: window.indexedDB,
-        dbName: "matrix-js-sdk-v3:" + _this3.credentials.username
+        dbName: "matrix-js-sdk-v4:" + _this3.credentials.username
       });
       yield store.startup();
       Object.assign(userClientData, {
