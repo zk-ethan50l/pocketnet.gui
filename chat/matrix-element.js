@@ -40808,7 +40808,7 @@ exports.HistoryVisibility = HistoryVisibility;
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-exports.push([module.i, ".message[data-v-1766477c]{font-weight:400;text-align:center}.message div[data-v-1766477c]{margin:0 auto;padding:.5em 1em;background:rgb(var(--background-total-theme));border:1px solid rgba(var(--neutral-grad-1),.3);border-radius:30px;width:200px;font-size:.8em;box-shadow:0 5px 7px -5px rgba(var(--color-shadow-base),.7)}.iconWrapper[data-v-1766477c]{transform:scale(.5)}.wrapper[data-v-1766477c]{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2900;-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);background:rgba(var(--background-total-theme),.2);transition:.3s}.wrapper .table[data-v-1766477c]{height:100%}.wrapper .table>div[data-v-1766477c]{vertical-align:middle}#wai-fixedmessageicon[data-v-1766477c]{transition:.3s}#wai-fixedmessageicon.minimized .wrapper[data-v-1766477c]{top:60px;bottom:100px}#wai-fixedmessageicon.minimized[data-v-1766477c]:not(.active){opacity:0}#wai-fixedmessageicon.active .wrapper[data-v-1766477c]{width:344px;transform:translateX(-300px)}", ""]);
+exports.push([module.i, ".message[data-v-1766477c]{font-weight:400;text-align:center}.message div[data-v-1766477c]{margin:0 auto;padding:.5em 1em;background:rgb(var(--background-total-theme));border:1px solid rgba(var(--neutral-grad-1),.3);border-radius:30px;width:200px;font-size:.8em;box-shadow:0 5px 7px -5px rgba(var(--color-shadow-base),.7)}.iconWrapper[data-v-1766477c]{transform:scale(.5)}.wrapper[data-v-1766477c]{position:absolute;left:0;right:0;top:0;bottom:0;z-index:2900;-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);background:rgba(var(--background-total-theme),.2);border-radius:8px;border-bottom-left-radius:0;border-bottom-right-radius:0;transition:.3s}.wrapper .table[data-v-1766477c]{height:100%}.wrapper .table>div[data-v-1766477c]{vertical-align:middle}#wai-fixedmessageicon[data-v-1766477c]{transition:.3s}#wai-fixedmessageicon.minimized .wrapper[data-v-1766477c]{top:-56px;bottom:51px}#wai-fixedmessageicon.minimized[data-v-1766477c]:not(.active){opacity:0}#wai-fixedmessageicon.active .wrapper[data-v-1766477c]{width:345px;transform:translateX(-301px)}", ""]);
 // Exports
 module.exports = exports;
 
@@ -161407,8 +161407,8 @@ var PcryptoRoom = /*#__PURE__*/function () {
         usershistory = [];
         users = {};
       };
-      var lcachekey = "pcrypto8_" + chat.roomId + "_";
-      var ecachekey = "e_pcrypto8_";
+      var lcachekey = "pcrypto9_" + chat.roomId + "_";
+      var ecachekey = "e_pcrypto9_";
       var usershashVersion = 12;
       var cache = {};
       self.preparedUsers = function (time, v) {
@@ -161459,9 +161459,10 @@ var PcryptoRoom = /*#__PURE__*/function () {
         return false;
       };
       self.userschanded = function () {
-        if (!self.cantchat()) {
-          return Promise.resolve();
-        }
+        /**if (!self.cantchat()) {
+        	return Promise.resolve();
+        }*/
+
         self.clear();
         return self.prepare();
       };
