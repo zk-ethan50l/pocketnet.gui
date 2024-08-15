@@ -119512,7 +119512,8 @@ var store = new vuex_esm["a" /* default */].Store({
     pkoindisabled: false,
     isCallsActive: null,
     readreciepts: {},
-    ChatStatuses: {}
+    ChatStatuses: {},
+    share: null
     //share : {url : 'https://yandex.ru/'} //null
   },
   getters: {
@@ -119521,6 +119522,9 @@ var store = new vuex_esm["a" /* default */].Store({
     },
     getConnection: state => {
       return state.localMatrixStore;
+    },
+    getChatById: state => id => {
+      return state.chatsMap[id];
     },
     hasInputChatEmbedded(state) {
       return !!state.share;
@@ -120190,9 +120194,9 @@ var store = new vuex_esm["a" /* default */].Store({
             isWaiting: false
           };
         }
-        if (chat.roomId == '!LMxFfIZibiOaNOcEXE:test.matrix.pocketnet.app') {
-          console.log('ev', ev);
-          console.log('chatStatuses', chatStatuses, isCallsEnabled);
+        if (chat.roomId == "!LMxFfIZibiOaNOcEXE:test.matrix.pocketnet.app") {
+          console.log("ev", ev);
+          console.log("chatStatuses", chatStatuses, isCallsEnabled);
         }
         if (isCallsEnabled.length) {
           var _isCallsEnabled$find, _isCallsEnabled$find$, _isCallsEnabled$find$2;
@@ -131502,11 +131506,11 @@ class mtrx_MTRX {
     return Object(asyncToGenerator["a" /* default */])(function* () {
       //var needdecrypt = true
 
-      var needdecrypt = chat.pcrypto && functions["a" /* default */].deep(event, "content.info.secrets.keys") || functions["a" /* default */].deep(event, "content.pbody.secrets.keys") ? true : false;
+      var needdecrypt = chat.pcrypto && (functions["a" /* default */].deep(event, "event.content.info.secrets.keys") || functions["a" /* default */].deep(event, "event.content.pbody.secrets.keys")) ? true : false;
 
       //console.log('chat, event', chat, event)
 
-      console.log('needdecrypt', needdecrypt);
+      console.log('needdecrypt', needdecrypt, event);
       if (needdecrypt) {
         try {
           var decryptKey = yield chat.pcrypto.decryptKey(event.event);
@@ -133594,7 +133598,7 @@ class application_Core {
       }]
     }).then(chat => {
       this.mtrx.client.setRoomRetention(chat.room_id, {
-        max_lifetime: 0
+        max_lifetime: '20y'
       });
       return this.mtrx.client.setGuestAccess(chat.room_id, {
         allowJoin: true,
