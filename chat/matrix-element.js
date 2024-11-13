@@ -6494,6 +6494,26 @@ module.exports = ReferenceError;
 
 /***/ }),
 
+/***/ "143a":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
+var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
+var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
+exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
+// Module
+exports.push([module.i, "", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
 /***/ "1461":
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -25261,24 +25281,6 @@ exports.push([module.i, ".bgimage[data-v-b55021d2]{width:100%;height:100%;opacit
 // Exports
 module.exports = exports;
 
-
-/***/ }),
-
-/***/ "33a7":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("c7cb");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("4ea13909", content, shadowRoot)
-};
 
 /***/ }),
 
@@ -47343,7 +47345,7 @@ var addStylesShadow = __webpack_require__("35d6");
 // EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 var componentNormalizer = __webpack_require__("2877");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"1a281a19-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=21aa1b78&shadow
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"1a281a19-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/App.vue?vue&type=template&id=be00a088&shadow
 var render = function render() {
   var _vm = this,
     _c = _vm._self._c;
@@ -47546,7 +47548,7 @@ var render = function render() {
 };
 var staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=21aa1b78&shadow
+// CONCATENATED MODULE: ./src/App.vue?vue&type=template&id=be00a088&shadow
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.array.push.js
 var es_array_push = __webpack_require__("14d9");
@@ -59537,6 +59539,8 @@ class mtrx_MTRX {
     if (!p) p = {};
     this.core = core;
     this.baseUrl = p.baseUrl;
+    this.baseSdkUrl = p.baseUrl;
+    this.mirrors = p.mirrors || [];
     this.ready = false;
     this.error = false;
     this.kit = new mtrxkit(this.core, p);
@@ -59658,11 +59662,15 @@ class mtrx_MTRX {
     var _this3 = this;
     return Object(asyncToGenerator["a" /* default */])(function* () {
       yield _this3.setCredentials();
+      _this3.baseSdkUrl = yield _this3.pingServers();
+      console.log('this.baseUrl', _this3.baseSdkUrl, _this3.baseUrl);
       var userClientData = {
-        baseUrl: _this3.baseUrl
+        baseUrl: _this3.baseSdkUrl,
+        idBaseUrl: _this3.baseUrl
       };
       var opts = {
-        baseUrl: _this3.baseUrl
+        baseUrl: _this3.baseSdkUrl,
+        idBaseUrl: _this3.baseUrl
       };
       if (_this3.device) {
         opts.deviceId = _this3.device;
@@ -59745,16 +59753,42 @@ class mtrx_MTRX {
     }
     localStorage.matrixversion = this.version;
   }
-  createClient() {
+  pingServers() {
     var _this4 = this;
     return Object(asyncToGenerator["a" /* default */])(function* () {
+      var servers = [].concat([_this4.baseUrl], _this4.mirrors);
+      var server = _this4.baseUrl;
       try {
-        _this4.client = yield _this4.getClient();
-        _this4.store = _this4.client.store;
-        _this4.ready = true;
+        if (localStorage['onlymatrixmirrors'] && _this4.mirrors.length) {
+          servers = _this4.mirrors;
+        }
+      } catch (e) {}
+      return Promise.race(_.map(servers, url => {
+        var requestUrl = url + '/_matrix/client/versions';
+        return mtrx_axios({
+          url: requestUrl
+        }).then(response => {
+          console.log('response requestUrl', response);
+          server = url;
+        }).catch(e => {
+          console.error(e);
+          return Promise.resolve();
+        });
+      })).then(() => {
+        return server;
+      });
+    })();
+  }
+  createClient() {
+    var _this5 = this;
+    return Object(asyncToGenerator["a" /* default */])(function* () {
+      try {
+        _this5.client = yield _this5.getClient();
+        _this5.store = _this5.client.store;
+        _this5.ready = true;
       } catch (e) {
         console.error(e);
-        _this4.error = e;
+        _this5.error = e;
       }
       return true;
     })();
@@ -59945,7 +59979,7 @@ class mtrx_MTRX {
         app_display_name: appName,
         app_id: appName + window.cordova.platformId,
         data: {
-          url: this.core.mtrx.baseUrl + "/_matrix/push/v1/notify",
+          url: this.baseUrl + "/_matrix/push/v1/notify",
           default_payload: {
             aps: {
               sound: "default",
@@ -59959,7 +59993,7 @@ class mtrx_MTRX {
         lang: localStorage.getItem("loc") || "en",
         pushkey: savedToken
       };
-      this.core.mtrx.client.setPusher(pusherData).then(() => {
+      this.client.setPusher(pusherData).then(() => {
         localStorage.removeItem("fcmtoken5");
       }, err => {
         console.log(err);
@@ -60192,7 +60226,7 @@ class mtrx_MTRX {
     });
   }
   getFile(chat, event) {
-    var _this5 = this;
+    var _this6 = this;
     return Object(asyncToGenerator["a" /* default */])(function* () {
       //var needdecrypt = true
 
@@ -60209,7 +60243,7 @@ class mtrx_MTRX {
           return Promise.reject(e);
         }
       }
-      return _this5.download(event.event.content.pbody.url).then(blob => {
+      return _this6.download(event.event.content.pbody.url).then(blob => {
         if (needdecrypt) {
           return chat.pcrypto.decryptFile(blob, decryptKey, null, event.event.content.pbody);
         } else {
@@ -60237,9 +60271,9 @@ class mtrx_MTRX {
     })();
   }
   downloadFile(chat, event) {
-    var _this6 = this;
+    var _this7 = this;
     return Object(asyncToGenerator["a" /* default */])(function* () {
-      return _this6.getFile(chat, event).then(r => {
+      return _this7.getFile(chat, event).then(r => {
         if (window.cordova && functions["a" /* default */].saveFileCordova) {
           return new Promise((resolve, reject) => {
             functions["a" /* default */].saveFileCordova(r.file, r.name, function (i = {}, e) {
@@ -60261,12 +60295,12 @@ class mtrx_MTRX {
     })();
   }
   getAudioUnencrypt(chat, event) {
-    var _this7 = this;
+    var _this8 = this;
     return Object(asyncToGenerator["a" /* default */])(function* () {
       if (event.event.content.audioData) {
         return Promise.resolve(event.event.content.audioData);
       }
-      return _this7.download(event.event.content.url, true).then(r => {
+      return _this8.download(event.event.content.url, true).then(r => {
         return functions["a" /* default */].readFile(r);
       }).then(arraybuffer => {
         event.event.content.audioData = arraybuffer;
@@ -60275,7 +60309,7 @@ class mtrx_MTRX {
     })();
   }
   getAudio(chat, event) {
-    var _this8 = this;
+    var _this9 = this;
     return Object(asyncToGenerator["a" /* default */])(function* () {
       if (event.event.decryptedAudio) {
         return Promise.resolve(event.event.decryptedAudio);
@@ -60283,7 +60317,7 @@ class mtrx_MTRX {
       try {
         var decryptKey = yield chat.pcrypto.decryptKey(event.event);
         event.event.decryptKey = decryptKey;
-        return _this8.download(event.event.content.url, true).then(blob => {
+        return _this9.download(event.event.content.url, true).then(blob => {
           return chat.pcrypto.decryptFile(blob, decryptKey);
         }).then(r => {
           return functions["a" /* default */].readFile(r);
@@ -60299,7 +60333,7 @@ class mtrx_MTRX {
     })();
   }
   getImage(chat, event) {
-    var _this9 = this;
+    var _this10 = this;
     return Object(asyncToGenerator["a" /* default */])(function* () {
       if (event.event.decryptedImage) {
         return Promise.resolve(event.event.decryptedImage);
@@ -60307,7 +60341,7 @@ class mtrx_MTRX {
       try {
         var decryptKey = yield chat.pcrypto.decryptKey(event.event);
         event.event.decryptKey = decryptKey;
-        return _this9.download(event.event.content.url, true).then(blob => {
+        return _this10.download(event.event.content.url, true).then(blob => {
           return chat.pcrypto.decryptFile(blob, decryptKey);
         }).then(r => {
           return functions["a" /* default */].Base64.fromFile(r);
@@ -61824,7 +61858,16 @@ class application_Core {
         this.loading = false;
         this.setUnauthorized(null);
         this.pcrypto.helpers.checkuser();
-        if (functions["a" /* default */].deep(this.user, "userinfo.name")) this.mtrx.client.setDisplayName(functions["a" /* default */].deep(this.user, "userinfo.name"));
+        if (functions["a" /* default */].deep(this.user, "userinfo.name")) {
+          try {
+            var cuname = functions["a" /* default */].deep(this.user, "userinfo.name");
+            var dsname = localStorage['dsname_' + this.user.userinfo.id] || '';
+            if (cuname != dsname) {
+              localStorage['dsname_' + this.user.userinfo.id] = cuname;
+              this.mtrx.client.setDisplayName(functions["a" /* default */].deep(this.user, "userinfo.name"));
+            }
+          } catch (e) {}
+        }
         if (this.vm.$store.state.isCallsEnabled) {
           this.setCalls();
         }
@@ -61909,8 +61952,7 @@ class application_Core {
       listofproxies: _p.listofproxies
     };
     if (!_p.mtrx) _p.mtrx = {};
-    _p.mtrx.baseUrl = "https://" + _p.domain;
-    if (_p.mtrx.baseUrl == "https://test.matrix.pocketnet.app") {
+    if (_p.domain == "test.matrix.pocketnet.app") {
       this.options.burn = {
         v: "minutes",
         w: 120,
@@ -61925,6 +61967,13 @@ class application_Core {
         b: 1
       };
     }
+    _p.mtrx.baseUrl = "https://" + _p.domain;
+    _p.mtrx.mirrors = _.map(_p.mirrors || [], url => {
+      return "https://" + url;
+    });
+
+    //if(p.mtrx.mirrors.length) p.mtrx.baseUrl = "https://" + p.mtrx.mirrors[0]
+
     this.apiHandlers = {
       error: function () {},
       success: function () {}
@@ -64505,6 +64554,7 @@ var scriptsadded = false;
     		*/
 
     var domain = functions["a" /* default */].deep(window, "POCKETNETINSTANCE.options.matrix") || "test.matrix.pocketnet.app";
+    var mirrors = functions["a" /* default */].deep(window, "POCKETNETINSTANCE.options.matrixMirrors") || [];
     Appvue_type_script_lang_js_shadow_core = new application(this, {
       domain: domain,
       mtrx: {
@@ -64512,6 +64562,7 @@ var scriptsadded = false;
         logger: function () {}
       },
       listofproxies: listofproxies,
+      mirrors,
       servers: {
         pocketnet: "https://pocketnet.app:8888"
       }
@@ -64586,7 +64637,7 @@ function Appshadow_injectStyles (context) {
 if (style0.__inject__) style0.__inject__(context)
 var style1 = __webpack_require__("6977")
 if (style1.__inject__) style1.__inject__(context)
-var style2 = __webpack_require__("68eb")
+var style2 = __webpack_require__("c105")
 if (style2.__inject__) style2.__inject__(context)
 
 }
@@ -69663,18 +69714,6 @@ var ExtensibleEvents = /*#__PURE__*/function () {
 exports.ExtensibleEvents = ExtensibleEvents;
 
 _defineProperty(ExtensibleEvents, "_defaultInstance", new ExtensibleEvents());
-
-/***/ }),
-
-/***/ "68eb":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_21aa1b78_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("33a7");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_21aa1b78_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_21aa1b78_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_21aa1b78_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_21aa1b78_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
 
 /***/ }),
 
@@ -122203,6 +122242,18 @@ module.exports = function (input, pref) {
 
 /***/ }),
 
+/***/ "c105":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_be00a088_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("cd3b");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_be00a088_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_be00a088_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_be00a088_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_3_node_modules_cache_loader_dist_cjs_js_ref_1_0_node_modules_vue_loader_lib_index_js_vue_loader_options_App_vue_vue_type_style_index_2_id_be00a088_prod_lang_css_shadow__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
 /***/ "c1af":
 /***/ (function(module) {
 
@@ -124255,26 +124306,6 @@ exports.NamespacedMap = NamespacedMap;
 
 /***/ }),
 
-/***/ "c7cb":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-var ___CSS_LOADER_AT_RULE_IMPORT_0___ = __webpack_require__("8db5");
-var ___CSS_LOADER_AT_RULE_IMPORT_1___ = __webpack_require__("78db");
-var ___CSS_LOADER_AT_RULE_IMPORT_2___ = __webpack_require__("c275");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_0___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_1___);
-exports.i(___CSS_LOADER_AT_RULE_IMPORT_2___);
-// Module
-exports.push([module.i, "", ""]);
-// Exports
-module.exports = exports;
-
-
-/***/ }),
-
 /***/ "c889":
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -124989,6 +125020,24 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 //# sourceMappingURL=ICustomWidgetData.js.map
+
+/***/ }),
+
+/***/ "cd3b":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("143a");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("30ec52c8", content, shadowRoot)
+};
 
 /***/ }),
 
