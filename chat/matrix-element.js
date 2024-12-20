@@ -48345,13 +48345,15 @@ var store = new vuex_esm["a" /* default */].Store({
       state.allnotifications = _.reduce(rooms, (s, chat) => {
         return s + (!chat.summary.stream ? chat.getUnreadNotificationCount() || 0 : 0);
       }, 0) + count.length;
-      if (state.chats.length <= 3) {
-        // Count notifications from pocketnet team room
-        var pocketMessages = _.filter(state.pocketteammessages, function (m) {
-          return !state.readedteammessages[m.id];
-        }).length;
-        state.allnotifications += pocketMessages;
-      }
+
+      /*if (state.chats.length <= 3) {
+      	// Count notifications from pocketnet team room
+      	var pocketMessages = _.filter(state.pocketteammessages, function (m) {
+      		return !state.readedteammessages[m.id];
+      	}).length;
+      	state.allnotifications += pocketMessages;
+      }*/
+
       var external = functions["a" /* default */].deep(store, "_vm.core.external.clbks.ALL_NOTIFICATIONS_COUNT") || {};
       _.each(external, function (e) {
         e(state.allnotifications);
@@ -59658,13 +59660,36 @@ class mtrx_MTRX {
       }
       if (_this3.customrequest) opts.request = _this3.request;
       var client = _this3.createMtrxClient(opts);
+      var userData = null;
       try {
-        var userData = yield client.login("m.login.password", {
-          user: _this3.credentials.username,
-          password: _this3.credentials.password,
-          device_id: _this3.device
-        });
+        var userdataLS = localStorage['userData_' + _this3.credentials.username];
+        console.log('userdataLS', userdataLS);
+        if (userdataLS) {
+          try {
+            var userdataPearsed = JSON.parse(userdataLS);
+            var d = new Date().getTime() - 1000 * 60 * 60 * 24;
+            console.log('userdataPearsed.date', userdataPearsed.date, d, userdataPearsed.date > d);
+            if (userdataPearsed.date > d) {
+              userData = userdataPearsed.data;
+            }
+          } catch (e) {
+            console.error(e);
+          }
+        }
+        if (!userData) {
+          userData = yield client.login("m.login.password", {
+            user: _this3.credentials.username,
+            password: _this3.credentials.password,
+            device_id: _this3.device
+          });
+          console.log('userData', userData);
+          localStorage['userData_' + _this3.credentials.username] = JSON.stringify({
+            data: userData,
+            date: new (Date().getTime())()
+          });
+        }
       } catch (e) {
+        console.error(e);
         if (e && e.indexOf && e.indexOf("M_USER_DEACTIVATED") > -1) {
           _this3.error = "M_USER_DEACTIVATED";
           return null;
@@ -59674,11 +59699,19 @@ class mtrx_MTRX {
             type: "m.login.dummy"
             //signature : this.core.user.signature('matrix')
           });
+          localStorage['userData_' + _this3.credentials.username] = JSON.stringify({
+            data: userData,
+            date: new Date().getTime()
+          });
         } else {
           throw "Signup error, username is not available: " + e;
         }
       }
-      localStorage.accessToken = userData.access_token;
+      localStorage['accessToken_' + _this3.credentials.username] = JSON.stringify({
+        token: userData.access_token,
+        date: new Date().getTime()
+      });
+      localStorage['accessToken'] = userData.access_token;
       var store = new sdk.IndexedDBStore({
         indexedDB: window.indexedDB,
         dbName: "matrix-js-sdk-v6:" + _this3.credentials.username,
