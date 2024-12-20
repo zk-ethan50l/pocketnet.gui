@@ -5545,24 +5545,6 @@ module.exports = Function.prototype.bind || implementation;
 
 /***/ }),
 
-/***/ "0fdf":
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__("22ea");
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to Shadow Root
-var add = __webpack_require__("35d6").default
-module.exports.__inject__ = function (shadowRoot) {
-  add("43b474a7", content, shadowRoot)
-};
-
-/***/ }),
-
 /***/ 1:
 /***/ (function(module, exports) {
 
@@ -8729,20 +8711,6 @@ SafeBuffer.allocUnsafeSlow = function (size) {
   }
   return buffer.SlowBuffer(size)
 }
-
-
-/***/ }),
-
-/***/ "22ea":
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
-exports = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-exports.push([module.i, ".userpic[data-v-36bbed8b]{width:100%;border-radius:50%;background:rgb(var(--neutral-grad-1));line-height:44px;text-align:center;color:rgb(var(--neutral-grad-2));position:relative}.userpic .bgimage[data-v-36bbed8b],.userpic[data-v-36bbed8b] .bgimage{width:100%;height:100%;border-radius:50%;position:relative;z-index:1}.userpic .userpicSquareWrapper[data-v-36bbed8b]{padding-top:100%;position:relative}.userpic .userpicSquareInnerWrapper[data-v-36bbed8b]{position:absolute;left:0;right:0;top:0;bottom:0}.icon[data-v-36bbed8b]{position:absolute;right:70%;top:70%;font-size:1em;width:20px;height:20px;line-height:20px;background:transparent;border-radius:20px;color:rgb(var(--color-txt-gray));opacity:.8;z-index:3}.icon.active[data-v-36bbed8b]{color:rgb(var(--color-txt-ac))}.charAvatar[data-v-36bbed8b]{text-transform:uppercase;position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;text-align:center;z-index:2;opacity:.9}.charAvatar i[data-v-36bbed8b],.charAvatar span[data-v-36bbed8b]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.statusIcon[data-v-36bbed8b]{position:absolute;right:-10%;bottom:-10%;display:flex;align-items:center;text-align:center;z-index:2;border-radius:50%;background:rgba(var(--neutral-grad-4),1);width:2em;height:2em;font-size:.6em}.statusIcon i[data-v-36bbed8b],.statusIcon span[data-v-36bbed8b]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.invite i[data-v-36bbed8b]{display:flex;height:100%;justify-content:center;align-items:center}.ban[data-v-36bbed8b]:after,.blocked[data-v-36bbed8b]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgb(var(--neutral-grad-2))!important;opacity:.7;border-radius:50%}", ""]);
-// Exports
-module.exports = exports;
 
 
 /***/ }),
@@ -19484,6 +19452,20 @@ var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
 exports = ___CSS_LOADER_API_IMPORT___(false);
 // Module
 exports.push([module.i, ".previewWrapper[data-v-43f2d6ca]{display:flex;align-items:center;width:100%}.previewWrapper .settingsWrapper[data-v-43f2d6ca]{width:50px;text-align:center;opacity:.2}.previewWrapper .iconWrapper[data-v-43f2d6ca]{width:44px}.previewWrapper .infoWrapper[data-v-43f2d6ca]{padding-left:.5em;flex-grow:1}.emptyEvent span[data-v-43f2d6ca]{color:rgb(var(--color-good));font-size:.8em}.contacts-preview[data-v-43f2d6ca]{padding:8px 0;width:100%}.summaryLine[data-v-43f2d6ca]{display:flex}.summaryLine .caption[data-v-43f2d6ca]{flex-grow:1}.summaryLine .caption[data-v-43f2d6ca] span{font-size:.9em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:700}", ""]);
+// Exports
+module.exports = exports;
+
+
+/***/ }),
+
+/***/ "315c":
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__("24fb");
+exports = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+exports.push([module.i, ".userpic[data-v-69908458]{width:100%;border-radius:50%;background:rgb(var(--neutral-grad-1));line-height:44px;text-align:center;color:rgb(var(--neutral-grad-2));position:relative}.userpic .bgimage[data-v-69908458],.userpic[data-v-69908458] .bgimage{width:100%;height:100%;border-radius:50%;position:relative;z-index:1}.userpic .userpicSquareWrapper[data-v-69908458]{padding-top:100%;position:relative}.userpic .userpicSquareInnerWrapper[data-v-69908458]{position:absolute;left:0;right:0;top:0;bottom:0}.icon[data-v-69908458]{position:absolute;right:70%;top:70%;font-size:1em;width:20px;height:20px;line-height:20px;background:transparent;border-radius:20px;color:rgb(var(--color-txt-gray));opacity:.8;z-index:3}.icon.active[data-v-69908458]{color:rgb(var(--color-txt-ac))}.charAvatar[data-v-69908458]{text-transform:uppercase;position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;text-align:center;z-index:2;opacity:.9}.charAvatar i[data-v-69908458],.charAvatar span[data-v-69908458]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.statusIcon[data-v-69908458]{position:absolute;right:-10%;bottom:-10%;display:flex;align-items:center;text-align:center;z-index:3;border-radius:50%;background:rgba(var(--neutral-grad-4),1);width:2em;height:2em;font-size:.6em}.statusIcon i[data-v-69908458],.statusIcon span[data-v-69908458]{flex-grow:1;color:rgb(var(--neutral-grad-2))}.invite i[data-v-69908458]{display:flex;height:100%;justify-content:center;align-items:center}.ban[data-v-69908458]:after,.blocked[data-v-69908458]:after,.leave[data-v-69908458]:after{content:\"\";position:absolute;left:0;right:0;top:0;bottom:0;background:rgb(var(--neutral-grad-2))!important;opacity:.7;border-radius:50%;z-index:2}", ""]);
 // Exports
 module.exports = exports;
 
@@ -56052,8 +56034,13 @@ class mtrxkit_MTRXKIT {
   allchatmembers(m_chats, reload, withinvite) {
     var members = [];
     var promises = [];
+
+    /*promises = _.map(m_chats, (chat) => {
+    	return chat.loadMembersIfNeeded();
+    })*/
+
     if (withinvite) {
-      var promises = _.map(m_chats, chat => {
+      promises = [...promises, ..._.map(m_chats, chat => {
         if (chat.selfMembership === "invite" && (!chat.summary.members || reload) && !chat.summary.membersloading) {
           chat.summary.membersloading = true;
           return chat.loadMembersFromServer().then(r => {
@@ -56082,13 +56069,12 @@ class mtrxkit_MTRXKIT {
             }
             return Promise.resolve();
           }).catch(e => {
-            console.log("ER", e);
             chat.summary.membersloading = false;
             return Promise.resolve();
           });
         }
         return Promise.resolve();
-      });
+      })];
     }
     return Promise.all(promises).then(r => {
       _.each(m_chats, chat => {
@@ -59659,7 +59645,6 @@ class mtrx_MTRX {
     return Object(asyncToGenerator["a" /* default */])(function* () {
       yield _this3.setCredentials();
       _this3.baseSdkUrl = yield _this3.pingServers();
-      console.log('this.baseUrl', _this3.baseSdkUrl, _this3.baseUrl);
       var userClientData = {
         baseUrl: _this3.baseSdkUrl,
         idBaseUrl: _this3.baseUrl
@@ -59723,6 +59708,7 @@ class mtrx_MTRX {
         resolveInvitesToProfiles: true,
         initialSyncLimit: 4,
         disablePresence: true
+        //lazyLoadMembers : true
       });
       _this3.access = userClientData;
       return userClient;
@@ -59764,7 +59750,6 @@ class mtrx_MTRX {
         return mtrx_axios({
           url: requestUrl
         }).then(response => {
-          console.log('response requestUrl', response);
           server = url;
         }).catch(e => {
           console.error(e);
@@ -59839,14 +59824,11 @@ class mtrx_MTRX {
     // Function to download the file
     var dlFile = () => {
       return functions["a" /* default */].fetchLocal(url).then(response => {
-        console.log("FECTCH LOCAL", url, response);
-
         // Update the storage before returning
         if (window.POCKETNETINSTANCE && window.POCKETNETINSTANCE.storage && window.cordova) {
           window.POCKETNETINSTANCE.storage.saveFile(url, response.data);
         } else {
           if (this.db) {
-            console.log('db set');
             this.db.set(url, response.data);
           }
         }
@@ -59892,8 +59874,12 @@ class mtrx_MTRX {
     let userId = this.core.mtrx.client.credentials.userId;
     this.client.on("RoomMember.membership", (event, member) => {
       if (!this.chatsready) return;
+      var m_chat = this.core.mtrx.client.getRoom(event.event.room_id);
       if ((member.membership === "invite" || member.membership === "join") && event.getSender() !== userId) {
-        this.core.notifier.event(event);
+        this.core.notifier.event(event, m_chat);
+      }
+      if (m_chat.pcrypto) {
+        m_chat.pcrypto.userschanded();
       }
     });
     this.client.on("Room.timeline", (message, member) => {
@@ -59912,9 +59898,6 @@ class mtrx_MTRX {
       this.core.store.dispatch("TYPING_EVENT", member);
     });
     this.client.on("sync", (state, prevState, res) => {
-      if (state === "PREPARED") {
-        console.log("PREPARED");
-      }
       this.setready();
       this.core.store.dispatch("FETCH_CHATS").then(r => {});
       this.core.store.dispatch("FETCH_EVENTS");
@@ -60044,6 +60027,10 @@ class mtrx_MTRX {
       return chat.pcrypto.encryptEvent(text).then(e => {
         if (clbks.encryptedEvent) clbks.encryptedEvent(e);
         return Promise.resolve(e);
+      }).catch(e => {
+        console.error(e);
+        if (clbks.encryptedEventError) clbks.encryptedEventError(e);
+        return Promise.reject(e);
       });
     }
     return Promise.resolve(this.sdk.ContentHelpers.makeTextMessage(text));
@@ -60233,10 +60220,6 @@ class mtrx_MTRX {
       //var needdecrypt = true
 
       var needdecrypt = chat.pcrypto && (functions["a" /* default */].deep(event, "event.content.info.secrets.keys") || functions["a" /* default */].deep(event, "event.content.pbody.secrets.keys")) ? true : false;
-
-      //console.log('chat, event', chat, event)
-
-      console.log('needdecrypt', needdecrypt, event);
       if (needdecrypt) {
         try {
           var decryptKey = yield chat.pcrypto.decryptKey(event.event);
@@ -60249,9 +60232,7 @@ class mtrx_MTRX {
         if (needdecrypt) {
           return chat.pcrypto.decryptFile(blob, decryptKey, null, event.event.content.pbody);
         } else {
-          console.log('blob', blob);
           return functions["a" /* default */].readFile(blob).then(file => {
-            console.log('file', file);
             var additionalFinfo = event.event.content.pbody;
             var name = file.name || additionalFinfo.name || "decrypted";
             var type = (additionalFinfo.type || "").replace("encrypted/", "") || (file.type || "").replace("encrypted/", "");
@@ -60262,7 +60243,6 @@ class mtrx_MTRX {
           });
         }
       }).then(r => {
-        console.log('result', r);
         return Promise.resolve({
           file: r,
           name: event.event.content.pbody.name
@@ -60351,9 +60331,11 @@ class mtrx_MTRX {
           event.event.decryptedImage = url.replace("data:file;", "data:image/jpeg;");
           return Promise.resolve(event.event.decryptedImage);
         }).catch(e => {
+          console.error(e);
           return Promise.reject(e);
         });
       } catch (e) {
+        console.error(e);
         return Promise.reject(e);
       }
     })();
@@ -62158,7 +62140,6 @@ class application_Core {
 
     this.vm.$store.state.globalpreloader = true;
     return this.user.usersInfo(users, true).then(info => {
-      console.log("info", info, users);
       if (info.length != users.length) return Promise.reject("users:info:notloaded");
       var room_alias_name = null;
       if (users.length == 1) {
@@ -62210,7 +62191,6 @@ class application_Core {
         roomid = r.room_id;
         var chat = this.mtrx.client.getRoom(roomid);
         if (!chat) return Promise.reject("chat:notfound");
-        console.log("chat", chat);
         if (tetatet || parameters.equal) {
           let event = chat.currentState.getStateEvents("m.room.power_levels");
           if (event) {
@@ -62640,8 +62620,8 @@ var date_component = Object(componentNormalizer["a" /* default */])(
 )
 
 /* harmony default export */ var assets_date = (date_component.exports);
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"4b981a10-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/assets/userpic/index.vue?vue&type=template&id=36bbed8b&scoped=true&functional=true
-var userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_render = function render(_c, _vm) {
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"4b981a10-vue-loader-template"}!./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/babel-loader/lib!./node_modules/vue-loader/lib/loaders/templateLoader.js??ref--6!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/assets/userpic/index.vue?vue&type=template&id=69908458&scoped=true&functional=true
+var userpicvue_type_template_id_69908458_scoped_true_functional_true_render = function render(_c, _vm) {
   return _c('div', {
     staticClass: "userpic"
   }, [_c('div', {
@@ -62659,17 +62639,19 @@ var userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_render = fu
     }
   }) : _vm._e(), !_vm.props.userinfo.image && _vm.props.userinfo.name && _vm.props.status != 'blocked' && _vm.props.status != 'ban' ? _c('div', {
     staticClass: "charAvatar"
-  }, [_c('span', [_vm._v(_vm._s(_vm.props.userinfo.name.charAt(0)))])]) : _vm._e(), _vm.props.status == 'blocked' || _vm.props.status == 'ban' || _vm.props.status == 'invite' ? _c('div', {
+  }, [_c('span', [_vm._v(_vm._s(_vm.props.userinfo.name.charAt(0)))])]) : _vm._e(), _vm.props.status == 'blocked' || _vm.props.status == 'ban' || _vm.props.status == 'invite' || _vm.props.status == 'leave' ? _c('div', {
     staticClass: "statusIcon"
   }, [_vm.props.status == 'blocked' || _vm.props.status == 'ban' ? _c('i', {
     staticClass: "fas fa-ban"
+  }) : _vm._e(), _vm.props.status == 'leave' ? _c('i', {
+    staticClass: "fas fa-times"
   }) : _vm._e(), _vm.props.status == 'invite' ? _c('i', {
     staticClass: "fas fa-user-plus"
   }) : _vm._e()]) : _vm._e()]], 2)])]);
 };
-var userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_staticRenderFns = [];
+var userpicvue_type_template_id_69908458_scoped_true_functional_true_staticRenderFns = [];
 
-// CONCATENATED MODULE: ./src/components/assets/userpic/index.vue?vue&type=template&id=36bbed8b&scoped=true&functional=true
+// CONCATENATED MODULE: ./src/components/assets/userpic/index.vue?vue&type=template&id=69908458&scoped=true&functional=true
 
 // CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/babel-loader/lib!./src/components/assets/userpic?vue&type=script&lang=js&external
 /* harmony default export */ var userpic_vue_type_script_lang_js_external = ({
@@ -62691,7 +62673,7 @@ var userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_staticRende
 
 function userpic_injectStyles (context) {
   
-  var style0 = __webpack_require__("94d0")
+  var style0 = __webpack_require__("9896")
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -62700,11 +62682,11 @@ if (style0.__inject__) style0.__inject__(context)
 
 var userpic_component = Object(componentNormalizer["a" /* default */])(
   assets_userpic_vue_type_script_lang_js_external,
-  userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_render,
-  userpicvue_type_template_id_36bbed8b_scoped_true_functional_true_staticRenderFns,
+  userpicvue_type_template_id_69908458_scoped_true_functional_true_render,
+  userpicvue_type_template_id_69908458_scoped_true_functional_true_staticRenderFns,
   true,
   userpic_injectStyles,
-  "36bbed8b",
+  "69908458",
   null
   ,true
 )
@@ -85537,18 +85519,6 @@ module.exports = isForced;
 
 /***/ }),
 
-/***/ "94d0":
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("0fdf");
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_36bbed8b_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
 /***/ "9523":
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -86453,6 +86423,18 @@ var exportTypedArrayMethod = ArrayBufferViewCore.exportTypedArrayMethod;
 exportTypedArrayMethod('findLast', function findLast(predicate /* , thisArg */) {
   return $findLast(aTypedArray(this), predicate, arguments.length > 1 ? arguments[1] : undefined);
 });
+
+
+/***/ }),
+
+/***/ "9896":
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_69908458_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__("e6cf");
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_69908458_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_69908458_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_69908458_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_10_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_10_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_2_node_modules_postcss_loader_src_index_js_ref_10_oneOf_1_3_node_modules_sass_loader_dist_cjs_js_ref_10_oneOf_1_4_index_sass_vue_type_style_index_0_id_69908458_prod_scoped_true_lang_sass_external__WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -87432,6 +87414,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
     this.configurable = false;
     var hashes = {};
     var users = {};
+    var usershistoryhash = '';
     var m = 12;
     var lsspromises = {};
     var usersinfo = {};
@@ -87449,22 +87432,24 @@ var PcryptoRoom = /*#__PURE__*/function () {
     self.destroy = function () {
       pcryptoFile.destroy();
     };
-    var lcachekey = "pcrypto9_" + chat.roomId + "_";
-    var ecachekey = "e_pcrypto9_";
-    var usershashVersion = 12;
+    var lcachekey = "pcrypto10_" + chat.roomId + "_";
+    var ecachekey = "e_pcrypto10_";
+    var usershashVersion = 13;
     var cache = {};
     self.preparedUsers = function (time, v) {
+      var r = null;
       if (!v || v <= 1) {
-        return _.filter(getusersinfobytime(time), function (ui) {
+        r = _.filter(getusersinfobytime(time), function (ui) {
           return ui.keys && ui.keys.length >= m;
         });
       } else {
-        return _.sortBy(_.filter(getusersinfobytime(time), function (ui) {
+        r = _.sortBy(_.filter(getusersinfobytime(time), function (ui) {
           return ui.keys && ui.keys.length >= m;
         }), u => {
           return u.source.id;
         });
       }
+      return r;
     };
     self.preparedUsersById = function (ids, v) {
       var ui = [];
@@ -87484,7 +87469,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
       });
     };
     self.cantchat = function () {
-      var pu = self.preparedUsers();
+      var pu = self.preparedUsers(undefined, self.version);
       if (pcrypto.core.mtrx.kit.tetatetchat(chat) && pu.length && pu.length < 2) {
         return true;
       }
@@ -87495,18 +87480,20 @@ var PcryptoRoom = /*#__PURE__*/function () {
       var publicChat = pcrypto.core.mtrx.kit.chatIsPublic(chat);
       if (!publicChat && pcrypto.user && pcrypto.user.private && pcrypto.user.private.length == 12 && users[pcrypto.user.userinfo.id] &&
       //pcrypto.core.mtrx.kit.tetatetchat(chat) &&
-      usersinfoArray.length > 1 && usersinfoArray.length < 50 && self.preparedUsers(time).length / usersinfoArray.length > 0.6) {
+      usersinfoArray.length > 1 && usersinfoArray.length < 50
+      //&& self.preparedUsers(time).length / usersinfoArray.length > 0.6
+      ) {
         return true;
       }
       return false;
     };
     self.userschanded = function () {
-      /**if (!self.cantchat()) {
-      	return Promise.resolve();
-      }*/
-
-      self.clear();
-      return self.prepare();
+      if (needchangeusers()) {
+        self.clear();
+        return self.prepare();
+      } else {
+        return Promise.resolve();
+      }
     };
     var getusersinfo = function () {
       var us = _.map(users, function (uh) {
@@ -87525,15 +87512,13 @@ var PcryptoRoom = /*#__PURE__*/function () {
     };
     var getuserseventshistory = function () {
       var tetatet = pcrypto.core.mtrx.kit.tetatetchat(chat);
-      var allevents = _.uniq([].concat(chat.oldState.getStateEvents("m.room.member"), chat.currentState.getStateEvents("m.room.member")), e => {
+      var allevents = _.uniq([].concat(chat.currentState.getStateEvents("m.room.member"), chat.oldState.getStateEvents("m.room.member")), e => {
         return e.event.event_id;
       });
       var history = _.filter(_.map(allevents, function (ue) {
         var event = ue.event;
         var membership = event.content.membership;
-        if (membership == "invite" || membership == "join" || membership == "leave" && !tetatet // ||
-        //(tetatet && membership == "invite")
-        ) {
+        if (membership == "invite" || membership == "join" || membership == "leave" && !tetatet) {
           return {
             time: event.origin_server_ts || 1,
             membership: membership,
@@ -87559,10 +87544,17 @@ var PcryptoRoom = /*#__PURE__*/function () {
       }
       return period;
     };
+    var needchangeusers = function () {
+      var history = getuserseventshistory();
+      var lusershash = _application_functions__WEBPACK_IMPORTED_MODULE_13__[/* default */ "a"].sha224(JSON.stringify(history)).toString("hex");
+      if (lusershash == usershistoryhash) return false;
+      return true;
+    };
     var getusershistory = function () {
       var history = getuserseventshistory();
       var tetatet = pcrypto.core.mtrx.kit.tetatetchat(chat);
       users = {};
+      usershistoryhash = _application_functions__WEBPACK_IMPORTED_MODULE_13__[/* default */ "a"].sha224(JSON.stringify(history)).toString("hex");
       _.each(history, function (ui) {
         if (!users[ui.id]) {
           users[ui.id] = {
@@ -87662,7 +87654,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
           }).catch(/*#__PURE__*/function () {
             var _ref2 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(function* (e) {
               const keysPrepared = eaac.aeskeys(time, block, users, v);
-              if (self.preparedUsers(time).length > 1) {
+              if (self.preparedUsers(time, v).length > 1) {
                 const itemId = ek;
                 yield ls.set(itemId, convert.aeskeys.inp(keysPrepared)).catch(() => {});
               }
@@ -87694,6 +87686,9 @@ var PcryptoRoom = /*#__PURE__*/function () {
       },
       userspublics: function (time, block, usersIds, v) {
         var users = usersIds ? self.preparedUsersById(usersIds, v) : self.preparedUsers(time, v);
+
+        //console.log('userspublics', time, block, usersIds, v, users)
+
         var sum = {};
         _.each(users, function (user) {
           if (user.id == pcrypto.user.userinfo.id && users.length > 1) {
@@ -87717,6 +87712,9 @@ var PcryptoRoom = /*#__PURE__*/function () {
       },
       scalars: function (time, block, scalars, usersIds, v) {
         var users = usersIds ? self.preparedUsersById(usersIds, v) : self.preparedUsers(time, v);
+
+        //console.log('scalars', time, block, usersIds, v, users)
+
         var sum = null;
         for (var i = 0; i < m; i++) {
           var ch = new BN(this.cuhash(users, i, block));
@@ -87732,6 +87730,9 @@ var PcryptoRoom = /*#__PURE__*/function () {
       },
       points: function (time, block, points, usersIds, v) {
         var users = usersIds ? self.preparedUsersById(usersIds, v) : self.preparedUsers(time, v);
+
+        //console.log('points', time, block, usersIds, v, users)
+
         var sum = null;
         for (var i = 0; i < m; i++) {
           var ch = this.cuhash(users, i, block);
@@ -87782,6 +87783,9 @@ var PcryptoRoom = /*#__PURE__*/function () {
         yield ls.clear(`${lcachekey + pcrypto.user.userinfo.id}-${k}`).catch(err => {
           console.error("Error clearing item on LS.CLEAR");
         });
+
+        //console.log('userid, { encrypted, nonce }, time, block, users, v', userid, { encrypted, nonce }, time, block, users, v)
+
         throw new Error(error);
       });
       return function (_x5, _x6, _x7, _x8, _x9, _x10) {
@@ -87903,7 +87907,11 @@ var PcryptoRoom = /*#__PURE__*/function () {
       var _ref9 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(function* (key) {
         var users = self.preparedUsers(undefined, self.version);
         var block = pcrypto.currentblock.height;
-        if (!pcrypto.core.mtrx.kit.tetatetchat(chat)) block = 10;
+        //todo
+
+        if (!pcrypto.core.mtrx.kit.tetatetchat(chat)) {
+          block = 10;
+        }
         var encrypted = {
           block: block,
           keys: {},
@@ -87976,7 +87984,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
     }();
     self.encryptEvent = /*#__PURE__*/function () {
       var _ref11 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(function* (text) {
-        var users = self.preparedUsers();
+        var users = self.preparedUsers(undefined, self.version);
         if (!pcrypto.core.mtrx.kit.tetatetchat(chat)) {
           return self.encryptEventGroup(text);
         }
@@ -88044,7 +88052,7 @@ var PcryptoRoom = /*#__PURE__*/function () {
       }, 50, 5000).then(() => {
         var e = getCommonKeyEvent(userid, _hash);
         if (!e) {
-          Promise.reject("m.room.encryption event not found");
+          return Promise.reject("m.room.encryption event not found");
         }
         return Promise.resolve(e.event);
       });
@@ -88089,6 +88097,19 @@ var PcryptoRoom = /*#__PURE__*/function () {
       }).then(encrypted => {
         result.export.keys = encrypted.keys;
         result.export.block = encrypted.block;
+        return self.decryptKey({
+          type: "m.room.encryption",
+          sender: pcrypto.user.myMatrixId(),
+          origin_server_ts: new Date().getTime(),
+          content: {
+            ...result.export
+          }
+        }).then(() => {
+          return result;
+        }).catch(e => {
+          console.error(e);
+          return Promise.reject(e);
+        });
         return result;
       });
     };
@@ -138031,6 +138052,24 @@ module.exports = function combineURLs(baseURL, relativeURL) {
     : baseURL;
 };
 
+
+/***/ }),
+
+/***/ "e6cf":
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__("315c");
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to Shadow Root
+var add = __webpack_require__("35d6").default
+module.exports.__inject__ = function (shadowRoot) {
+  add("4258513a", content, shadowRoot)
+};
 
 /***/ }),
 
