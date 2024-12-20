@@ -59667,7 +59667,7 @@ class mtrx_MTRX {
         if (userdataLS) {
           try {
             var userdataPearsed = JSON.parse(userdataLS);
-            var d = new Date().getTime() - 1000 * 60 * 60 * 24;
+            var d = new Date().getTime() - 1000 * 60 * 60 * 24 * 31;
             console.log('userdataPearsed.date', userdataPearsed.date, d, userdataPearsed.date > d);
             if (userdataPearsed.date > d) {
               userData = userdataPearsed.data;
@@ -59685,7 +59685,7 @@ class mtrx_MTRX {
           console.log('userData', userData);
           localStorage['userData_' + _this3.credentials.username] = JSON.stringify({
             data: userData,
-            date: new (Date().getTime())()
+            date: new Date().getTime()
           });
         }
       } catch (e) {
@@ -59733,16 +59733,21 @@ class mtrx_MTRX {
         yield store.startup();
       } catch (e) {
         console.error('matrix:', e);
+        delete localStorage['userData_' + _this3.credentials.username];
       }
       _this3.client = userClient;
       _this3.initEvents();
-      yield userClient.startClient({
-        pollTimeout: 55000,
-        resolveInvitesToProfiles: true,
-        initialSyncLimit: 4,
-        disablePresence: true
-        //lazyLoadMembers : true
-      });
+      try {
+        yield userClient.startClient({
+          pollTimeout: 55000,
+          resolveInvitesToProfiles: true,
+          initialSyncLimit: 4,
+          disablePresence: true
+          //lazyLoadMembers : true
+        });
+      } catch (e) {
+        delete localStorage['userData_' + _this3.credentials.username];
+      }
       _this3.access = userClientData;
       return userClient;
     })();
