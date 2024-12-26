@@ -48631,7 +48631,6 @@ var store = new vuex_esm["a" /* default */].Store({
             return v.src;
           });
           var iv = images[index];
-          console.log("iv", iv, images, index);
           externalGallery(images, iv, null, {
             removeWhenShare: true
           });
@@ -48784,9 +48783,6 @@ var store = new vuex_esm["a" /* default */].Store({
           readreciepts[chat.roomId] = null;
         }
         var e = timeline[0];
-
-        //console.log('timeline', e, timeline, chat.roomId)
-
         if (e) {
           var rt = ts.relations.getChildEventsForEvent(e.event.event_id, "m.replace", "m.room.message");
           if (rt) {
@@ -59663,12 +59659,10 @@ class mtrx_MTRX {
       var userData = null;
       try {
         var userdataLS = localStorage['userData_' + _this3.credentials.username];
-        console.log('userdataLS', userdataLS);
         if (userdataLS) {
           try {
             var userdataPearsed = JSON.parse(userdataLS);
             var d = new Date().getTime() - 1000 * 60 * 60 * 24 * 31;
-            console.log('userdataPearsed.date', userdataPearsed.date, d, userdataPearsed.date > d);
             if (userdataPearsed.date > d) {
               userData = userdataPearsed.data;
             }
@@ -59682,7 +59676,6 @@ class mtrx_MTRX {
             password: _this3.credentials.password,
             device_id: _this3.device
           });
-          console.log('userData', userData);
           localStorage['userData_' + _this3.credentials.username] = JSON.stringify({
             data: userData,
             date: new Date().getTime()
@@ -59916,7 +59909,7 @@ class mtrx_MTRX {
       if ((member.membership === "invite" || member.membership === "join") && event.getSender() !== userId) {
         this.core.notifier.event(event, m_chat);
       }
-      if (m_chat.pcrypto) {
+      if (m_chat && m_chat.pcrypto) {
         m_chat.pcrypto.userschanded();
       }
     });
