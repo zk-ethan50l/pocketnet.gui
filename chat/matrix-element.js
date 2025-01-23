@@ -59506,6 +59506,7 @@ mxLogger.trace = (...msg) =>
 	console.log('matrix: ' + msg.join(' '));*/
 
 var mtrx_axios = __webpack_require__("bc3a");
+var lsdatakey = 'userData_v2_';
 class mtrx_MTRX {
   constructor(core, p) {
     Object(defineProperty["a" /* default */])(this, "fastsync", function () {
@@ -59658,7 +59659,7 @@ class mtrx_MTRX {
       var client = _this3.createMtrxClient(opts);
       var userData = null;
       try {
-        var userdataLS = localStorage['userData_' + _this3.credentials.username];
+        var userdataLS = localStorage[lsdatakey + _this3.credentials.username];
         if (userdataLS) {
           try {
             var userdataPearsed = JSON.parse(userdataLS);
@@ -59676,7 +59677,7 @@ class mtrx_MTRX {
             password: _this3.credentials.password,
             device_id: _this3.device
           });
-          localStorage['userData_' + _this3.credentials.username] = JSON.stringify({
+          localStorage[lsdatakey + _this3.credentials.username] = JSON.stringify({
             data: userData,
             date: new Date().getTime()
           });
@@ -59692,19 +59693,22 @@ class mtrx_MTRX {
             type: "m.login.dummy"
             //signature : this.core.user.signature('matrix')
           });
-          localStorage['userData_' + _this3.credentials.username] = JSON.stringify({
-            data: userData,
-            date: new Date().getTime()
-          });
+
+          /*localStorage[lsdatakey + this.credentials.username] =  JSON.stringify({
+          	data : userData,
+          	date : new Date().getTime()
+          })*/
         } else {
           throw "Signup error, username is not available: " + e;
         }
       }
-      localStorage['accessToken_' + _this3.credentials.username] = JSON.stringify({
-        token: userData.access_token,
-        date: new Date().getTime()
-      });
-      localStorage['accessToken'] = userData.access_token;
+
+      /*localStorage['accessToken_' + this.credentials.username] =  JSON.stringify({
+      	token : userData.access_token,
+      	date : new Date().getTime()
+      })
+      		localStorage['accessToken'] = userData.access_token*/
+
       var store = new sdk.IndexedDBStore({
         indexedDB: window.indexedDB,
         dbName: "matrix-js-sdk-v6:" + _this3.credentials.username,
@@ -59725,8 +59729,7 @@ class mtrx_MTRX {
       try {
         yield store.startup();
       } catch (e) {
-        console.error('matrix:', e);
-        delete localStorage['userData_' + _this3.credentials.username];
+        delete localStorage[lsdatakey + _this3.credentials.username];
       }
       _this3.client = userClient;
       _this3.initEvents();
@@ -59739,7 +59742,7 @@ class mtrx_MTRX {
           //lazyLoadMembers : true
         });
       } catch (e) {
-        delete localStorage['userData_' + _this3.credentials.username];
+        delete localStorage[lsdatakey + _this3.credentials.username];
       }
       _this3.access = userClientData;
       return userClient;
