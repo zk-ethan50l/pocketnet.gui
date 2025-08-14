@@ -113291,47 +113291,76 @@ class MatrixClient extends _models_typed_event_emitter__WEBPACK_IMPORTED_MODULE_
         _this56.logger.debug("TURN creds are valid for another " + remainingTime + " ms: not fetching new ones.");
         credentialsGood = true;
       } else {
-        var getList1 = () => {
-          var list = ["rel" + "ay2.expresstu" + "rn.com:443", "rel" + "ay3.expresstu" + "rn.com:80", "rel" + "ay3.expresstu" + "rn.com:443", "rel" + "ay4.expresstu" + "rn.com:34" + "78", "rel" + "ay5.expresstu" + "rn.com:34" + "78", "rel" + "ay6.expresstu" + "rn.com:34" + "78", "rel" + "ay7.expresstu" + "rn.com:34" + "78", "rel" + "ay8.expresstu" + "rn.com:34" + "78"];
-          return list.map(server => ({
-            urls: ["turn:" + server],
-            username: "efP" + "U52" + "K4S" + "LOQ" + "34W" + "2QY",
-            credential: "1TJ" + "PNF" + "xHK" + "XrZ" + "felz"
-          }));
-        };
+        /*const getList1 = (): ITurnServer[] => {
+            const list = [
+                "rel" + "ay2.expresstu" + "rn.com:443",
+                "rel" + "ay3.expresstu" + "rn.com:80",
+                "rel" + "ay3.expresstu" + "rn.com:443",
+                "rel" + "ay4.expresstu" + "rn.com:34" + "78",
+                "rel" + "ay5.expresstu" + "rn.com:34" + "78",
+                "rel" + "ay6.expresstu" + "rn.com:34" + "78",
+                "rel" + "ay7.expresstu" + "rn.com:34" + "78",
+                "rel" + "ay8.expresstu" + "rn.com:34" + "78",
+            ];
+            return list.map((server) => ({
+                urls: ["turn:" + server],
+                username: "efP" + "U52" + "K4S" + "LOQ" + "34W" + "2QY",
+                credential: "1TJ" + "PNF" + "xHK" + "XrZ" + "felz",
+            }));
+        };*/
+
         var getStuns = () => {
           var list = ["relay1.expressturn.com:443", "relay2.expressturn.com:443", "relay3.expressturn.com:443", "relay1.expressturn.com:3478", "relay2.expressturn.com:3478", "relay4.expressturn.com:3478", "relay5.expressturn.com:3478", "relay6.expressturn.com:3478", "relay8.expressturn.com:3478", "relay1.expressturn.com:80", "stun.relay.metered.ca:80"];
           return list.map(server => ({
             urls: ["stun:".concat(server)],
             username: "",
-            credential: ""
+            credential: "",
+            _type: 'stun'
           }));
         };
         var fStunServers = [{
           urls: ["stun:stun.relay.metered.ca:80"],
           username: "",
-          credential: ""
+          credential: "",
+          _type: 'stunGlobal'
         }, {
           urls: ["stun:global.stun.twilio.com:3478"],
           username: "",
-          credential: ""
+          credential: "",
+          _type: 'stunGlobal'
         }, {
           urls: ["stun:stun.cloudflare.com:3478"],
           username: "",
-          credential: ""
+          credential: "",
+          _type: 'stunGlobal'
         }];
-        var getRandomServer = servers => servers[Math.floor(Math.random() * servers.length)];
         _logger__WEBPACK_IMPORTED_MODULE_17__[/* logger */ "b"].debug("Fetching new TURN credentials");
         try {
-          // const res = await this.turnServer();
-          // if (res.uris) {
           //     logger.log("Got TURN URIs: " + res.uris + " refresh in " + res.ttl + " secs");
           // map the response to a format that can be fed to RTCPeerConnection
 
-          var pTurnServer = getRandomServer(getList1());
-          var pStunServer = getRandomServer(getStuns());
-          var fStunServer = getRandomServer(fStunServers);
-          _this56.turnServers = [pTurnServer, pStunServer, fStunServer];
+          //const pTurnServer = getRandomServer(getList1());
+
+          _this56.turnServers = [...getStuns(), ...fStunServers];
+          var res = yield _this56.turnServer();
+          if (res.uris) {
+            /*const servers: ITurnServer = {
+                urls: res.uris,
+                username: res.username,
+                credential: res.password,
+                _type : 'turn'
+            };*/
+
+            res.uris.forEach(u => {
+              var server = {
+                urls: [u],
+                username: res.username,
+                credential: res.password,
+                _type: 'turn'
+              };
+              _this56.turnServers.push(server);
+            });
+          }
 
           // The TTL is in seconds but we work in ms
           _this56.turnServersExpiry = Date.now() + 1000000 * 1000;
@@ -129040,7 +129069,7 @@ class MatrixCall extends _models_typed_event_emitter__WEBPACK_IMPORTED_MODULE_10
       } else {
         _logger__WEBPACK_IMPORTED_MODULE_4__[/* logger */ "b"].debug("Call ".concat(_this8.callId, " initWithInvite() did not get any SDPStreamMetadata! Can not send/receive multiple streams"));
       }
-      _this8.peerConn = _this8.createPeerConnection();
+      _this8.peerConn = _this8.createPeerConnection(_this8.callId);
       _this8.emit(CallEvent.PeerConnectionCreated, _this8.peerConn, _this8);
       // we must set the party ID before await-ing on anything: the call event
       // handler will start giving us more call events (eg. candidates) so if
@@ -130518,16 +130547,50 @@ class MatrixCall extends _models_typed_event_emitter__WEBPACK_IMPORTED_MODULE_10
 
       // create the peer connection now so it can be gathering candidates while we get user
       // media (assuming a candidate pool size is configured)
-      _this34.peerConn = _this34.createPeerConnection();
+      _this34.peerConn = _this34.createPeerConnection(_this34.callId);
       _this34.emit(CallEvent.PeerConnectionCreated, _this34.peerConn, _this34);
       _this34.gotCallFeedsForInvite(callFeeds, requestScreenshareFeed);
     })();
   }
-  createPeerConnection() {
+  pickServersForId(servers, id) {
+    function hashCode(str) {
+      var hash = 0;
+      for (var i = 0; i < str.length; i++) {
+        hash = (hash << 5) - hash + str.charCodeAt(i);
+        hash |= 0; // 32-бит
+      }
+      return Math.abs(hash);
+    }
+    function seededShuffle(array, seed) {
+      var result = array.slice();
+      var m = result.length;
+      while (m) {
+        var i = Math.floor(random(seed++) * m--);
+        [result[m], result[i]] = [result[i], result[m]];
+      }
+      return result;
+    }
+    function random(seed) {
+      var x = Math.sin(seed) * 10000;
+      return x - Math.floor(x);
+    }
+    var seed = hashCode(id);
+    var turns = servers.filter(s => s._type === 'turn');
+    var stuns = servers.filter(s => s._type === 'stun');
+    var stunGlobals = servers.filter(s => s._type === 'stunGlobal');
+    var pickTurn = seededShuffle(turns, seed).slice(0, Math.min(2, turns.length));
+    var pickStun = seededShuffle(stuns, seed + 1).slice(0, Math.min(1, stuns.length));
+    var pickStunGlobal = seededShuffle(stunGlobals, seed + 2).slice(0, Math.min(1, stunGlobals.length));
+    return [...pickTurn, ...pickStun, ...pickStunGlobal];
+  }
+  createPeerConnection(callId) {
     var _this$stats;
+    var iceServers = this.turnServers.length ? this.pickServersForId(this.turnServers, callId) : undefined;
+    console.log('iceServers for id', iceServers, callId);
+    console.log('iceServers for id', this.turnServers, callId);
     var pc = new window.RTCPeerConnection({
       iceTransportPolicy: this.forceTURN ? "relay" : undefined,
-      iceServers: this.turnServers.length ? this.turnServers : undefined,
+      iceServers: iceServers,
       iceCandidatePoolSize: this.client.iceCandidatePoolSize,
       bundlePolicy: "max-bundle"
     });
