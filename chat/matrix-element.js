@@ -87838,11 +87838,15 @@ var PcryptoRoom = /*#__PURE__*/function () {
     self.encrypt = /*#__PURE__*/function () {
       var _ref4 = Object(C_inetpub2020_wwwroot_bastyon_chat_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"])(function* (userid, text, version) {
         let {
-          keys
+          keys,
+          k
         } = yield eaac.aeskeysls(undefined, undefined, undefined, version || undefined);
         if (keys[userid]) {
           return yield encrypt(text, keys[userid]);
         }
+        yield ls.clear(`${lcachekey + pcrypto.user.userinfo.id}-${k}`).catch(err => {
+          console.error("Error clearing item on LS.CLEAR");
+        });
         throw new Error("emptykey");
       });
       return function (_x11, _x12, _x13) {
@@ -113310,9 +113314,9 @@ class MatrixClient extends _models_typed_event_emitter__WEBPACK_IMPORTED_MODULE_
         };*/
 
         var getStuns = () => {
-          var list = ["relay1.expressturn.com:443", "relay2.expressturn.com:443", "relay3.expressturn.com:443", "relay1.expressturn.com:3478", "relay2.expressturn.com:3478", "relay4.expressturn.com:3478", "relay5.expressturn.com:3478", "relay6.expressturn.com:3478", "relay8.expressturn.com:3478", "relay1.expressturn.com:80", "stun.relay.metered.ca:80"];
+          var list = [["stun:relay1.expressturn.com:80", "stun:relay1.expressturn.com:443", "stun:relay1.expressturn.com:3478"], ["stun:relay2.expressturn.com:3478"], ["stun:relay3.expressturn.com:3478"], ["stun:relay4.expressturn.com:3478"], ["stun:relay5.expressturn.com:3478"], ["stun:relay6.expressturn.com:3478"], ["stun:relay7.expressturn.com:3478"], ["stun:relay8.expressturn.com:3478"], ["stun:relay9.expressturn.com:3478"], ["stun:relay10.expressturn.com:3478"], ["stun:relay11.expressturn.com:3478"], ["stun:relay12.expressturn.com:3478"], ["stun:relay13.expressturn.com:3478"], ["stun:relay14.expressturn.com:3478"], ["stun:relay15.expressturn.com:3478"], ["stun:relay16.expressturn.com:3478"], ["stun:relay17.expressturn.com:3478"], ["stun:global.expressturn.com:3478"], ["stun:stun.relay.metered.ca:80"]];
           return list.map(server => ({
-            urls: ["stun:".concat(server)],
+            urls: server,
             username: "",
             credential: "",
             _type: 'stun'
@@ -130579,7 +130583,7 @@ class MatrixCall extends _models_typed_event_emitter__WEBPACK_IMPORTED_MODULE_10
     var stuns = servers.filter(s => s._type === 'stun');
     var stunGlobals = servers.filter(s => s._type === 'stunGlobal');
     var pickTurn = seededShuffle(turns, seed).slice(0, Math.min(2, turns.length));
-    var pickStun = seededShuffle(stuns, seed + 1).slice(0, Math.min(1, stuns.length));
+    var pickStun = seededShuffle(stuns, seed + 1).slice(0, Math.min(2, stuns.length));
     var pickStunGlobal = seededShuffle(stunGlobals, seed + 2).slice(0, Math.min(1, stunGlobals.length));
     return [...pickTurn, ...pickStun, ...pickStunGlobal];
   }
